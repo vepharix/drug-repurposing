@@ -1,0 +1,5 @@
+,logit_drop,logit_drop,rank_shift,rank_shift,top20_loss,top20_loss
+,mean,size,mean,size,mean,size
+test,,,,,,
+all,-0.00011160473028818752,2,0.16666666666666669,2,0.0,2
+single,-0.00013883774755177675,36,0.0,36,0.0,36

@@ -1,0 +1,67 @@
+{
+  "target_rewired:2893": {
+    "CbG": {
+      "swaps": 18549,
+      "edges": 2893,
+      "retained_fraction": 0.038368475630833045
+    }
+  },
+  "disease_gene_rewired:2893": {
+    "DaG": {
+      "swaps": 18621,
+      "edges": 2893,
+      "retained_fraction": 0.04908399585205669
+    }
+  },
+  "pathway_rewired:2893": {
+    "GpPW": {
+      "swaps": 22880,
+      "edges": 2893,
+      "retained_fraction": 0.0034566194262011752
+    }
+  },
+  "expression_rewired:2893": {
+    "CuG": {
+      "swaps": 7708,
+      "edges": 993,
+      "retained_fraction": 0.025176233635448138
+    },
+    "CdG": {
+      "swaps": 8340,
+      "edges": 1074,
+      "retained_fraction": 0.017690875232774673
+    },
+    "DuG": {
+      "swaps": 3162,
+      "edges": 408,
+      "retained_fraction": 0.02696078431372549
+    },
+    "DdG": {
+      "swaps": 3221,
+      "edges": 418,
+      "retained_fraction": 0.02631578947368421
+    }
+  },
+  "tissue_rewired:2893": {
+    "AeG": {
+      "swaps": 16084,
+      "edges": 2057,
+      "retained_fraction": 0.01750121536217793
+    },
+    "DlA": {
+      "swaps": 88,
+      "edges": 12,
+      "retained_fraction": 0.0
+    },
+    "AdG": {
+      "swaps": 3044,
+      "edges": 396,
+      "retained_fraction": 0.030303030303030304
+    },
+    "AuG": {
+      "swaps": 3319,
+      "edges": 428,
+      "retained_fraction": 0.035046728971962614
+    }
+  }
+}

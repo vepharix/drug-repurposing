@@ -1,0 +1,17 @@
+{
+  "CbG": {
+    "swaps": 73397,
+    "edges": 11571,
+    "retained_fraction": 0.10327542995419584
+  },
+  "DaG": {
+    "swaps": 79622,
+    "edges": 12623,
+    "retained_fraction": 0.11494890279648261
+  },
+  "GpPW": {
+    "swaps": 571381,
+    "edges": 84372,
+    "retained_fraction": 0.06876688948940407
+  }
+}

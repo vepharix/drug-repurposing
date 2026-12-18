@@ -1,0 +1,22 @@
+# Local Python environment and build artifacts
+.venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Conference materials and newly generated runs
+/outputs/
+/work/
+
+# Private configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.codex/
+.agents/

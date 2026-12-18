@@ -1,0 +1,6 @@
+# Keep saved data files and archived result tables byte-for-byte.
+* -text
+*.gz binary
+*.npy binary
+data/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+results/** whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

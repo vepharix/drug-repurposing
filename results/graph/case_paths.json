@@ -1,0 +1,1230 @@
+{
+  "cases": [
+    {
+      "case": "f0_s17_67_850",
+      "fold": 0,
+      "seed": 17,
+      "disease": "Disease::DOID:8577",
+      "compound": "Compound::DB00997",
+      "disease_name": "ulcerative colitis",
+      "compound_name": "Doxorubicin",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Gene::6364",
+            "Disease::DOID:8577"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "CCL20",
+            "ulcerative colitis"
+          ]
+        },
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Gene::7124",
+            "Disease::DOID:8577"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "TNF",
+            "ulcerative colitis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Pathway::PC7_7439",
+            "Gene::111",
+            "Disease::DOID:8577"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "Signaling Pathways",
+            "ADCY5",
+            "ulcerative colitis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Pathway::WP437_r79266",
+            "Gene::3717",
+            "Disease::DOID:8577"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "EGF/EGFR Signaling Pathway",
+            "JAK2",
+            "ulcerative colitis"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::10928"
+      ],
+      "controls": [
+        [
+          "Gene::5447"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::5447": [
+          3,
+          7
+        ],
+        "Gene::10928": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f0_s17_25_850",
+      "fold": 0,
+      "seed": 17,
+      "disease": "Disease::DOID:14221",
+      "compound": "Compound::DB00997",
+      "disease_name": "metabolic syndrome X",
+      "compound_name": "Doxorubicin",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Gene::7124",
+            "Disease::DOID:14221"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "TNF",
+            "metabolic syndrome X"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Pathway::PC7_7439",
+            "Gene::1268",
+            "Disease::DOID:14221"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "Signaling Pathways",
+            "CNR1",
+            "metabolic syndrome X"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Pathway::WP437_r79266",
+            "Gene::207",
+            "Disease::DOID:14221"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "EGF/EGFR Signaling Pathway",
+            "AKT1",
+            "metabolic syndrome X"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::10928"
+      ],
+      "controls": [
+        [
+          "Gene::5447"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::5447": [
+          3,
+          7
+        ],
+        "Gene::10928": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f0_s17_46_436",
+      "fold": 0,
+      "seed": 17,
+      "disease": "Disease::DOID:3070",
+      "compound": "Compound::DB00570",
+      "disease_name": "malignant glioma",
+      "compound_name": "Vinblastine",
+      "heldout_known": false,
+      "original_rank": [
+        4,
+        4
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00570",
+            "Gene::2516",
+            "Gene::6657",
+            "Disease::DOID:3070"
+          ],
+          "names": [
+            "Vinblastine",
+            "NR5A1",
+            "SOX2",
+            "malignant glioma"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00570",
+            "Gene::2516",
+            "Pathway::PC7_3084",
+            "Gene::1956",
+            "Disease::DOID:3070"
+          ],
+          "names": [
+            "Vinblastine",
+            "NR5A1",
+            "Developmental Biology",
+            "EGFR",
+            "malignant glioma"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00570",
+            "Gene::2516",
+            "Pathway::PC7_4112",
+            "Gene::1030",
+            "Disease::DOID:3070"
+          ],
+          "names": [
+            "Vinblastine",
+            "NR5A1",
+            "Gene Expression",
+            "CDKN2B",
+            "malignant glioma"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::2516"
+      ],
+      "controls": [
+        [
+          "Gene::51174"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::2516": [
+          2,
+          7
+        ],
+        "Gene::51174": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f1_s17_53_452",
+      "fold": 1,
+      "seed": 17,
+      "disease": "Disease::DOID:363",
+      "compound": "Compound::DB00588",
+      "disease_name": "uterine cancer",
+      "compound_name": "Fluticasone Propionate",
+      "heldout_known": false,
+      "original_rank": [
+        2,
+        2
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_gene",
+          "nodes": [
+            "Compound::DB00588",
+            "Gene::5241",
+            "Disease::DOID:363"
+          ],
+          "names": [
+            "Fluticasone Propionate",
+            "PGR",
+            "uterine cancer"
+          ]
+        },
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00588",
+            "Gene::5241",
+            "Gene::2099",
+            "Disease::DOID:363"
+          ],
+          "names": [
+            "Fluticasone Propionate",
+            "PGR",
+            "ESR1",
+            "uterine cancer"
+          ]
+        },
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00588",
+            "Gene::5241",
+            "Gene::2263",
+            "Disease::DOID:363"
+          ],
+          "names": [
+            "Fluticasone Propionate",
+            "PGR",
+            "FGFR2",
+            "uterine cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00588",
+            "Gene::5241",
+            "Pathway::PC7_2533",
+            "Gene::5241",
+            "Disease::DOID:363"
+          ],
+          "names": [
+            "Fluticasone Propionate",
+            "PGR",
+            "Cellular roles of Anthrax toxin",
+            "PGR",
+            "uterine cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00588",
+            "Gene::5241",
+            "Pathway::PC7_4112",
+            "Gene::1030",
+            "Disease::DOID:363"
+          ],
+          "names": [
+            "Fluticasone Propionate",
+            "PGR",
+            "Gene Expression",
+            "CDKN2B",
+            "uterine cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::5241"
+      ],
+      "controls": [
+        [
+          "Gene::866"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::866": [
+          4,
+          7
+        ],
+        "Gene::5241": [
+          4,
+          8
+        ]
+      }
+    },
+    {
+      "case": "f1_s17_15_850",
+      "fold": 1,
+      "seed": 17,
+      "disease": "Disease::DOID:12236",
+      "compound": "Compound::DB00997",
+      "disease_name": "primary biliary cirrhosis",
+      "compound_name": "Doxorubicin",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_gene",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::4843",
+            "Disease::DOID:12236"
+          ],
+          "names": [
+            "Doxorubicin",
+            "NOS2",
+            "primary biliary cirrhosis"
+          ]
+        },
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::4843",
+            "Gene::7127",
+            "Disease::DOID:12236"
+          ],
+          "names": [
+            "Doxorubicin",
+            "NOS2",
+            "TNFAIP2",
+            "primary biliary cirrhosis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::4843",
+            "Pathway::PC7_1178",
+            "Gene::10891",
+            "Disease::DOID:12236"
+          ],
+          "names": [
+            "Doxorubicin",
+            "NOS2",
+            "ATF-2 transcription factor network",
+            "PPARGC1A",
+            "primary biliary cirrhosis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::4843",
+            "Pathway::PC7_1601",
+            "Gene::4843",
+            "Disease::DOID:12236"
+          ],
+          "names": [
+            "Doxorubicin",
+            "NOS2",
+            "Alpha9 beta1 integrin signaling events",
+            "NOS2",
+            "primary biliary cirrhosis"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::4843"
+      ],
+      "controls": [
+        [
+          "Gene::10327"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::4843": [
+          2,
+          8
+        ],
+        "Gene::10327": [
+          1,
+          8
+        ]
+      }
+    },
+    {
+      "case": "f1_s17_69_505",
+      "fold": 1,
+      "seed": 17,
+      "disease": "Disease::DOID:8893",
+      "compound": "Compound::DB00641",
+      "disease_name": "psoriasis",
+      "compound_name": "Simvastatin",
+      "heldout_known": false,
+      "original_rank": [
+        3,
+        3
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00641",
+            "Gene::1244",
+            "Gene::4790",
+            "Disease::DOID:8893"
+          ],
+          "names": [
+            "Simvastatin",
+            "ABCC2",
+            "NFKB1",
+            "psoriasis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00641",
+            "Gene::1244",
+            "Pathway::PC7_8339",
+            "Gene::10498",
+            "Disease::DOID:8893"
+          ],
+          "names": [
+            "Simvastatin",
+            "ABCC2",
+            "Transmembrane transport of small molecules",
+            "CARM1",
+            "psoriasis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00641",
+            "Gene::1244",
+            "Pathway::WP2289_r78511",
+            "Gene::7421",
+            "Disease::DOID:8893"
+          ],
+          "names": [
+            "Simvastatin",
+            "ABCC2",
+            "Drug Induction of Bile Acid Pathway",
+            "VDR",
+            "psoriasis"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1244"
+      ],
+      "controls": [
+        [
+          "Gene::100861540"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1244": [
+          6,
+          7
+        ],
+        "Gene::100861540": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "case": "f2_s17_4_261",
+      "fold": 2,
+      "seed": 17,
+      "disease": "Disease::DOID:10283",
+      "compound": "Compound::DB00381",
+      "disease_name": "prostate cancer",
+      "compound_name": "Amlodipine",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_gene",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Disease::DOID:10283"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "prostate cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::PC7_2098",
+            "Gene::10",
+            "Disease::DOID:10283"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "Biological oxidations",
+            "NAT2",
+            "prostate cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::PC7_2379",
+            "Gene::1548",
+            "Disease::DOID:10283"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "CYP2E1 reactions",
+            "CYP2A6",
+            "prostate cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1548"
+      ],
+      "controls": [
+        [
+          "Gene::100861540"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1548": [
+          6,
+          7
+        ],
+        "Gene::100861540": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "case": "f2_s17_38_261",
+      "fold": 2,
+      "seed": 17,
+      "disease": "Disease::DOID:219",
+      "compound": "Compound::DB00381",
+      "disease_name": "colon cancer",
+      "compound_name": "Amlodipine",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::PC7_5322",
+            "Gene::2033",
+            "Disease::DOID:219"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "Metabolism",
+            "EP300",
+            "colon cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::WP1601_r84700",
+            "Gene::7157",
+            "Disease::DOID:219"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "Fluoropyrimidine Activity",
+            "TP53",
+            "colon cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1548"
+      ],
+      "controls": [
+        [
+          "Gene::100861540"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1548": [
+          6,
+          7
+        ],
+        "Gene::100861540": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "case": "f2_s17_30_261",
+      "fold": 2,
+      "seed": 17,
+      "disease": "Disease::DOID:1781",
+      "compound": "Compound::DB00381",
+      "disease_name": "thyroid cancer",
+      "compound_name": "Amlodipine",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::PC7_2098",
+            "Gene::6256",
+            "Disease::DOID:1781"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "Biological oxidations",
+            "RXRA",
+            "thyroid cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00381",
+            "Gene::1548",
+            "Pathway::PC7_2905",
+            "Gene::6256",
+            "Disease::DOID:1781"
+          ],
+          "names": [
+            "Amlodipine",
+            "CYP2A6",
+            "Cytochrome P450 - arranged by substrate type",
+            "RXRA",
+            "thyroid cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1548"
+      ],
+      "controls": [
+        [
+          "Gene::100861540"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1548": [
+          6,
+          7
+        ],
+        "Gene::100861540": [
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "case": "f3_s17_29_736",
+      "fold": 3,
+      "seed": 17,
+      "disease": "Disease::DOID:1686",
+      "compound": "Compound::DB00877",
+      "disease_name": "glaucoma",
+      "compound_name": "Sirolimus",
+      "heldout_known": false,
+      "original_rank": [
+        2,
+        2
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00877",
+            "Gene::10599",
+            "Pathway::PC7_5322",
+            "Gene::1545",
+            "Disease::DOID:1686"
+          ],
+          "names": [
+            "Sirolimus",
+            "SLCO1B1",
+            "Metabolism",
+            "CYP1B1",
+            "glaucoma"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00877",
+            "Gene::10599",
+            "Pathway::PC7_5326",
+            "Gene::1545",
+            "Disease::DOID:1686"
+          ],
+          "names": [
+            "Sirolimus",
+            "SLCO1B1",
+            "Metabolism of lipids and lipoproteins",
+            "CYP1B1",
+            "glaucoma"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::10599"
+      ],
+      "controls": [
+        [
+          "Gene::100861540"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::100861540": [
+          6,
+          6
+        ],
+        "Gene::10599": [
+          5,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f3_s17_48_635",
+      "fold": 3,
+      "seed": 17,
+      "disease": "Disease::DOID:3277",
+      "compound": "Compound::DB00773",
+      "disease_name": "thymus cancer",
+      "compound_name": "Etoposide",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00773",
+            "Gene::7155",
+            "Gene::7157",
+            "Disease::DOID:3277"
+          ],
+          "names": [
+            "Etoposide",
+            "TOP2B",
+            "TP53",
+            "thymus cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::7155"
+      ],
+      "controls": [
+        [
+          "Gene::89845"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::89845": [
+          3,
+          7
+        ],
+        "Gene::7155": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f3_s17_59_635",
+      "fold": 3,
+      "seed": 17,
+      "disease": "Disease::DOID:4989",
+      "compound": "Compound::DB00773",
+      "disease_name": "pancreatitis",
+      "compound_name": "Etoposide",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00773",
+            "Gene::2950",
+            "Gene::4193",
+            "Disease::DOID:4989"
+          ],
+          "names": [
+            "Etoposide",
+            "GSTP1",
+            "MDM2",
+            "pancreatitis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00773",
+            "Gene::2950",
+            "Pathway::PC7_2098",
+            "Gene::125",
+            "Disease::DOID:4989"
+          ],
+          "names": [
+            "Etoposide",
+            "GSTP1",
+            "Biological oxidations",
+            "ADH1B",
+            "pancreatitis"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00773",
+            "Gene::2950",
+            "Pathway::PC7_2532",
+            "Gene::3326",
+            "Disease::DOID:4989"
+          ],
+          "names": [
+            "Etoposide",
+            "GSTP1",
+            "Cellular responses to stress",
+            "HSP90AB1",
+            "pancreatitis"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::2950"
+      ],
+      "controls": [
+        [
+          "Gene::7155"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::2950": [
+          3,
+          8
+        ],
+        "Gene::7155": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f4_s17_26_850",
+      "fold": 4,
+      "seed": 17,
+      "disease": "Disease::DOID:14227",
+      "compound": "Compound::DB00997",
+      "disease_name": "azoospermia",
+      "compound_name": "Doxorubicin",
+      "heldout_known": false,
+      "original_rank": [
+        1,
+        1
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00997",
+            "Gene::10928",
+            "Pathway::PC7_7439",
+            "Gene::2492",
+            "Disease::DOID:14227"
+          ],
+          "names": [
+            "Doxorubicin",
+            "RALBP1",
+            "Signaling Pathways",
+            "FSHR",
+            "azoospermia"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::10928"
+      ],
+      "controls": [
+        [
+          "Gene::5447"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::5447": [
+          3,
+          7
+        ],
+        "Gene::10928": [
+          2,
+          7
+        ]
+      }
+    },
+    {
+      "case": "f4_s17_5_320",
+      "fold": 4,
+      "seed": 17,
+      "disease": "Disease::DOID:10534",
+      "compound": "Compound::DB00445",
+      "disease_name": "stomach cancer",
+      "compound_name": "Epirubicin",
+      "heldout_known": true,
+      "original_rank": [
+        3,
+        3
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Gene::1915",
+            "Disease::DOID:10534"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "EEF1A1",
+            "stomach cancer"
+          ]
+        },
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Gene::3329",
+            "Disease::DOID:10534"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "HSPD1",
+            "stomach cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Pathway::PC7_1550",
+            "Gene::6721",
+            "Disease::DOID:10534"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "Activation of gene expression by SREBF (SREBP)",
+            "SREBF2",
+            "stomach cancer"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Pathway::PC7_5322",
+            "Gene::1152",
+            "Disease::DOID:10534"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "Metabolism",
+            "CKB",
+            "stomach cancer"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1717"
+      ],
+      "controls": [
+        [
+          "Gene::1105"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1105": [
+          1,
+          7
+        ],
+        "Gene::1717": [
+          2,
+          8
+        ]
+      }
+    },
+    {
+      "case": "f4_s17_6_320",
+      "fold": 4,
+      "seed": 17,
+      "disease": "Disease::DOID:10652",
+      "compound": "Compound::DB00445",
+      "disease_name": "Alzheimer's disease",
+      "compound_name": "Epirubicin",
+      "heldout_known": false,
+      "original_rank": [
+        2,
+        2
+      ],
+      "graph": "expanded",
+      "paths": [
+        {
+          "type": "gene_interaction",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Gene::3329",
+            "Disease::DOID:10652"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "HSPD1",
+            "Alzheimer's disease"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Pathway::PC7_2565",
+            "Gene::1718",
+            "Disease::DOID:10652"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "Cholesterol biosynthesis",
+            "DHCR24",
+            "Alzheimer's disease"
+          ]
+        },
+        {
+          "type": "shared_pathway",
+          "nodes": [
+            "Compound::DB00445",
+            "Gene::1717",
+            "Pathway::PC7_5322",
+            "Gene::10858",
+            "Disease::DOID:10652"
+          ],
+          "names": [
+            "Epirubicin",
+            "DHCR7",
+            "Metabolism",
+            "CYP46A1",
+            "Alzheimer's disease"
+          ]
+        }
+      ],
+      "target_genes": [
+        "Gene::1717"
+      ],
+      "controls": [
+        [
+          "Gene::1105"
+        ]
+      ],
+      "degree_bins": {
+        "Gene::1105": [
+          1,
+          7
+        ],
+        "Gene::1717": [
+          2,
+          8
+        ]
+      }
+    }
+  ],
+  "skipped_diseases": [],
+  "case_count": 15,
+  "median_paired_deltas": {
+    "logit_drop": 1.8656253814697266e-05,
+    "rank_change_midpoint": 0.0
+  },
+  "selection_uses_known_labels": false,
+  "matched_control_count": 15
+}

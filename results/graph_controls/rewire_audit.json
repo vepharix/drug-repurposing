@@ -1,0 +1,236 @@
+[
+  {
+    "swaps": 4788,
+    "edges": 723,
+    "retained_fraction": 0.022130013831258646,
+    "arm": "target_rewired:20261118:723",
+    "relation": "CbG",
+    "draw": 20261118,
+    "budget": 723
+  },
+  {
+    "swaps": 1912,
+    "edges": 245,
+    "retained_fraction": 0.004081632653061225,
+    "arm": "expression_rewired:20261118:723",
+    "relation": "CuG",
+    "draw": 20261118,
+    "budget": 723
+  },
+  {
+    "swaps": 2057,
+    "edges": 262,
+    "retained_fraction": 0.007633587786259542,
+    "arm": "expression_rewired:20261118:723",
+    "relation": "CdG",
+    "draw": 20261118,
+    "budget": 723
+  },
+  {
+    "swaps": 765,
+    "edges": 98,
+    "retained_fraction": 0.030612244897959183,
+    "arm": "expression_rewired:20261118:723",
+    "relation": "DuG",
+    "draw": 20261118,
+    "budget": 723
+  },
+  {
+    "swaps": 898,
+    "edges": 118,
+    "retained_fraction": 0.025423728813559324,
+    "arm": "expression_rewired:20261118:723",
+    "relation": "DdG",
+    "draw": 20261118,
+    "budget": 723
+  },
+  {
+    "swaps": 18549,
+    "edges": 2893,
+    "retained_fraction": 0.038368475630833045,
+    "arm": "target_rewired:20261118:2893",
+    "relation": "CbG",
+    "draw": 20261118,
+    "budget": 2893
+  },
+  {
+    "swaps": 7708,
+    "edges": 993,
+    "retained_fraction": 0.025176233635448138,
+    "arm": "expression_rewired:20261118:2893",
+    "relation": "CuG",
+    "draw": 20261118,
+    "budget": 2893
+  },
+  {
+    "swaps": 8340,
+    "edges": 1074,
+    "retained_fraction": 0.017690875232774673,
+    "arm": "expression_rewired:20261118:2893",
+    "relation": "CdG",
+    "draw": 20261118,
+    "budget": 2893
+  },
+  {
+    "swaps": 3162,
+    "edges": 408,
+    "retained_fraction": 0.02696078431372549,
+    "arm": "expression_rewired:20261118:2893",
+    "relation": "DuG",
+    "draw": 20261118,
+    "budget": 2893
+  },
+  {
+    "swaps": 3221,
+    "edges": 418,
+    "retained_fraction": 0.02631578947368421,
+    "arm": "expression_rewired:20261118:2893",
+    "relation": "DdG",
+    "draw": 20261118,
+    "budget": 2893
+  },
+  {
+    "swaps": 4814,
+    "edges": 723,
+    "retained_fraction": 0.016597510373443983,
+    "arm": "target_rewired:20261120:723",
+    "relation": "CbG",
+    "draw": 20261120,
+    "budget": 723
+  },
+  {
+    "swaps": 1961,
+    "edges": 249,
+    "retained_fraction": 0.020080321285140562,
+    "arm": "expression_rewired:20261120:723",
+    "relation": "CuG",
+    "draw": 20261120,
+    "budget": 723
+  },
+  {
+    "swaps": 2161,
+    "edges": 276,
+    "retained_fraction": 0.014492753623188406,
+    "arm": "expression_rewired:20261120:723",
+    "relation": "CdG",
+    "draw": 20261120,
+    "budget": 723
+  },
+  {
+    "swaps": 748,
+    "edges": 99,
+    "retained_fraction": 0.06060606060606061,
+    "arm": "expression_rewired:20261120:723",
+    "relation": "DuG",
+    "draw": 20261120,
+    "budget": 723
+  },
+  {
+    "swaps": 755,
+    "edges": 99,
+    "retained_fraction": 0.030303030303030304,
+    "arm": "expression_rewired:20261120:723",
+    "relation": "DdG",
+    "draw": 20261120,
+    "budget": 723
+  },
+  {
+    "swaps": 18533,
+    "edges": 2893,
+    "retained_fraction": 0.03318354649153128,
+    "arm": "target_rewired:20261120:2893",
+    "relation": "CbG",
+    "draw": 20261120,
+    "budget": 2893
+  },
+  {
+    "swaps": 7674,
+    "edges": 982,
+    "retained_fraction": 0.015274949083503055,
+    "arm": "expression_rewired:20261120:2893",
+    "relation": "CuG",
+    "draw": 20261120,
+    "budget": 2893
+  },
+  {
+    "swaps": 8701,
+    "edges": 1125,
+    "retained_fraction": 0.02311111111111111,
+    "arm": "expression_rewired:20261120:2893",
+    "relation": "CdG",
+    "draw": 20261120,
+    "budget": 2893
+  },
+  {
+    "swaps": 3200,
+    "edges": 414,
+    "retained_fraction": 0.03140096618357488,
+    "arm": "expression_rewired:20261120:2893",
+    "relation": "DuG",
+    "draw": 20261120,
+    "budget": 2893
+  },
+  {
+    "swaps": 2844,
+    "edges": 372,
+    "retained_fraction": 0.043010752688172046,
+    "arm": "expression_rewired:20261120:2893",
+    "relation": "DdG",
+    "draw": 20261120,
+    "budget": 2893
+  },
+  {
+    "swaps": 73397,
+    "edges": 11571,
+    "retained_fraction": 0.10327542995419584,
+    "arm": "global",
+    "relation": "CbG",
+    "draw": 20261118,
+    "budget": null
+  },
+  {
+    "swaps": 79622,
+    "edges": 12623,
+    "retained_fraction": 0.11494890279648261,
+    "arm": "global",
+    "relation": "DaG",
+    "draw": 20261118,
+    "budget": null
+  },
+  {
+    "swaps": 571381,
+    "edges": 84372,
+    "retained_fraction": 0.06876688948940407,
+    "arm": "global",
+    "relation": "GpPW",
+    "draw": 20261118,
+    "budget": null
+  },
+  {
+    "swaps": 73326,
+    "edges": 11571,
+    "retained_fraction": 0.09791720681012878,
+    "arm": "global",
+    "relation": "CbG",
+    "draw": 20261120,
+    "budget": null
+  },
+  {
+    "swaps": 79766,
+    "edges": 12623,
+    "retained_fraction": 0.1136021547967995,
+    "arm": "global",
+    "relation": "DaG",
+    "draw": 20261120,
+    "budget": null
+  },
+  {
+    "swaps": 572221,
+    "edges": 84372,
+    "retained_fraction": 0.06703645759256625,
+    "arm": "global",
+    "relation": "GpPW",
+    "draw": 20261120,
+    "budget": null
+  }
+]

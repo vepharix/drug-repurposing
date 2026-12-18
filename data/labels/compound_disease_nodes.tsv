@@ -1,0 +1,1690 @@
+id	name	kind	text
+Compound::DB00014	Goserelin	Compound	Compound: Goserelin
+Compound::DB00035	Desmopressin	Compound	Compound: Desmopressin
+Compound::DB00050	Cetrorelix	Compound	Compound: Cetrorelix
+Compound::DB00091	Cyclosporine	Compound	Compound: Cyclosporine
+Compound::DB00093	Felypressin	Compound	Compound: Felypressin
+Compound::DB00104	Octreotide	Compound	Compound: Octreotide
+Compound::DB00115	Cyanocobalamin	Compound	Compound: Cyanocobalamin
+Compound::DB00116	Tetrahydrofolic acid	Compound	Compound: Tetrahydrofolic acid
+Compound::DB00117	L-Histidine	Compound	Compound: L-Histidine
+Compound::DB00118	S-Adenosylmethionine	Compound	Compound: S-Adenosylmethionine
+Compound::DB00119	Pyruvic acid	Compound	Compound: Pyruvic acid
+Compound::DB00120	L-Phenylalanine	Compound	Compound: L-Phenylalanine
+Compound::DB00121	Biotin	Compound	Compound: Biotin
+Compound::DB00122	Choline	Compound	Compound: Choline
+Compound::DB00123	L-Lysine	Compound	Compound: L-Lysine
+Compound::DB00125	L-Arginine	Compound	Compound: L-Arginine
+Compound::DB00126	Vitamin C	Compound	Compound: Vitamin C
+Compound::DB00127	Spermine	Compound	Compound: Spermine
+Compound::DB00128	L-Aspartic Acid	Compound	Compound: L-Aspartic Acid
+Compound::DB00129	L-Ornithine	Compound	Compound: L-Ornithine
+Compound::DB00130	L-Glutamine	Compound	Compound: L-Glutamine
+Compound::DB00131	Adenosine monophosphate	Compound	Compound: Adenosine monophosphate
+Compound::DB00132	Alpha-Linolenic Acid	Compound	Compound: Alpha-Linolenic Acid
+Compound::DB00133	L-Serine	Compound	Compound: L-Serine
+Compound::DB00134	L-Methionine	Compound	Compound: L-Methionine
+Compound::DB00135	L-Tyrosine	Compound	Compound: L-Tyrosine
+Compound::DB00136	Calcitriol	Compound	Compound: Calcitriol
+Compound::DB00137	Xanthophyll	Compound	Compound: Xanthophyll
+Compound::DB00138	L-Cystine	Compound	Compound: L-Cystine
+Compound::DB00139	Succinic acid	Compound	Compound: Succinic acid
+Compound::DB00140	Riboflavin	Compound	Compound: Riboflavin
+Compound::DB00141	N-Acetyl-D-glucosamine	Compound	Compound: N-Acetyl-D-glucosamine
+Compound::DB00143	Glutathione	Compound	Compound: Glutathione
+Compound::DB00144	Phosphatidylserine	Compound	Compound: Phosphatidylserine
+Compound::DB00145	Glycine	Compound	Compound: Glycine
+Compound::DB00146	Calcidiol	Compound	Compound: Calcidiol
+Compound::DB00147	Pyridoxal	Compound	Compound: Pyridoxal
+Compound::DB00148	Creatine	Compound	Compound: Creatine
+Compound::DB00149	L-Leucine	Compound	Compound: L-Leucine
+Compound::DB00150	L-Tryptophan	Compound	Compound: L-Tryptophan
+Compound::DB00151	L-Cysteine	Compound	Compound: L-Cysteine
+Compound::DB00152	Thiamine	Compound	Compound: Thiamine
+Compound::DB00153	Ergocalciferol	Compound	Compound: Ergocalciferol
+Compound::DB00154	Dihomo-gamma-linolenic acid	Compound	Compound: Dihomo-gamma-linolenic acid
+Compound::DB00155	L-Citrulline	Compound	Compound: L-Citrulline
+Compound::DB00156	L-Threonine	Compound	Compound: L-Threonine
+Compound::DB00158	Folic Acid	Compound	Compound: Folic Acid
+Compound::DB00159	Icosapent	Compound	Compound: Icosapent
+Compound::DB00160	L-Alanine	Compound	Compound: L-Alanine
+Compound::DB00161	L-Valine	Compound	Compound: L-Valine
+Compound::DB00162	Vitamin A	Compound	Compound: Vitamin A
+Compound::DB00163	Vitamin E	Compound	Compound: Vitamin E
+Compound::DB00165	Pyridoxine	Compound	Compound: Pyridoxine
+Compound::DB00166	Lipoic Acid	Compound	Compound: Lipoic Acid
+Compound::DB00167	L-Isoleucine	Compound	Compound: L-Isoleucine
+Compound::DB00168	Aspartame	Compound	Compound: Aspartame
+Compound::DB00169	Cholecalciferol	Compound	Compound: Cholecalciferol
+Compound::DB00170	Menadione	Compound	Compound: Menadione
+Compound::DB00171	Adenosine triphosphate	Compound	Compound: Adenosine triphosphate
+Compound::DB00172	L-Proline	Compound	Compound: L-Proline
+Compound::DB00173	Adenine	Compound	Compound: Adenine
+Compound::DB00174	L-Asparagine	Compound	Compound: L-Asparagine
+Compound::DB00175	Pravastatin	Compound	Compound: Pravastatin
+Compound::DB00176	Fluvoxamine	Compound	Compound: Fluvoxamine
+Compound::DB00177	Valsartan	Compound	Compound: Valsartan
+Compound::DB00178	Ramipril	Compound	Compound: Ramipril
+Compound::DB00179	Masoprocol	Compound	Compound: Masoprocol
+Compound::DB00180	Flunisolide	Compound	Compound: Flunisolide
+Compound::DB00181	Baclofen	Compound	Compound: Baclofen
+Compound::DB00182	Amphetamine	Compound	Compound: Amphetamine
+Compound::DB00183	Pentagastrin	Compound	Compound: Pentagastrin
+Compound::DB00184	Nicotine	Compound	Compound: Nicotine
+Compound::DB00185	Cevimeline	Compound	Compound: Cevimeline
+Compound::DB00186	Lorazepam	Compound	Compound: Lorazepam
+Compound::DB00187	Esmolol	Compound	Compound: Esmolol
+Compound::DB00188	Bortezomib	Compound	Compound: Bortezomib
+Compound::DB00189	Ethchlorvynol	Compound	Compound: Ethchlorvynol
+Compound::DB00190	Carbidopa	Compound	Compound: Carbidopa
+Compound::DB00191	Phentermine	Compound	Compound: Phentermine
+Compound::DB00192	Indecainide	Compound	Compound: Indecainide
+Compound::DB00193	Tramadol	Compound	Compound: Tramadol
+Compound::DB00194	Vidarabine	Compound	Compound: Vidarabine
+Compound::DB00195	Betaxolol	Compound	Compound: Betaxolol
+Compound::DB00196	Fluconazole	Compound	Compound: Fluconazole
+Compound::DB00198	Oseltamivir	Compound	Compound: Oseltamivir
+Compound::DB00199	Erythromycin	Compound	Compound: Erythromycin
+Compound::DB00200	Hydroxocobalamin	Compound	Compound: Hydroxocobalamin
+Compound::DB00201	Caffeine	Compound	Compound: Caffeine
+Compound::DB00202	Succinylcholine	Compound	Compound: Succinylcholine
+Compound::DB00203	Sildenafil	Compound	Compound: Sildenafil
+Compound::DB00204	Dofetilide	Compound	Compound: Dofetilide
+Compound::DB00205	Pyrimethamine	Compound	Compound: Pyrimethamine
+Compound::DB00206	Reserpine	Compound	Compound: Reserpine
+Compound::DB00207	Azithromycin	Compound	Compound: Azithromycin
+Compound::DB00208	Ticlopidine	Compound	Compound: Ticlopidine
+Compound::DB00209	Trospium	Compound	Compound: Trospium
+Compound::DB00210	Adapalene	Compound	Compound: Adapalene
+Compound::DB00211	Midodrine	Compound	Compound: Midodrine
+Compound::DB00212	Remikiren	Compound	Compound: Remikiren
+Compound::DB00213	Pantoprazole	Compound	Compound: Pantoprazole
+Compound::DB00214	Torasemide	Compound	Compound: Torasemide
+Compound::DB00215	Citalopram	Compound	Compound: Citalopram
+Compound::DB00216	Eletriptan	Compound	Compound: Eletriptan
+Compound::DB00217	Bethanidine	Compound	Compound: Bethanidine
+Compound::DB00218	Moxifloxacin	Compound	Compound: Moxifloxacin
+Compound::DB00219	Oxyphenonium	Compound	Compound: Oxyphenonium
+Compound::DB00220	Nelfinavir	Compound	Compound: Nelfinavir
+Compound::DB00221	Isoetarine	Compound	Compound: Isoetarine
+Compound::DB00222	Glimepiride	Compound	Compound: Glimepiride
+Compound::DB00223	Diflorasone	Compound	Compound: Diflorasone
+Compound::DB00224	Indinavir	Compound	Compound: Indinavir
+Compound::DB00225	Gadodiamide	Compound	Compound: Gadodiamide
+Compound::DB00226	Guanadrel	Compound	Compound: Guanadrel
+Compound::DB00227	Lovastatin	Compound	Compound: Lovastatin
+Compound::DB00228	Enflurane	Compound	Compound: Enflurane
+Compound::DB00229	Cefotiam	Compound	Compound: Cefotiam
+Compound::DB00230	Pregabalin	Compound	Compound: Pregabalin
+Compound::DB00231	Temazepam	Compound	Compound: Temazepam
+Compound::DB00232	Methyclothiazide	Compound	Compound: Methyclothiazide
+Compound::DB00233	Aminosalicylic Acid	Compound	Compound: Aminosalicylic Acid
+Compound::DB00234	Reboxetine	Compound	Compound: Reboxetine
+Compound::DB00235	Milrinone	Compound	Compound: Milrinone
+Compound::DB00236	Pipobroman	Compound	Compound: Pipobroman
+Compound::DB00237	Butabarbital	Compound	Compound: Butabarbital
+Compound::DB00238	Nevirapine	Compound	Compound: Nevirapine
+Compound::DB00239	Oxiconazole	Compound	Compound: Oxiconazole
+Compound::DB00240	Alclometasone	Compound	Compound: Alclometasone
+Compound::DB00241	Butalbital	Compound	Compound: Butalbital
+Compound::DB00242	Cladribine	Compound	Compound: Cladribine
+Compound::DB00243	Ranolazine	Compound	Compound: Ranolazine
+Compound::DB00244	Mesalazine	Compound	Compound: Mesalazine
+Compound::DB00245	Benzatropine	Compound	Compound: Benzatropine
+Compound::DB00246	Ziprasidone	Compound	Compound: Ziprasidone
+Compound::DB00247	Methysergide	Compound	Compound: Methysergide
+Compound::DB00248	Cabergoline	Compound	Compound: Cabergoline
+Compound::DB00249	Idoxuridine	Compound	Compound: Idoxuridine
+Compound::DB00250	Dapsone	Compound	Compound: Dapsone
+Compound::DB00251	Terconazole	Compound	Compound: Terconazole
+Compound::DB00252	Phenytoin	Compound	Compound: Phenytoin
+Compound::DB00253	Medrysone	Compound	Compound: Medrysone
+Compound::DB00254	Doxycycline	Compound	Compound: Doxycycline
+Compound::DB00255	Diethylstilbestrol	Compound	Compound: Diethylstilbestrol
+Compound::DB00256	Lymecycline	Compound	Compound: Lymecycline
+Compound::DB00257	Clotrimazole	Compound	Compound: Clotrimazole
+Compound::DB00258	Calcium Acetate	Compound	Compound: Calcium Acetate
+Compound::DB00259	Sulfanilamide	Compound	Compound: Sulfanilamide
+Compound::DB00260	Cycloserine	Compound	Compound: Cycloserine
+Compound::DB00261	Anagrelide	Compound	Compound: Anagrelide
+Compound::DB00262	Carmustine	Compound	Compound: Carmustine
+Compound::DB00263	Sulfisoxazole	Compound	Compound: Sulfisoxazole
+Compound::DB00264	Metoprolol	Compound	Compound: Metoprolol
+Compound::DB00265	Crotamiton	Compound	Compound: Crotamiton
+Compound::DB00266	Dicoumarol	Compound	Compound: Dicoumarol
+Compound::DB00267	Cefmenoxime	Compound	Compound: Cefmenoxime
+Compound::DB00268	Ropinirole	Compound	Compound: Ropinirole
+Compound::DB00270	Isradipine	Compound	Compound: Isradipine
+Compound::DB00271	Diatrizoate	Compound	Compound: Diatrizoate
+Compound::DB00272	Betazole	Compound	Compound: Betazole
+Compound::DB00273	Topiramate	Compound	Compound: Topiramate
+Compound::DB00274	Cefmetazole	Compound	Compound: Cefmetazole
+Compound::DB00275	Olmesartan	Compound	Compound: Olmesartan
+Compound::DB00276	Amsacrine	Compound	Compound: Amsacrine
+Compound::DB00277	Theophylline	Compound	Compound: Theophylline
+Compound::DB00278	Argatroban	Compound	Compound: Argatroban
+Compound::DB00279	Liothyronine	Compound	Compound: Liothyronine
+Compound::DB00280	Disopyramide	Compound	Compound: Disopyramide
+Compound::DB00281	Lidocaine	Compound	Compound: Lidocaine
+Compound::DB00282	Pamidronate	Compound	Compound: Pamidronate
+Compound::DB00283	Clemastine	Compound	Compound: Clemastine
+Compound::DB00284	Acarbose	Compound	Compound: Acarbose
+Compound::DB00285	Venlafaxine	Compound	Compound: Venlafaxine
+Compound::DB00286	Conjugated Estrogens	Compound	Compound: Conjugated Estrogens
+Compound::DB00287	Travoprost	Compound	Compound: Travoprost
+Compound::DB00288	Amcinonide	Compound	Compound: Amcinonide
+Compound::DB00289	Atomoxetine	Compound	Compound: Atomoxetine
+Compound::DB00290	Bleomycin	Compound	Compound: Bleomycin
+Compound::DB00291	Chlorambucil	Compound	Compound: Chlorambucil
+Compound::DB00292	Etomidate	Compound	Compound: Etomidate
+Compound::DB00293	Raltitrexed	Compound	Compound: Raltitrexed
+Compound::DB00294	Etonogestrel	Compound	Compound: Etonogestrel
+Compound::DB00295	Morphine	Compound	Compound: Morphine
+Compound::DB00296	Ropivacaine	Compound	Compound: Ropivacaine
+Compound::DB00297	Bupivacaine	Compound	Compound: Bupivacaine
+Compound::DB00298	Dapiprazole	Compound	Compound: Dapiprazole
+Compound::DB00299	Penciclovir	Compound	Compound: Penciclovir
+Compound::DB00300	Tenofovir	Compound	Compound: Tenofovir
+Compound::DB00301	Flucloxacillin	Compound	Compound: Flucloxacillin
+Compound::DB00302	Tranexamic Acid	Compound	Compound: Tranexamic Acid
+Compound::DB00303	Ertapenem	Compound	Compound: Ertapenem
+Compound::DB00304	Desogestrel	Compound	Compound: Desogestrel
+Compound::DB00305	Mitomycin	Compound	Compound: Mitomycin
+Compound::DB00306	Talbutal	Compound	Compound: Talbutal
+Compound::DB00307	Bexarotene	Compound	Compound: Bexarotene
+Compound::DB00308	Ibutilide	Compound	Compound: Ibutilide
+Compound::DB00309	Vindesine	Compound	Compound: Vindesine
+Compound::DB00310	Chlorthalidone	Compound	Compound: Chlorthalidone
+Compound::DB00312	Pentobarbital	Compound	Compound: Pentobarbital
+Compound::DB00313	Valproic Acid	Compound	Compound: Valproic Acid
+Compound::DB00314	Capreomycin	Compound	Compound: Capreomycin
+Compound::DB00315	Zolmitriptan	Compound	Compound: Zolmitriptan
+Compound::DB00316	Acetaminophen	Compound	Compound: Acetaminophen
+Compound::DB00317	Gefitinib	Compound	Compound: Gefitinib
+Compound::DB00318	Codeine	Compound	Compound: Codeine
+Compound::DB00319	Piperacillin	Compound	Compound: Piperacillin
+Compound::DB00320	Dihydroergotamine	Compound	Compound: Dihydroergotamine
+Compound::DB00321	Amitriptyline	Compound	Compound: Amitriptyline
+Compound::DB00322	Floxuridine	Compound	Compound: Floxuridine
+Compound::DB00323	Tolcapone	Compound	Compound: Tolcapone
+Compound::DB00324	Fluorometholone	Compound	Compound: Fluorometholone
+Compound::DB00325	Nitroprusside	Compound	Compound: Nitroprusside
+Compound::DB00326	Calcium Gluceptate	Compound	Compound: Calcium Gluceptate
+Compound::DB00327	Hydromorphone	Compound	Compound: Hydromorphone
+Compound::DB00328	Indomethacin	Compound	Compound: Indomethacin
+Compound::DB00330	Ethambutol	Compound	Compound: Ethambutol
+Compound::DB00331	Metformin	Compound	Compound: Metformin
+Compound::DB00332	Ipratropium bromide	Compound	Compound: Ipratropium bromide
+Compound::DB00333	Methadone	Compound	Compound: Methadone
+Compound::DB00334	Olanzapine	Compound	Compound: Olanzapine
+Compound::DB00335	Atenolol	Compound	Compound: Atenolol
+Compound::DB00336	Nitrofural	Compound	Compound: Nitrofural
+Compound::DB00337	Pimecrolimus	Compound	Compound: Pimecrolimus
+Compound::DB00338	Omeprazole	Compound	Compound: Omeprazole
+Compound::DB00339	Pyrazinamide	Compound	Compound: Pyrazinamide
+Compound::DB00340	Metixene	Compound	Compound: Metixene
+Compound::DB00341	Cetirizine	Compound	Compound: Cetirizine
+Compound::DB00343	Diltiazem	Compound	Compound: Diltiazem
+Compound::DB00344	Protriptyline	Compound	Compound: Protriptyline
+Compound::DB00345	Aminohippurate	Compound	Compound: Aminohippurate
+Compound::DB00346	Alfuzosin	Compound	Compound: Alfuzosin
+Compound::DB00347	Trimethadione	Compound	Compound: Trimethadione
+Compound::DB00348	Nitisinone	Compound	Compound: Nitisinone
+Compound::DB00349	Clobazam	Compound	Compound: Clobazam
+Compound::DB00350	Minoxidil	Compound	Compound: Minoxidil
+Compound::DB00351	Megestrol acetate	Compound	Compound: Megestrol acetate
+Compound::DB00352	Tioguanine	Compound	Compound: Tioguanine
+Compound::DB00353	Methylergometrine	Compound	Compound: Methylergometrine
+Compound::DB00354	Buclizine	Compound	Compound: Buclizine
+Compound::DB00355	Aztreonam	Compound	Compound: Aztreonam
+Compound::DB00356	Chlorzoxazone	Compound	Compound: Chlorzoxazone
+Compound::DB00357	Aminoglutethimide	Compound	Compound: Aminoglutethimide
+Compound::DB00358	Mefloquine	Compound	Compound: Mefloquine
+Compound::DB00359	Sulfadiazine	Compound	Compound: Sulfadiazine
+Compound::DB00360	Tetrahydrobiopterin	Compound	Compound: Tetrahydrobiopterin
+Compound::DB00361	Vinorelbine	Compound	Compound: Vinorelbine
+Compound::DB00362	Anidulafungin	Compound	Compound: Anidulafungin
+Compound::DB00363	Clozapine	Compound	Compound: Clozapine
+Compound::DB00364	Sucralfate	Compound	Compound: Sucralfate
+Compound::DB00366	Doxylamine	Compound	Compound: Doxylamine
+Compound::DB00367	Levonorgestrel	Compound	Compound: Levonorgestrel
+Compound::DB00368	Norepinephrine	Compound	Compound: Norepinephrine
+Compound::DB00369	Cidofovir	Compound	Compound: Cidofovir
+Compound::DB00370	Mirtazapine	Compound	Compound: Mirtazapine
+Compound::DB00371	Meprobamate	Compound	Compound: Meprobamate
+Compound::DB00373	Timolol	Compound	Compound: Timolol
+Compound::DB00374	Treprostinil	Compound	Compound: Treprostinil
+Compound::DB00375	Colestipol	Compound	Compound: Colestipol
+Compound::DB00376	Trihexyphenidyl	Compound	Compound: Trihexyphenidyl
+Compound::DB00377	Palonosetron	Compound	Compound: Palonosetron
+Compound::DB00378	Dydrogesterone	Compound	Compound: Dydrogesterone
+Compound::DB00379	Mexiletine	Compound	Compound: Mexiletine
+Compound::DB00380	Dexrazoxane	Compound	Compound: Dexrazoxane
+Compound::DB00381	Amlodipine	Compound	Compound: Amlodipine
+Compound::DB00383	Oxyphencyclimine	Compound	Compound: Oxyphencyclimine
+Compound::DB00384	Triamterene	Compound	Compound: Triamterene
+Compound::DB00385	Valrubicin	Compound	Compound: Valrubicin
+Compound::DB00387	Procyclidine	Compound	Compound: Procyclidine
+Compound::DB00388	Phenylephrine	Compound	Compound: Phenylephrine
+Compound::DB00389	Carbimazole	Compound	Compound: Carbimazole
+Compound::DB00390	Digoxin	Compound	Compound: Digoxin
+Compound::DB00391	Sulpiride	Compound	Compound: Sulpiride
+Compound::DB00392	Ethopropazine	Compound	Compound: Ethopropazine
+Compound::DB00393	Nimodipine	Compound	Compound: Nimodipine
+Compound::DB00394	Beclomethasone	Compound	Compound: Beclomethasone
+Compound::DB00395	Carisoprodol	Compound	Compound: Carisoprodol
+Compound::DB00396	Progesterone	Compound	Compound: Progesterone
+Compound::DB00397	Phenylpropanolamine	Compound	Compound: Phenylpropanolamine
+Compound::DB00398	Sorafenib	Compound	Compound: Sorafenib
+Compound::DB00399	Zoledronate	Compound	Compound: Zoledronate
+Compound::DB00400	Griseofulvin	Compound	Compound: Griseofulvin
+Compound::DB00401	Nisoldipine	Compound	Compound: Nisoldipine
+Compound::DB00402	Eszopiclone	Compound	Compound: Eszopiclone
+Compound::DB00403	Ceruletide	Compound	Compound: Ceruletide
+Compound::DB00404	Alprazolam	Compound	Compound: Alprazolam
+Compound::DB00405	Dexbrompheniramine	Compound	Compound: Dexbrompheniramine
+Compound::DB00406	Gentian Violet	Compound	Compound: Gentian Violet
+Compound::DB00407	Ardeparin	Compound	Compound: Ardeparin
+Compound::DB00408	Loxapine	Compound	Compound: Loxapine
+Compound::DB00409	Remoxipride	Compound	Compound: Remoxipride
+Compound::DB00410	Mupirocin	Compound	Compound: Mupirocin
+Compound::DB00411	Carbachol	Compound	Compound: Carbachol
+Compound::DB00412	Rosiglitazone	Compound	Compound: Rosiglitazone
+Compound::DB00413	Pramipexole	Compound	Compound: Pramipexole
+Compound::DB00415	Ampicillin	Compound	Compound: Ampicillin
+Compound::DB00417	Penicillin V	Compound	Compound: Penicillin V
+Compound::DB00418	Secobarbital	Compound	Compound: Secobarbital
+Compound::DB00419	Miglustat	Compound	Compound: Miglustat
+Compound::DB00420	Promazine	Compound	Compound: Promazine
+Compound::DB00421	Spironolactone	Compound	Compound: Spironolactone
+Compound::DB00422	Methylphenidate	Compound	Compound: Methylphenidate
+Compound::DB00423	Methocarbamol	Compound	Compound: Methocarbamol
+Compound::DB00424	Hyoscyamine	Compound	Compound: Hyoscyamine
+Compound::DB00425	Zolpidem	Compound	Compound: Zolpidem
+Compound::DB00426	Famciclovir	Compound	Compound: Famciclovir
+Compound::DB00427	Triprolidine	Compound	Compound: Triprolidine
+Compound::DB00428	Streptozocin	Compound	Compound: Streptozocin
+Compound::DB00429	Carboprost Tromethamine	Compound	Compound: Carboprost Tromethamine
+Compound::DB00430	Cefpiramide	Compound	Compound: Cefpiramide
+Compound::DB00431	Lindane	Compound	Compound: Lindane
+Compound::DB00432	Trifluridine	Compound	Compound: Trifluridine
+Compound::DB00433	Prochlorperazine	Compound	Compound: Prochlorperazine
+Compound::DB00434	Cyproheptadine	Compound	Compound: Cyproheptadine
+Compound::DB00435	Nitric Oxide	Compound	Compound: Nitric Oxide
+Compound::DB00436	Bendroflumethiazide	Compound	Compound: Bendroflumethiazide
+Compound::DB00437	Allopurinol	Compound	Compound: Allopurinol
+Compound::DB00438	Ceftazidime	Compound	Compound: Ceftazidime
+Compound::DB00440	Trimethoprim	Compound	Compound: Trimethoprim
+Compound::DB00441	Gemcitabine	Compound	Compound: Gemcitabine
+Compound::DB00442	Entecavir	Compound	Compound: Entecavir
+Compound::DB00443	Betamethasone	Compound	Compound: Betamethasone
+Compound::DB00444	Teniposide	Compound	Compound: Teniposide
+Compound::DB00445	Epirubicin	Compound	Compound: Epirubicin
+Compound::DB00446	Chloramphenicol	Compound	Compound: Chloramphenicol
+Compound::DB00448	Lansoprazole	Compound	Compound: Lansoprazole
+Compound::DB00449	Dipivefrin	Compound	Compound: Dipivefrin
+Compound::DB00450	Droperidol	Compound	Compound: Droperidol
+Compound::DB00451	Levothyroxine	Compound	Compound: Levothyroxine
+Compound::DB00452	Framycetin	Compound	Compound: Framycetin
+Compound::DB00453	Clomocycline	Compound	Compound: Clomocycline
+Compound::DB00454	Pethidine	Compound	Compound: Pethidine
+Compound::DB00455	Loratadine	Compound	Compound: Loratadine
+Compound::DB00456	Cefalotin	Compound	Compound: Cefalotin
+Compound::DB00457	Prazosin	Compound	Compound: Prazosin
+Compound::DB00458	Imipramine	Compound	Compound: Imipramine
+Compound::DB00459	Acitretin	Compound	Compound: Acitretin
+Compound::DB00460	Verteporfin	Compound	Compound: Verteporfin
+Compound::DB00461	Nabumetone	Compound	Compound: Nabumetone
+Compound::DB00462	Methylscopolamine bromide	Compound	Compound: Methylscopolamine bromide
+Compound::DB00464	Sodium Tetradecyl Sulfate	Compound	Compound: Sodium Tetradecyl Sulfate
+Compound::DB00465	Ketorolac	Compound	Compound: Ketorolac
+Compound::DB00467	Enoxacin	Compound	Compound: Enoxacin
+Compound::DB00468	Quinine	Compound	Compound: Quinine
+Compound::DB00469	Tenoxicam	Compound	Compound: Tenoxicam
+Compound::DB00470	Dronabinol	Compound	Compound: Dronabinol
+Compound::DB00471	Montelukast	Compound	Compound: Montelukast
+Compound::DB00472	Fluoxetine	Compound	Compound: Fluoxetine
+Compound::DB00473	Hexylcaine	Compound	Compound: Hexylcaine
+Compound::DB00474	Methohexital	Compound	Compound: Methohexital
+Compound::DB00475	Chlordiazepoxide	Compound	Compound: Chlordiazepoxide
+Compound::DB00476	Duloxetine	Compound	Compound: Duloxetine
+Compound::DB00477	Chlorpromazine	Compound	Compound: Chlorpromazine
+Compound::DB00478	Rimantadine	Compound	Compound: Rimantadine
+Compound::DB00479	Amikacin	Compound	Compound: Amikacin
+Compound::DB00480	Lenalidomide	Compound	Compound: Lenalidomide
+Compound::DB00481	Raloxifene	Compound	Compound: Raloxifene
+Compound::DB00482	Celecoxib	Compound	Compound: Celecoxib
+Compound::DB00483	Gallamine Triethiodide	Compound	Compound: Gallamine Triethiodide
+Compound::DB00484	Brimonidine	Compound	Compound: Brimonidine
+Compound::DB00485	Dicloxacillin	Compound	Compound: Dicloxacillin
+Compound::DB00486	Nabilone	Compound	Compound: Nabilone
+Compound::DB00487	Pefloxacin	Compound	Compound: Pefloxacin
+Compound::DB00488	Altretamine	Compound	Compound: Altretamine
+Compound::DB00489	Sotalol	Compound	Compound: Sotalol
+Compound::DB00490	Buspirone	Compound	Compound: Buspirone
+Compound::DB00491	Miglitol	Compound	Compound: Miglitol
+Compound::DB00492	Fosinopril	Compound	Compound: Fosinopril
+Compound::DB00493	Cefotaxime	Compound	Compound: Cefotaxime
+Compound::DB00494	Entacapone	Compound	Compound: Entacapone
+Compound::DB00495	Zidovudine	Compound	Compound: Zidovudine
+Compound::DB00496	Darifenacin	Compound	Compound: Darifenacin
+Compound::DB00497	Oxycodone	Compound	Compound: Oxycodone
+Compound::DB00498	Phenindione	Compound	Compound: Phenindione
+Compound::DB00499	Flutamide	Compound	Compound: Flutamide
+Compound::DB00500	Tolmetin	Compound	Compound: Tolmetin
+Compound::DB00501	Cimetidine	Compound	Compound: Cimetidine
+Compound::DB00502	Haloperidol	Compound	Compound: Haloperidol
+Compound::DB00503	Ritonavir	Compound	Compound: Ritonavir
+Compound::DB00504	Levallorphan	Compound	Compound: Levallorphan
+Compound::DB00507	Nitazoxanide	Compound	Compound: Nitazoxanide
+Compound::DB00508	Triflupromazine	Compound	Compound: Triflupromazine
+Compound::DB00509	Dextrothyroxine	Compound	Compound: Dextrothyroxine
+Compound::DB00511	Acetyldigitoxin	Compound	Compound: Acetyldigitoxin
+Compound::DB00512	Vancomycin	Compound	Compound: Vancomycin
+Compound::DB00513	Aminocaproic Acid	Compound	Compound: Aminocaproic Acid
+Compound::DB00514	Dextromethorphan	Compound	Compound: Dextromethorphan
+Compound::DB00515	Cisplatin	Compound	Compound: Cisplatin
+Compound::DB00516	Bentoquatam	Compound	Compound: Bentoquatam
+Compound::DB00517	Anisotropine Methylbromide	Compound	Compound: Anisotropine Methylbromide
+Compound::DB00518	Albendazole	Compound	Compound: Albendazole
+Compound::DB00519	Trandolapril	Compound	Compound: Trandolapril
+Compound::DB00520	Caspofungin	Compound	Compound: Caspofungin
+Compound::DB00521	Carteolol	Compound	Compound: Carteolol
+Compound::DB00523	Alitretinoin	Compound	Compound: Alitretinoin
+Compound::DB00524	Metolazone	Compound	Compound: Metolazone
+Compound::DB00525	Tolnaftate	Compound	Compound: Tolnaftate
+Compound::DB00526	Oxaliplatin	Compound	Compound: Oxaliplatin
+Compound::DB00527	Cinchocaine	Compound	Compound: Cinchocaine
+Compound::DB00528	Lercanidipine	Compound	Compound: Lercanidipine
+Compound::DB00529	Foscarnet	Compound	Compound: Foscarnet
+Compound::DB00530	Erlotinib	Compound	Compound: Erlotinib
+Compound::DB00531	Cyclophosphamide	Compound	Compound: Cyclophosphamide
+Compound::DB00534	Chlormerodrin	Compound	Compound: Chlormerodrin
+Compound::DB00535	Cefdinir	Compound	Compound: Cefdinir
+Compound::DB00536	Guanidine	Compound	Compound: Guanidine
+Compound::DB00537	Ciprofloxacin	Compound	Compound: Ciprofloxacin
+Compound::DB00538	Gadoversetamide	Compound	Compound: Gadoversetamide
+Compound::DB00539	Toremifene	Compound	Compound: Toremifene
+Compound::DB00540	Nortriptyline	Compound	Compound: Nortriptyline
+Compound::DB00541	Vincristine	Compound	Compound: Vincristine
+Compound::DB00542	Benazepril	Compound	Compound: Benazepril
+Compound::DB00543	Amoxapine	Compound	Compound: Amoxapine
+Compound::DB00544	Fluorouracil	Compound	Compound: Fluorouracil
+Compound::DB00545	Pyridostigmine	Compound	Compound: Pyridostigmine
+Compound::DB00546	Adinazolam	Compound	Compound: Adinazolam
+Compound::DB00547	Desoximetasone	Compound	Compound: Desoximetasone
+Compound::DB00548	Azelaic Acid	Compound	Compound: Azelaic Acid
+Compound::DB00549	Zafirlukast	Compound	Compound: Zafirlukast
+Compound::DB00550	Propylthiouracil	Compound	Compound: Propylthiouracil
+Compound::DB00551	Acetohydroxamic Acid	Compound	Compound: Acetohydroxamic Acid
+Compound::DB00552	Pentostatin	Compound	Compound: Pentostatin
+Compound::DB00553	Methoxsalen	Compound	Compound: Methoxsalen
+Compound::DB00554	Piroxicam	Compound	Compound: Piroxicam
+Compound::DB00555	Lamotrigine	Compound	Compound: Lamotrigine
+Compound::DB00556	Perflutren	Compound	Compound: Perflutren
+Compound::DB00557	Hydroxyzine	Compound	Compound: Hydroxyzine
+Compound::DB00558	Zanamivir	Compound	Compound: Zanamivir
+Compound::DB00559	Bosentan	Compound	Compound: Bosentan
+Compound::DB00560	Tigecycline	Compound	Compound: Tigecycline
+Compound::DB00561	Doxapram	Compound	Compound: Doxapram
+Compound::DB00562	Benzthiazide	Compound	Compound: Benzthiazide
+Compound::DB00563	Methotrexate	Compound	Compound: Methotrexate
+Compound::DB00564	Carbamazepine	Compound	Compound: Carbamazepine
+Compound::DB00565	Cisatracurium Besylate	Compound	Compound: Cisatracurium Besylate
+Compound::DB00566	Succimer	Compound	Compound: Succimer
+Compound::DB00567	Cephalexin	Compound	Compound: Cephalexin
+Compound::DB00568	Cinnarizine	Compound	Compound: Cinnarizine
+Compound::DB00569	Fondaparinux sodium	Compound	Compound: Fondaparinux sodium
+Compound::DB00570	Vinblastine	Compound	Compound: Vinblastine
+Compound::DB00571	Propranolol	Compound	Compound: Propranolol
+Compound::DB00572	Atropine	Compound	Compound: Atropine
+Compound::DB00573	Fenoprofen	Compound	Compound: Fenoprofen
+Compound::DB00575	Clonidine	Compound	Compound: Clonidine
+Compound::DB00576	Sulfamethizole	Compound	Compound: Sulfamethizole
+Compound::DB00577	Valaciclovir	Compound	Compound: Valaciclovir
+Compound::DB00578	Carbenicillin	Compound	Compound: Carbenicillin
+Compound::DB00579	Mazindol	Compound	Compound: Mazindol
+Compound::DB00581	Lactulose	Compound	Compound: Lactulose
+Compound::DB00582	Voriconazole	Compound	Compound: Voriconazole
+Compound::DB00583	L-Carnitine	Compound	Compound: L-Carnitine
+Compound::DB00584	Enalapril	Compound	Compound: Enalapril
+Compound::DB00585	Nizatidine	Compound	Compound: Nizatidine
+Compound::DB00586	Diclofenac	Compound	Compound: Diclofenac
+Compound::DB00587	Cinalukast	Compound	Compound: Cinalukast
+Compound::DB00588	Fluticasone Propionate	Compound	Compound: Fluticasone Propionate
+Compound::DB00589	Lisuride	Compound	Compound: Lisuride
+Compound::DB00590	Doxazosin	Compound	Compound: Doxazosin
+Compound::DB00591	Fluocinolone Acetonide	Compound	Compound: Fluocinolone Acetonide
+Compound::DB00592	Piperazine	Compound	Compound: Piperazine
+Compound::DB00593	Ethosuximide	Compound	Compound: Ethosuximide
+Compound::DB00594	Amiloride	Compound	Compound: Amiloride
+Compound::DB00595	Oxytetracycline	Compound	Compound: Oxytetracycline
+Compound::DB00596	Halobetasol Propionate	Compound	Compound: Halobetasol Propionate
+Compound::DB00597	Gadoteridol	Compound	Compound: Gadoteridol
+Compound::DB00598	Labetalol	Compound	Compound: Labetalol
+Compound::DB00599	Thiopental	Compound	Compound: Thiopental
+Compound::DB00600	Monobenzone	Compound	Compound: Monobenzone
+Compound::DB00601	Linezolid	Compound	Compound: Linezolid
+Compound::DB00602	Ivermectin	Compound	Compound: Ivermectin
+Compound::DB00603	Medroxyprogesterone Acetate	Compound	Compound: Medroxyprogesterone Acetate
+Compound::DB00604	Cisapride	Compound	Compound: Cisapride
+Compound::DB00605	Sulindac	Compound	Compound: Sulindac
+Compound::DB00606	Cyclothiazide	Compound	Compound: Cyclothiazide
+Compound::DB00607	Nafcillin	Compound	Compound: Nafcillin
+Compound::DB00608	Chloroquine	Compound	Compound: Chloroquine
+Compound::DB00609	Ethionamide	Compound	Compound: Ethionamide
+Compound::DB00610	Metaraminol	Compound	Compound: Metaraminol
+Compound::DB00611	Butorphanol	Compound	Compound: Butorphanol
+Compound::DB00612	Bisoprolol	Compound	Compound: Bisoprolol
+Compound::DB00613	Amodiaquine	Compound	Compound: Amodiaquine
+Compound::DB00614	Furazolidone	Compound	Compound: Furazolidone
+Compound::DB00615	Rifabutin	Compound	Compound: Rifabutin
+Compound::DB00616	Candoxatril	Compound	Compound: Candoxatril
+Compound::DB00617	Paramethadione	Compound	Compound: Paramethadione
+Compound::DB00618	Demeclocycline	Compound	Compound: Demeclocycline
+Compound::DB00619	Imatinib	Compound	Compound: Imatinib
+Compound::DB00620	Triamcinolone	Compound	Compound: Triamcinolone
+Compound::DB00621	Oxandrolone	Compound	Compound: Oxandrolone
+Compound::DB00622	Nicardipine	Compound	Compound: Nicardipine
+Compound::DB00623	Fluphenazine	Compound	Compound: Fluphenazine
+Compound::DB00624	Testosterone	Compound	Compound: Testosterone
+Compound::DB00625	Efavirenz	Compound	Compound: Efavirenz
+Compound::DB00626	Bacitracin	Compound	Compound: Bacitracin
+Compound::DB00627	Niacin	Compound	Compound: Niacin
+Compound::DB00628	Clorazepate	Compound	Compound: Clorazepate
+Compound::DB00629	Guanabenz	Compound	Compound: Guanabenz
+Compound::DB00630	Alendronate	Compound	Compound: Alendronate
+Compound::DB00631	Clofarabine	Compound	Compound: Clofarabine
+Compound::DB00632	Docosanol	Compound	Compound: Docosanol
+Compound::DB00633	Dexmedetomidine	Compound	Compound: Dexmedetomidine
+Compound::DB00634	Sulfacetamide	Compound	Compound: Sulfacetamide
+Compound::DB00635	Prednisone	Compound	Compound: Prednisone
+Compound::DB00636	Clofibrate	Compound	Compound: Clofibrate
+Compound::DB00637	Astemizole	Compound	Compound: Astemizole
+Compound::DB00638	Inulin	Compound	Compound: Inulin
+Compound::DB00639	Butoconazole	Compound	Compound: Butoconazole
+Compound::DB00640	Adenosine	Compound	Compound: Adenosine
+Compound::DB00641	Simvastatin	Compound	Compound: Simvastatin
+Compound::DB00642	Pemetrexed	Compound	Compound: Pemetrexed
+Compound::DB00643	Mebendazole	Compound	Compound: Mebendazole
+Compound::DB00644	Gonadorelin	Compound	Compound: Gonadorelin
+Compound::DB00645	Dyclonine	Compound	Compound: Dyclonine
+Compound::DB00646	Nystatin	Compound	Compound: Nystatin
+Compound::DB00647	Dextropropoxyphene	Compound	Compound: Dextropropoxyphene
+Compound::DB00648	Mitotane	Compound	Compound: Mitotane
+Compound::DB00649	Stavudine	Compound	Compound: Stavudine
+Compound::DB00650	Leucovorin	Compound	Compound: Leucovorin
+Compound::DB00651	Dyphylline	Compound	Compound: Dyphylline
+Compound::DB00652	Pentazocine	Compound	Compound: Pentazocine
+Compound::DB00653	Magnesium Sulfate	Compound	Compound: Magnesium Sulfate
+Compound::DB00654	Latanoprost	Compound	Compound: Latanoprost
+Compound::DB00655	Estrone	Compound	Compound: Estrone
+Compound::DB00656	Trazodone	Compound	Compound: Trazodone
+Compound::DB00657	Mecamylamine	Compound	Compound: Mecamylamine
+Compound::DB00658	Sevelamer	Compound	Compound: Sevelamer
+Compound::DB00659	Acamprosate	Compound	Compound: Acamprosate
+Compound::DB00660	Metaxalone	Compound	Compound: Metaxalone
+Compound::DB00661	Verapamil	Compound	Compound: Verapamil
+Compound::DB00662	Trimethobenzamide	Compound	Compound: Trimethobenzamide
+Compound::DB00663	Flumethasone Pivalate	Compound	Compound: Flumethasone Pivalate
+Compound::DB00664	Sulfametopyrazine	Compound	Compound: Sulfametopyrazine
+Compound::DB00665	Nilutamide	Compound	Compound: Nilutamide
+Compound::DB00666	Nafarelin	Compound	Compound: Nafarelin
+Compound::DB00667	Histamine Phosphate	Compound	Compound: Histamine Phosphate
+Compound::DB00668	Epinephrine	Compound	Compound: Epinephrine
+Compound::DB00669	Sumatriptan	Compound	Compound: Sumatriptan
+Compound::DB00670	Pirenzepine	Compound	Compound: Pirenzepine
+Compound::DB00671	Cefixime	Compound	Compound: Cefixime
+Compound::DB00672	Chlorpropamide	Compound	Compound: Chlorpropamide
+Compound::DB00673	Aprepitant	Compound	Compound: Aprepitant
+Compound::DB00674	Galantamine	Compound	Compound: Galantamine
+Compound::DB00675	Tamoxifen	Compound	Compound: Tamoxifen
+Compound::DB00676	Benzyl Benzoate	Compound	Compound: Benzyl Benzoate
+Compound::DB00677	Isoflurophate	Compound	Compound: Isoflurophate
+Compound::DB00678	Losartan	Compound	Compound: Losartan
+Compound::DB00679	Thioridazine	Compound	Compound: Thioridazine
+Compound::DB00680	Moricizine	Compound	Compound: Moricizine
+Compound::DB00681	Amphotericin B	Compound	Compound: Amphotericin B
+Compound::DB00682	Warfarin	Compound	Compound: Warfarin
+Compound::DB00683	Midazolam	Compound	Compound: Midazolam
+Compound::DB00684	Tobramycin	Compound	Compound: Tobramycin
+Compound::DB00685	Trovafloxacin	Compound	Compound: Trovafloxacin
+Compound::DB00686	Pentosan Polysulfate	Compound	Compound: Pentosan Polysulfate
+Compound::DB00687	Fludrocortisone	Compound	Compound: Fludrocortisone
+Compound::DB00688	Mycophenolate mofetil	Compound	Compound: Mycophenolate mofetil
+Compound::DB00689	Cephaloglycin	Compound	Compound: Cephaloglycin
+Compound::DB00690	Flurazepam	Compound	Compound: Flurazepam
+Compound::DB00691	Moexipril	Compound	Compound: Moexipril
+Compound::DB00692	Phentolamine	Compound	Compound: Phentolamine
+Compound::DB00693	Fluorescein	Compound	Compound: Fluorescein
+Compound::DB00694	Daunorubicin	Compound	Compound: Daunorubicin
+Compound::DB00695	Furosemide	Compound	Compound: Furosemide
+Compound::DB00696	Ergotamine	Compound	Compound: Ergotamine
+Compound::DB00697	Tizanidine	Compound	Compound: Tizanidine
+Compound::DB00698	Nitrofurantoin	Compound	Compound: Nitrofurantoin
+Compound::DB00699	Nicergoline	Compound	Compound: Nicergoline
+Compound::DB00700	Eplerenone	Compound	Compound: Eplerenone
+Compound::DB00701	Amprenavir	Compound	Compound: Amprenavir
+Compound::DB00703	Methazolamide	Compound	Compound: Methazolamide
+Compound::DB00704	Naltrexone	Compound	Compound: Naltrexone
+Compound::DB00705	Delavirdine	Compound	Compound: Delavirdine
+Compound::DB00706	Tamsulosin	Compound	Compound: Tamsulosin
+Compound::DB00707	Porfimer	Compound	Compound: Porfimer
+Compound::DB00708	Sufentanil	Compound	Compound: Sufentanil
+Compound::DB00709	Lamivudine	Compound	Compound: Lamivudine
+Compound::DB00710	Ibandronate	Compound	Compound: Ibandronate
+Compound::DB00711	Diethylcarbamazine	Compound	Compound: Diethylcarbamazine
+Compound::DB00712	Flurbiprofen	Compound	Compound: Flurbiprofen
+Compound::DB00713	Oxacillin	Compound	Compound: Oxacillin
+Compound::DB00714	Apomorphine	Compound	Compound: Apomorphine
+Compound::DB00715	Paroxetine	Compound	Compound: Paroxetine
+Compound::DB00716	Nedocromil	Compound	Compound: Nedocromil
+Compound::DB00717	Norethindrone	Compound	Compound: Norethindrone
+Compound::DB00718	Adefovir Dipivoxil	Compound	Compound: Adefovir Dipivoxil
+Compound::DB00719	Azatadine	Compound	Compound: Azatadine
+Compound::DB00720	Clodronate	Compound	Compound: Clodronate
+Compound::DB00721	Procaine	Compound	Compound: Procaine
+Compound::DB00722	Lisinopril	Compound	Compound: Lisinopril
+Compound::DB00723	Methoxamine	Compound	Compound: Methoxamine
+Compound::DB00724	Imiquimod	Compound	Compound: Imiquimod
+Compound::DB00725	Homatropine Methylbromide	Compound	Compound: Homatropine Methylbromide
+Compound::DB00726	Trimipramine	Compound	Compound: Trimipramine
+Compound::DB00727	Nitroglycerin	Compound	Compound: Nitroglycerin
+Compound::DB00728	Rocuronium	Compound	Compound: Rocuronium
+Compound::DB00729	Diphemanil Methylsulfate	Compound	Compound: Diphemanil Methylsulfate
+Compound::DB00730	Thiabendazole	Compound	Compound: Thiabendazole
+Compound::DB00731	Nateglinide	Compound	Compound: Nateglinide
+Compound::DB00732	Atracurium	Compound	Compound: Atracurium
+Compound::DB00733	Pralidoxime	Compound	Compound: Pralidoxime
+Compound::DB00734	Risperidone	Compound	Compound: Risperidone
+Compound::DB00735	Naftifine	Compound	Compound: Naftifine
+Compound::DB00736	Esomeprazole	Compound	Compound: Esomeprazole
+Compound::DB00737	Meclizine	Compound	Compound: Meclizine
+Compound::DB00738	Pentamidine	Compound	Compound: Pentamidine
+Compound::DB00739	Hetacillin	Compound	Compound: Hetacillin
+Compound::DB00740	Riluzole	Compound	Compound: Riluzole
+Compound::DB00741	Hydrocortisone	Compound	Compound: Hydrocortisone
+Compound::DB00742	Mannitol	Compound	Compound: Mannitol
+Compound::DB00743	Gadobenate Dimeglumine	Compound	Compound: Gadobenate Dimeglumine
+Compound::DB00744	Zileuton	Compound	Compound: Zileuton
+Compound::DB00745	Modafinil	Compound	Compound: Modafinil
+Compound::DB00746	Deferoxamine	Compound	Compound: Deferoxamine
+Compound::DB00747	Scopolamine	Compound	Compound: Scopolamine
+Compound::DB00748	Carbinoxamine	Compound	Compound: Carbinoxamine
+Compound::DB00749	Etodolac	Compound	Compound: Etodolac
+Compound::DB00750	Prilocaine	Compound	Compound: Prilocaine
+Compound::DB00751	Epinastine	Compound	Compound: Epinastine
+Compound::DB00752	Tranylcypromine	Compound	Compound: Tranylcypromine
+Compound::DB00753	Isoflurane	Compound	Compound: Isoflurane
+Compound::DB00754	Ethotoin	Compound	Compound: Ethotoin
+Compound::DB00755	Tretinoin	Compound	Compound: Tretinoin
+Compound::DB00756	Hexachlorophene	Compound	Compound: Hexachlorophene
+Compound::DB00757	Dolasetron	Compound	Compound: Dolasetron
+Compound::DB00758	Clopidogrel	Compound	Compound: Clopidogrel
+Compound::DB00759	Tetracycline	Compound	Compound: Tetracycline
+Compound::DB00760	Meropenem	Compound	Compound: Meropenem
+Compound::DB00761	Potassium Chloride	Compound	Compound: Potassium Chloride
+Compound::DB00762	Irinotecan	Compound	Compound: Irinotecan
+Compound::DB00763	Methimazole	Compound	Compound: Methimazole
+Compound::DB00764	Mometasone	Compound	Compound: Mometasone
+Compound::DB00765	Metyrosine	Compound	Compound: Metyrosine
+Compound::DB00766	Clavulanate	Compound	Compound: Clavulanate
+Compound::DB00768	Olopatadine	Compound	Compound: Olopatadine
+Compound::DB00769	Hydrocortamate	Compound	Compound: Hydrocortamate
+Compound::DB00770	Alprostadil	Compound	Compound: Alprostadil
+Compound::DB00771	Clidinium	Compound	Compound: Clidinium
+Compound::DB00772	Malathion	Compound	Compound: Malathion
+Compound::DB00773	Etoposide	Compound	Compound: Etoposide
+Compound::DB00774	Hydroflumethiazide	Compound	Compound: Hydroflumethiazide
+Compound::DB00775	Tirofiban	Compound	Compound: Tirofiban
+Compound::DB00776	Oxcarbazepine	Compound	Compound: Oxcarbazepine
+Compound::DB00777	Propiomazine	Compound	Compound: Propiomazine
+Compound::DB00778	Roxithromycin	Compound	Compound: Roxithromycin
+Compound::DB00779	Nalidixic Acid	Compound	Compound: Nalidixic Acid
+Compound::DB00780	Phenelzine	Compound	Compound: Phenelzine
+Compound::DB00781	Polymyxin B Sulfate	Compound	Compound: Polymyxin B Sulfate
+Compound::DB00782	Propantheline	Compound	Compound: Propantheline
+Compound::DB00783	Estradiol	Compound	Compound: Estradiol
+Compound::DB00784	Mefenamic acid	Compound	Compound: Mefenamic acid
+Compound::DB00786	Marimastat	Compound	Compound: Marimastat
+Compound::DB00787	Aciclovir	Compound	Compound: Aciclovir
+Compound::DB00788	Naproxen	Compound	Compound: Naproxen
+Compound::DB00789	Gadopentetate dimeglumine	Compound	Compound: Gadopentetate dimeglumine
+Compound::DB00790	Perindopril	Compound	Compound: Perindopril
+Compound::DB00791	Uracil mustard	Compound	Compound: Uracil mustard
+Compound::DB00792	Tripelennamine	Compound	Compound: Tripelennamine
+Compound::DB00793	Haloprogin	Compound	Compound: Haloprogin
+Compound::DB00794	Primidone	Compound	Compound: Primidone
+Compound::DB00795	Sulfasalazine	Compound	Compound: Sulfasalazine
+Compound::DB00796	Candesartan	Compound	Compound: Candesartan
+Compound::DB00797	Tolazoline	Compound	Compound: Tolazoline
+Compound::DB00798	Gentamicin	Compound	Compound: Gentamicin
+Compound::DB00799	Tazarotene	Compound	Compound: Tazarotene
+Compound::DB00800	Fenoldopam	Compound	Compound: Fenoldopam
+Compound::DB00801	Halazepam	Compound	Compound: Halazepam
+Compound::DB00802	Alfentanil	Compound	Compound: Alfentanil
+Compound::DB00803	Colistin	Compound	Compound: Colistin
+Compound::DB00804	Dicyclomine	Compound	Compound: Dicyclomine
+Compound::DB00805	Minaprine	Compound	Compound: Minaprine
+Compound::DB00806	Pentoxifylline	Compound	Compound: Pentoxifylline
+Compound::DB00807	Proparacaine	Compound	Compound: Proparacaine
+Compound::DB00808	Indapamide	Compound	Compound: Indapamide
+Compound::DB00809	Tropicamide	Compound	Compound: Tropicamide
+Compound::DB00810	Biperiden	Compound	Compound: Biperiden
+Compound::DB00811	Ribavirin	Compound	Compound: Ribavirin
+Compound::DB00812	Phenylbutazone	Compound	Compound: Phenylbutazone
+Compound::DB00813	Fentanyl	Compound	Compound: Fentanyl
+Compound::DB00814	Meloxicam	Compound	Compound: Meloxicam
+Compound::DB00815	Sodium lauryl sulfate	Compound	Compound: Sodium lauryl sulfate
+Compound::DB00816	Orciprenaline	Compound	Compound: Orciprenaline
+Compound::DB00817	Rosoxacin	Compound	Compound: Rosoxacin
+Compound::DB00818	Propofol	Compound	Compound: Propofol
+Compound::DB00819	Acetazolamide	Compound	Compound: Acetazolamide
+Compound::DB00820	Tadalafil	Compound	Compound: Tadalafil
+Compound::DB00821	Carprofen	Compound	Compound: Carprofen
+Compound::DB00822	Disulfiram	Compound	Compound: Disulfiram
+Compound::DB00823	Ethynodiol	Compound	Compound: Ethynodiol
+Compound::DB00824	Enprofylline	Compound	Compound: Enprofylline
+Compound::DB00825	Menthol	Compound	Compound: Menthol
+Compound::DB00826	Natamycin	Compound	Compound: Natamycin
+Compound::DB00827	Cinoxacin	Compound	Compound: Cinoxacin
+Compound::DB00828	Fosfomycin	Compound	Compound: Fosfomycin
+Compound::DB00829	Diazepam	Compound	Compound: Diazepam
+Compound::DB00830	Phenmetrazine	Compound	Compound: Phenmetrazine
+Compound::DB00831	Trifluoperazine	Compound	Compound: Trifluoperazine
+Compound::DB00832	Phensuximide	Compound	Compound: Phensuximide
+Compound::DB00833	Cefaclor	Compound	Compound: Cefaclor
+Compound::DB00834	Mifepristone	Compound	Compound: Mifepristone
+Compound::DB00835	Brompheniramine	Compound	Compound: Brompheniramine
+Compound::DB00836	Loperamide	Compound	Compound: Loperamide
+Compound::DB00837	Progabide	Compound	Compound: Progabide
+Compound::DB00838	Clocortolone	Compound	Compound: Clocortolone
+Compound::DB00839	Tolazamide	Compound	Compound: Tolazamide
+Compound::DB00841	Dobutamine	Compound	Compound: Dobutamine
+Compound::DB00842	Oxazepam	Compound	Compound: Oxazepam
+Compound::DB00843	Donepezil	Compound	Compound: Donepezil
+Compound::DB00844	Nalbuphine	Compound	Compound: Nalbuphine
+Compound::DB00845	Clofazimine	Compound	Compound: Clofazimine
+Compound::DB00846	Flurandrenolide	Compound	Compound: Flurandrenolide
+Compound::DB00847	Cysteamine	Compound	Compound: Cysteamine
+Compound::DB00849	Methylphenobarbital	Compound	Compound: Methylphenobarbital
+Compound::DB00850	Perphenazine	Compound	Compound: Perphenazine
+Compound::DB00851	Dacarbazine	Compound	Compound: Dacarbazine
+Compound::DB00852	Pseudoephedrine	Compound	Compound: Pseudoephedrine
+Compound::DB00853	Temozolomide	Compound	Compound: Temozolomide
+Compound::DB00854	Levorphanol	Compound	Compound: Levorphanol
+Compound::DB00855	Aminolevulinic acid	Compound	Compound: Aminolevulinic acid
+Compound::DB00856	Chlorphenesin	Compound	Compound: Chlorphenesin
+Compound::DB00857	Terbinafine	Compound	Compound: Terbinafine
+Compound::DB00858	Drostanolone	Compound	Compound: Drostanolone
+Compound::DB00859	Penicillamine	Compound	Compound: Penicillamine
+Compound::DB00860	Prednisolone	Compound	Compound: Prednisolone
+Compound::DB00861	Diflunisal	Compound	Compound: Diflunisal
+Compound::DB00862	Vardenafil	Compound	Compound: Vardenafil
+Compound::DB00863	Ranitidine	Compound	Compound: Ranitidine
+Compound::DB00864	Tacrolimus	Compound	Compound: Tacrolimus
+Compound::DB00865	Benzphetamine	Compound	Compound: Benzphetamine
+Compound::DB00866	Alprenolol	Compound	Compound: Alprenolol
+Compound::DB00867	Ritodrine	Compound	Compound: Ritodrine
+Compound::DB00868	Benzonatate	Compound	Compound: Benzonatate
+Compound::DB00869	Dorzolamide	Compound	Compound: Dorzolamide
+Compound::DB00870	Suprofen	Compound	Compound: Suprofen
+Compound::DB00871	Terbutaline	Compound	Compound: Terbutaline
+Compound::DB00872	Conivaptan	Compound	Compound: Conivaptan
+Compound::DB00873	Loteprednol	Compound	Compound: Loteprednol
+Compound::DB00874	Guaifenesin	Compound	Compound: Guaifenesin
+Compound::DB00875	Flupentixol	Compound	Compound: Flupentixol
+Compound::DB00876	Eprosartan	Compound	Compound: Eprosartan
+Compound::DB00877	Sirolimus	Compound	Compound: Sirolimus
+Compound::DB00878	Chlorhexidine	Compound	Compound: Chlorhexidine
+Compound::DB00879	Emtricitabine	Compound	Compound: Emtricitabine
+Compound::DB00880	Chlorothiazide	Compound	Compound: Chlorothiazide
+Compound::DB00881	Quinapril	Compound	Compound: Quinapril
+Compound::DB00882	Clomifene	Compound	Compound: Clomifene
+Compound::DB00883	Isosorbide Dinitrate	Compound	Compound: Isosorbide Dinitrate
+Compound::DB00884	Risedronate	Compound	Compound: Risedronate
+Compound::DB00885	Pemirolast	Compound	Compound: Pemirolast
+Compound::DB00887	Bumetanide	Compound	Compound: Bumetanide
+Compound::DB00888	Mechlorethamine	Compound	Compound: Mechlorethamine
+Compound::DB00889	Granisetron	Compound	Compound: Granisetron
+Compound::DB00890	Dienestrol	Compound	Compound: Dienestrol
+Compound::DB00891	Sulfapyridine	Compound	Compound: Sulfapyridine
+Compound::DB00892	Oxybuprocaine	Compound	Compound: Oxybuprocaine
+Compound::DB00894	Testolactone	Compound	Compound: Testolactone
+Compound::DB00895	Benzylpenicilloyl Polylysine	Compound	Compound: Benzylpenicilloyl Polylysine
+Compound::DB00896	Rimexolone	Compound	Compound: Rimexolone
+Compound::DB00897	Triazolam	Compound	Compound: Triazolam
+Compound::DB00898	Ethanol	Compound	Compound: Ethanol
+Compound::DB00899	Remifentanil	Compound	Compound: Remifentanil
+Compound::DB00900	Didanosine	Compound	Compound: Didanosine
+Compound::DB00902	Methdilazine	Compound	Compound: Methdilazine
+Compound::DB00903	Ethacrynic acid	Compound	Compound: Ethacrynic acid
+Compound::DB00904	Ondansetron	Compound	Compound: Ondansetron
+Compound::DB00905	Bimatoprost	Compound	Compound: Bimatoprost
+Compound::DB00906	Tiagabine	Compound	Compound: Tiagabine
+Compound::DB00907	Cocaine	Compound	Compound: Cocaine
+Compound::DB00908	Quinidine	Compound	Compound: Quinidine
+Compound::DB00909	Zonisamide	Compound	Compound: Zonisamide
+Compound::DB00910	Paricalcitol	Compound	Compound: Paricalcitol
+Compound::DB00911	Tinidazole	Compound	Compound: Tinidazole
+Compound::DB00912	Repaglinide	Compound	Compound: Repaglinide
+Compound::DB00913	Anileridine	Compound	Compound: Anileridine
+Compound::DB00914	Phenformin	Compound	Compound: Phenformin
+Compound::DB00915	Amantadine	Compound	Compound: Amantadine
+Compound::DB00916	Metronidazole	Compound	Compound: Metronidazole
+Compound::DB00917	Dinoprostone	Compound	Compound: Dinoprostone
+Compound::DB00918	Almotriptan	Compound	Compound: Almotriptan
+Compound::DB00919	Spectinomycin	Compound	Compound: Spectinomycin
+Compound::DB00920	Ketotifen	Compound	Compound: Ketotifen
+Compound::DB00921	Buprenorphine	Compound	Compound: Buprenorphine
+Compound::DB00922	Levosimendan	Compound	Compound: Levosimendan
+Compound::DB00923	Ceforanide	Compound	Compound: Ceforanide
+Compound::DB00924	Cyclobenzaprine	Compound	Compound: Cyclobenzaprine
+Compound::DB00925	Phenoxybenzamine	Compound	Compound: Phenoxybenzamine
+Compound::DB00927	Famotidine	Compound	Compound: Famotidine
+Compound::DB00928	Azacitidine	Compound	Compound: Azacitidine
+Compound::DB00929	Misoprostol	Compound	Compound: Misoprostol
+Compound::DB00931	Methacycline	Compound	Compound: Methacycline
+Compound::DB00932	Tipranavir	Compound	Compound: Tipranavir
+Compound::DB00933	Mesoridazine	Compound	Compound: Mesoridazine
+Compound::DB00934	Maprotiline	Compound	Compound: Maprotiline
+Compound::DB00935	Oxymetazoline	Compound	Compound: Oxymetazoline
+Compound::DB00936	Salicylic acid	Compound	Compound: Salicylic acid
+Compound::DB00937	Diethylpropion	Compound	Compound: Diethylpropion
+Compound::DB00938	Salmeterol	Compound	Compound: Salmeterol
+Compound::DB00939	Meclofenamic acid	Compound	Compound: Meclofenamic acid
+Compound::DB00940	Methantheline	Compound	Compound: Methantheline
+Compound::DB00941	Hexafluronium	Compound	Compound: Hexafluronium
+Compound::DB00942	Cycrimine	Compound	Compound: Cycrimine
+Compound::DB00943	Zalcitabine	Compound	Compound: Zalcitabine
+Compound::DB00944	Demecarium	Compound	Compound: Demecarium
+Compound::DB00945	Acetylsalicylic acid	Compound	Compound: Acetylsalicylic acid
+Compound::DB00946	Phenprocoumon	Compound	Compound: Phenprocoumon
+Compound::DB00947	Fulvestrant	Compound	Compound: Fulvestrant
+Compound::DB00948	Mezlocillin	Compound	Compound: Mezlocillin
+Compound::DB00949	Felbamate	Compound	Compound: Felbamate
+Compound::DB00950	Fexofenadine	Compound	Compound: Fexofenadine
+Compound::DB00951	Isoniazid	Compound	Compound: Isoniazid
+Compound::DB00952	Naratriptan	Compound	Compound: Naratriptan
+Compound::DB00953	Rizatriptan	Compound	Compound: Rizatriptan
+Compound::DB00954	Dirithromycin	Compound	Compound: Dirithromycin
+Compound::DB00955	Netilmicin	Compound	Compound: Netilmicin
+Compound::DB00956	Hydrocodone	Compound	Compound: Hydrocodone
+Compound::DB00957	Norgestimate	Compound	Compound: Norgestimate
+Compound::DB00958	Carboplatin	Compound	Compound: Carboplatin
+Compound::DB00959	Methylprednisolone	Compound	Compound: Methylprednisolone
+Compound::DB00960	Pindolol	Compound	Compound: Pindolol
+Compound::DB00961	Mepivacaine	Compound	Compound: Mepivacaine
+Compound::DB00962	Zaleplon	Compound	Compound: Zaleplon
+Compound::DB00963	Bromfenac	Compound	Compound: Bromfenac
+Compound::DB00964	Apraclonidine	Compound	Compound: Apraclonidine
+Compound::DB00966	Telmisartan	Compound	Compound: Telmisartan
+Compound::DB00967	Desloratadine	Compound	Compound: Desloratadine
+Compound::DB00968	Methyldopa	Compound	Compound: Methyldopa
+Compound::DB00969	Alosetron	Compound	Compound: Alosetron
+Compound::DB00970	Dactinomycin	Compound	Compound: Dactinomycin
+Compound::DB00971	Selenium Sulfide	Compound	Compound: Selenium Sulfide
+Compound::DB00972	Azelastine	Compound	Compound: Azelastine
+Compound::DB00973	Ezetimibe	Compound	Compound: Ezetimibe
+Compound::DB00974	Edetic Acid	Compound	Compound: Edetic Acid
+Compound::DB00975	Dipyridamole	Compound	Compound: Dipyridamole
+Compound::DB00976	Telithromycin	Compound	Compound: Telithromycin
+Compound::DB00977	Ethinyl Estradiol	Compound	Compound: Ethinyl Estradiol
+Compound::DB00978	Lomefloxacin	Compound	Compound: Lomefloxacin
+Compound::DB00979	Cyclopentolate	Compound	Compound: Cyclopentolate
+Compound::DB00980	Ramelteon	Compound	Compound: Ramelteon
+Compound::DB00981	Physostigmine	Compound	Compound: Physostigmine
+Compound::DB00982	Isotretinoin	Compound	Compound: Isotretinoin
+Compound::DB00983	Formoterol	Compound	Compound: Formoterol
+Compound::DB00984	Nandrolone phenpropionate	Compound	Compound: Nandrolone phenpropionate
+Compound::DB00985	Dimenhydrinate	Compound	Compound: Dimenhydrinate
+Compound::DB00986	Glycopyrrolate	Compound	Compound: Glycopyrrolate
+Compound::DB00987	Cytarabine	Compound	Compound: Cytarabine
+Compound::DB00988	Dopamine	Compound	Compound: Dopamine
+Compound::DB00989	Rivastigmine	Compound	Compound: Rivastigmine
+Compound::DB00990	Exemestane	Compound	Compound: Exemestane
+Compound::DB00991	Oxaprozin	Compound	Compound: Oxaprozin
+Compound::DB00992	Methyl aminolevulinate	Compound	Compound: Methyl aminolevulinate
+Compound::DB00993	Azathioprine	Compound	Compound: Azathioprine
+Compound::DB00994	Neomycin	Compound	Compound: Neomycin
+Compound::DB00995	Auranofin	Compound	Compound: Auranofin
+Compound::DB00996	Gabapentin	Compound	Compound: Gabapentin
+Compound::DB00997	Doxorubicin	Compound	Compound: Doxorubicin
+Compound::DB00998	Frovatriptan	Compound	Compound: Frovatriptan
+Compound::DB00999	Hydrochlorothiazide	Compound	Compound: Hydrochlorothiazide
+Compound::DB01000	Cyclacillin	Compound	Compound: Cyclacillin
+Compound::DB01001	Salbutamol	Compound	Compound: Salbutamol
+Compound::DB01002	Levobupivacaine	Compound	Compound: Levobupivacaine
+Compound::DB01003	Cromoglicic acid	Compound	Compound: Cromoglicic acid
+Compound::DB01004	Ganciclovir	Compound	Compound: Ganciclovir
+Compound::DB01005	Hydroxyurea	Compound	Compound: Hydroxyurea
+Compound::DB01006	Letrozole	Compound	Compound: Letrozole
+Compound::DB01007	Tioconazole	Compound	Compound: Tioconazole
+Compound::DB01008	Busulfan	Compound	Compound: Busulfan
+Compound::DB01009	Ketoprofen	Compound	Compound: Ketoprofen
+Compound::DB01010	Edrophonium	Compound	Compound: Edrophonium
+Compound::DB01011	Metyrapone	Compound	Compound: Metyrapone
+Compound::DB01012	Cinacalcet	Compound	Compound: Cinacalcet
+Compound::DB01013	Clobetasol propionate	Compound	Compound: Clobetasol propionate
+Compound::DB01014	Balsalazide	Compound	Compound: Balsalazide
+Compound::DB01015	Sulfamethoxazole	Compound	Compound: Sulfamethoxazole
+Compound::DB01016	Glyburide	Compound	Compound: Glyburide
+Compound::DB01017	Minocycline	Compound	Compound: Minocycline
+Compound::DB01018	Guanfacine	Compound	Compound: Guanfacine
+Compound::DB01019	Bethanechol	Compound	Compound: Bethanechol
+Compound::DB01020	Isosorbide Mononitrate	Compound	Compound: Isosorbide Mononitrate
+Compound::DB01021	Trichlormethiazide	Compound	Compound: Trichlormethiazide
+Compound::DB01022	Phylloquinone	Compound	Compound: Phylloquinone
+Compound::DB01023	Felodipine	Compound	Compound: Felodipine
+Compound::DB01024	Mycophenolic acid	Compound	Compound: Mycophenolic acid
+Compound::DB01025	Amlexanox	Compound	Compound: Amlexanox
+Compound::DB01026	Ketoconazole	Compound	Compound: Ketoconazole
+Compound::DB01028	Methoxyflurane	Compound	Compound: Methoxyflurane
+Compound::DB01029	Irbesartan	Compound	Compound: Irbesartan
+Compound::DB01030	Topotecan	Compound	Compound: Topotecan
+Compound::DB01031	Ethinamate	Compound	Compound: Ethinamate
+Compound::DB01032	Probenecid	Compound	Compound: Probenecid
+Compound::DB01033	Mercaptopurine	Compound	Compound: Mercaptopurine
+Compound::DB01034	Cerulenin	Compound	Compound: Cerulenin
+Compound::DB01035	Procainamide	Compound	Compound: Procainamide
+Compound::DB01036	Tolterodine	Compound	Compound: Tolterodine
+Compound::DB01037	Selegiline	Compound	Compound: Selegiline
+Compound::DB01039	Fenofibrate	Compound	Compound: Fenofibrate
+Compound::DB01040	Hydroxystilbamidine Isethionate	Compound	Compound: Hydroxystilbamidine Isethionate
+Compound::DB01041	Thalidomide	Compound	Compound: Thalidomide
+Compound::DB01042	Melphalan	Compound	Compound: Melphalan
+Compound::DB01043	Memantine	Compound	Compound: Memantine
+Compound::DB01044	Gatifloxacin	Compound	Compound: Gatifloxacin
+Compound::DB01045	Rifampicin	Compound	Compound: Rifampicin
+Compound::DB01046	Lubiprostone	Compound	Compound: Lubiprostone
+Compound::DB01047	Fluocinonide	Compound	Compound: Fluocinonide
+Compound::DB01048	Abacavir	Compound	Compound: Abacavir
+Compound::DB01049	Ergoloid mesylate	Compound	Compound: Ergoloid mesylate
+Compound::DB01050	Ibuprofen	Compound	Compound: Ibuprofen
+Compound::DB01051	Novobiocin	Compound	Compound: Novobiocin
+Compound::DB01053	Benzylpenicillin	Compound	Compound: Benzylpenicillin
+Compound::DB01054	Nitrendipine	Compound	Compound: Nitrendipine
+Compound::DB01055	Mimosine	Compound	Compound: Mimosine
+Compound::DB01056	Tocainide	Compound	Compound: Tocainide
+Compound::DB01057	Echothiophate	Compound	Compound: Echothiophate
+Compound::DB01058	Praziquantel	Compound	Compound: Praziquantel
+Compound::DB01059	Norfloxacin	Compound	Compound: Norfloxacin
+Compound::DB01060	Amoxicillin	Compound	Compound: Amoxicillin
+Compound::DB01061	Azlocillin	Compound	Compound: Azlocillin
+Compound::DB01062	Oxybutynin	Compound	Compound: Oxybutynin
+Compound::DB01063	Acetophenazine	Compound	Compound: Acetophenazine
+Compound::DB01064	Isoprenaline	Compound	Compound: Isoprenaline
+Compound::DB01065	Melatonin	Compound	Compound: Melatonin
+Compound::DB01066	Cefditoren	Compound	Compound: Cefditoren
+Compound::DB01067	Glipizide	Compound	Compound: Glipizide
+Compound::DB01068	Clonazepam	Compound	Compound: Clonazepam
+Compound::DB01069	Promethazine	Compound	Compound: Promethazine
+Compound::DB01070	Dihydrotachysterol	Compound	Compound: Dihydrotachysterol
+Compound::DB01071	Mequitazine	Compound	Compound: Mequitazine
+Compound::DB01072	Atazanavir	Compound	Compound: Atazanavir
+Compound::DB01073	Fludarabine	Compound	Compound: Fludarabine
+Compound::DB01074	Perhexiline	Compound	Compound: Perhexiline
+Compound::DB01075	Diphenhydramine	Compound	Compound: Diphenhydramine
+Compound::DB01076	Atorvastatin	Compound	Compound: Atorvastatin
+Compound::DB01077	Etidronic acid	Compound	Compound: Etidronic acid
+Compound::DB01078	Deslanoside	Compound	Compound: Deslanoside
+Compound::DB01080	Vigabatrin	Compound	Compound: Vigabatrin
+Compound::DB01081	Diphenoxylate	Compound	Compound: Diphenoxylate
+Compound::DB01082	Streptomycin	Compound	Compound: Streptomycin
+Compound::DB01083	Orlistat	Compound	Compound: Orlistat
+Compound::DB01084	Emedastine	Compound	Compound: Emedastine
+Compound::DB01085	Pilocarpine	Compound	Compound: Pilocarpine
+Compound::DB01086	Benzocaine	Compound	Compound: Benzocaine
+Compound::DB01087	Primaquine	Compound	Compound: Primaquine
+Compound::DB01088	Iloprost	Compound	Compound: Iloprost
+Compound::DB01089	Deserpidine	Compound	Compound: Deserpidine
+Compound::DB01090	Pentolinium	Compound	Compound: Pentolinium
+Compound::DB01091	Butenafine	Compound	Compound: Butenafine
+Compound::DB01092	Ouabain	Compound	Compound: Ouabain
+Compound::DB01093	Dimethyl sulfoxide	Compound	Compound: Dimethyl sulfoxide
+Compound::DB01094	Hesperetin	Compound	Compound: Hesperetin
+Compound::DB01095	Fluvastatin	Compound	Compound: Fluvastatin
+Compound::DB01096	Oxamniquine	Compound	Compound: Oxamniquine
+Compound::DB01097	Leflunomide	Compound	Compound: Leflunomide
+Compound::DB01098	Rosuvastatin	Compound	Compound: Rosuvastatin
+Compound::DB01099	Flucytosine	Compound	Compound: Flucytosine
+Compound::DB01100	Pimozide	Compound	Compound: Pimozide
+Compound::DB01101	Capecitabine	Compound	Compound: Capecitabine
+Compound::DB01102	Arbutamine	Compound	Compound: Arbutamine
+Compound::DB01103	Quinacrine	Compound	Compound: Quinacrine
+Compound::DB01104	Sertraline	Compound	Compound: Sertraline
+Compound::DB01105	Sibutramine	Compound	Compound: Sibutramine
+Compound::DB01106	Levocabastine	Compound	Compound: Levocabastine
+Compound::DB01107	Methyprylon	Compound	Compound: Methyprylon
+Compound::DB01108	Trilostane	Compound	Compound: Trilostane
+Compound::DB01110	Miconazole	Compound	Compound: Miconazole
+Compound::DB01111	Colistimethate	Compound	Compound: Colistimethate
+Compound::DB01112	Cefuroxime	Compound	Compound: Cefuroxime
+Compound::DB01113	Papaverine	Compound	Compound: Papaverine
+Compound::DB01114	Chlorphenamine	Compound	Compound: Chlorphenamine
+Compound::DB01115	Nifedipine	Compound	Compound: Nifedipine
+Compound::DB01116	Trimethaphan	Compound	Compound: Trimethaphan
+Compound::DB01117	Atovaquone	Compound	Compound: Atovaquone
+Compound::DB01118	Amiodarone	Compound	Compound: Amiodarone
+Compound::DB01119	Diazoxide	Compound	Compound: Diazoxide
+Compound::DB01120	Gliclazide	Compound	Compound: Gliclazide
+Compound::DB01121	Phenacemide	Compound	Compound: Phenacemide
+Compound::DB01122	Ambenonium	Compound	Compound: Ambenonium
+Compound::DB01123	Proflavine	Compound	Compound: Proflavine
+Compound::DB01124	Tolbutamide	Compound	Compound: Tolbutamide
+Compound::DB01125	Anisindione	Compound	Compound: Anisindione
+Compound::DB01126	Dutasteride	Compound	Compound: Dutasteride
+Compound::DB01127	Econazole	Compound	Compound: Econazole
+Compound::DB01128	Bicalutamide	Compound	Compound: Bicalutamide
+Compound::DB01129	Rabeprazole	Compound	Compound: Rabeprazole
+Compound::DB01130	Prednicarbate	Compound	Compound: Prednicarbate
+Compound::DB01131	Proguanil	Compound	Compound: Proguanil
+Compound::DB01132	Pioglitazone	Compound	Compound: Pioglitazone
+Compound::DB01133	Tiludronate	Compound	Compound: Tiludronate
+Compound::DB01135	Doxacurium chloride	Compound	Compound: Doxacurium chloride
+Compound::DB01136	Carvedilol	Compound	Compound: Carvedilol
+Compound::DB01137	Levofloxacin	Compound	Compound: Levofloxacin
+Compound::DB01138	Sulfinpyrazone	Compound	Compound: Sulfinpyrazone
+Compound::DB01139	Cefapirin	Compound	Compound: Cefapirin
+Compound::DB01140	Cefadroxil	Compound	Compound: Cefadroxil
+Compound::DB01141	Micafungin	Compound	Compound: Micafungin
+Compound::DB01142	Doxepin	Compound	Compound: Doxepin
+Compound::DB01143	Amifostine	Compound	Compound: Amifostine
+Compound::DB01144	Diclofenamide	Compound	Compound: Diclofenamide
+Compound::DB01145	Sulfoxone	Compound	Compound: Sulfoxone
+Compound::DB01146	Diphenylpyraline	Compound	Compound: Diphenylpyraline
+Compound::DB01147	Cloxacillin	Compound	Compound: Cloxacillin
+Compound::DB01148	Flavoxate	Compound	Compound: Flavoxate
+Compound::DB01149	Nefazodone	Compound	Compound: Nefazodone
+Compound::DB01150	Cefprozil	Compound	Compound: Cefprozil
+Compound::DB01151	Desipramine	Compound	Compound: Desipramine
+Compound::DB01153	Sertaconazole	Compound	Compound: Sertaconazole
+Compound::DB01154	Thiamylal	Compound	Compound: Thiamylal
+Compound::DB01155	Gemifloxacin	Compound	Compound: Gemifloxacin
+Compound::DB01156	Bupropion	Compound	Compound: Bupropion
+Compound::DB01157	Trimetrexate	Compound	Compound: Trimetrexate
+Compound::DB01158	Bretylium	Compound	Compound: Bretylium
+Compound::DB01159	Halothane	Compound	Compound: Halothane
+Compound::DB01160	Dinoprost Tromethamine	Compound	Compound: Dinoprost Tromethamine
+Compound::DB01161	Chloroprocaine	Compound	Compound: Chloroprocaine
+Compound::DB01162	Terazosin	Compound	Compound: Terazosin
+Compound::DB01164	Calcium Chloride	Compound	Compound: Calcium Chloride
+Compound::DB01165	Ofloxacin	Compound	Compound: Ofloxacin
+Compound::DB01166	Cilostazol	Compound	Compound: Cilostazol
+Compound::DB01167	Itraconazole	Compound	Compound: Itraconazole
+Compound::DB01168	Procarbazine	Compound	Compound: Procarbazine
+Compound::DB01169	Arsenic trioxide	Compound	Compound: Arsenic trioxide
+Compound::DB01170	Guanethidine	Compound	Compound: Guanethidine
+Compound::DB01171	Moclobemide	Compound	Compound: Moclobemide
+Compound::DB01172	Kanamycin	Compound	Compound: Kanamycin
+Compound::DB01173	Orphenadrine	Compound	Compound: Orphenadrine
+Compound::DB01174	Phenobarbital	Compound	Compound: Phenobarbital
+Compound::DB01175	Escitalopram	Compound	Compound: Escitalopram
+Compound::DB01176	Cyclizine	Compound	Compound: Cyclizine
+Compound::DB01177	Idarubicin	Compound	Compound: Idarubicin
+Compound::DB01178	Chlormezanone	Compound	Compound: Chlormezanone
+Compound::DB01179	Podofilox	Compound	Compound: Podofilox
+Compound::DB01180	Rescinnamine	Compound	Compound: Rescinnamine
+Compound::DB01181	Ifosfamide	Compound	Compound: Ifosfamide
+Compound::DB01182	Propafenone	Compound	Compound: Propafenone
+Compound::DB01183	Naloxone	Compound	Compound: Naloxone
+Compound::DB01184	Domperidone	Compound	Compound: Domperidone
+Compound::DB01185	Fluoxymesterone	Compound	Compound: Fluoxymesterone
+Compound::DB01186	Pergolide	Compound	Compound: Pergolide
+Compound::DB01187	Iophendylate	Compound	Compound: Iophendylate
+Compound::DB01188	Ciclopirox	Compound	Compound: Ciclopirox
+Compound::DB01189	Desflurane	Compound	Compound: Desflurane
+Compound::DB01190	Clindamycin	Compound	Compound: Clindamycin
+Compound::DB01191	Dexfenfluramine	Compound	Compound: Dexfenfluramine
+Compound::DB01192	Oxymorphone	Compound	Compound: Oxymorphone
+Compound::DB01193	Acebutolol	Compound	Compound: Acebutolol
+Compound::DB01194	Brinzolamide	Compound	Compound: Brinzolamide
+Compound::DB01195	Flecainide	Compound	Compound: Flecainide
+Compound::DB01196	Estramustine	Compound	Compound: Estramustine
+Compound::DB01197	Captopril	Compound	Compound: Captopril
+Compound::DB01198	Zopiclone	Compound	Compound: Zopiclone
+Compound::DB01199	Tubocurarine	Compound	Compound: Tubocurarine
+Compound::DB01200	Bromocriptine	Compound	Compound: Bromocriptine
+Compound::DB01201	Rifapentine	Compound	Compound: Rifapentine
+Compound::DB01202	Levetiracetam	Compound	Compound: Levetiracetam
+Compound::DB01203	Nadolol	Compound	Compound: Nadolol
+Compound::DB01204	Mitoxantrone	Compound	Compound: Mitoxantrone
+Compound::DB01205	Flumazenil	Compound	Compound: Flumazenil
+Compound::DB01206	Lomustine	Compound	Compound: Lomustine
+Compound::DB01207	Ridogrel	Compound	Compound: Ridogrel
+Compound::DB01208	Sparfloxacin	Compound	Compound: Sparfloxacin
+Compound::DB01209	Dezocine	Compound	Compound: Dezocine
+Compound::DB01210	Levobunolol	Compound	Compound: Levobunolol
+Compound::DB01211	Clarithromycin	Compound	Compound: Clarithromycin
+Compound::DB01212	Ceftriaxone	Compound	Compound: Ceftriaxone
+Compound::DB01213	Fomepizole	Compound	Compound: Fomepizole
+Compound::DB01214	Metipranolol	Compound	Compound: Metipranolol
+Compound::DB01215	Estazolam	Compound	Compound: Estazolam
+Compound::DB01216	Finasteride	Compound	Compound: Finasteride
+Compound::DB01217	Anastrozole	Compound	Compound: Anastrozole
+Compound::DB01218	Halofantrine	Compound	Compound: Halofantrine
+Compound::DB01219	Dantrolene	Compound	Compound: Dantrolene
+Compound::DB01220	Rifaximin	Compound	Compound: Rifaximin
+Compound::DB01221	Ketamine	Compound	Compound: Ketamine
+Compound::DB01222	Budesonide	Compound	Compound: Budesonide
+Compound::DB01223	Aminophylline	Compound	Compound: Aminophylline
+Compound::DB01224	Quetiapine	Compound	Compound: Quetiapine
+Compound::DB01225	Enoxaparin	Compound	Compound: Enoxaparin
+Compound::DB01226	Mivacurium	Compound	Compound: Mivacurium
+Compound::DB01227	Levomethadyl Acetate	Compound	Compound: Levomethadyl Acetate
+Compound::DB01228	Encainide	Compound	Compound: Encainide
+Compound::DB01229	Paclitaxel	Compound	Compound: Paclitaxel
+Compound::DB01231	Diphenidol	Compound	Compound: Diphenidol
+Compound::DB01232	Saquinavir	Compound	Compound: Saquinavir
+Compound::DB01233	Metoclopramide	Compound	Compound: Metoclopramide
+Compound::DB01234	Dexamethasone	Compound	Compound: Dexamethasone
+Compound::DB01235	L-DOPA	Compound	Compound: L-DOPA
+Compound::DB01236	Sevoflurane	Compound	Compound: Sevoflurane
+Compound::DB01237	Bromodiphenhydramine	Compound	Compound: Bromodiphenhydramine
+Compound::DB01238	Aripiprazole	Compound	Compound: Aripiprazole
+Compound::DB01239	Chlorprothixene	Compound	Compound: Chlorprothixene
+Compound::DB01240	Epoprostenol	Compound	Compound: Epoprostenol
+Compound::DB01241	Gemfibrozil	Compound	Compound: Gemfibrozil
+Compound::DB01242	Clomipramine	Compound	Compound: Clomipramine
+Compound::DB01243	Chloroxine	Compound	Compound: Chloroxine
+Compound::DB01244	Bepridil	Compound	Compound: Bepridil
+Compound::DB01245	Decamethonium	Compound	Compound: Decamethonium
+Compound::DB01246	Alimemazine	Compound	Compound: Alimemazine
+Compound::DB01247	Isocarboxazid	Compound	Compound: Isocarboxazid
+Compound::DB01248	Docetaxel	Compound	Compound: Docetaxel
+Compound::DB01249	Iodixanol	Compound	Compound: Iodixanol
+Compound::DB01250	Olsalazine	Compound	Compound: Olsalazine
+Compound::DB01251	Gliquidone	Compound	Compound: Gliquidone
+Compound::DB01252	Mitiglinide	Compound	Compound: Mitiglinide
+Compound::DB01253	Ergonovine	Compound	Compound: Ergonovine
+Compound::DB01254	Dasatinib	Compound	Compound: Dasatinib
+Compound::DB01255	Lisdexamfetamine	Compound	Compound: Lisdexamfetamine
+Compound::DB01256	Retapamulin	Compound	Compound: Retapamulin
+Compound::DB01259	Lapatinib	Compound	Compound: Lapatinib
+Compound::DB01260	Desonide	Compound	Compound: Desonide
+Compound::DB01261	Sitagliptin	Compound	Compound: Sitagliptin
+Compound::DB01262	Decitabine	Compound	Compound: Decitabine
+Compound::DB01263	Posaconazole	Compound	Compound: Posaconazole
+Compound::DB01264	Darunavir	Compound	Compound: Darunavir
+Compound::DB01265	Telbivudine	Compound	Compound: Telbivudine
+Compound::DB01267	Paliperidone	Compound	Compound: Paliperidone
+Compound::DB01268	Sunitinib	Compound	Compound: Sunitinib
+Compound::DB01273	Varenicline	Compound	Compound: Varenicline
+Compound::DB01274	Arformoterol	Compound	Compound: Arformoterol
+Compound::DB01275	Hydralazine	Compound	Compound: Hydralazine
+Compound::DB01280	Nelarabine	Compound	Compound: Nelarabine
+Compound::DB01282	Carbetocin	Compound	Compound: Carbetocin
+Compound::DB01283	Lumiracoxib	Compound	Compound: Lumiracoxib
+Compound::DB01288	Fenoterol	Compound	Compound: Fenoterol
+Compound::DB01289	Glisoxepide	Compound	Compound: Glisoxepide
+Compound::DB01291	Pirbuterol	Compound	Compound: Pirbuterol
+Compound::DB01294	Bismuth Subsalicylate	Compound	Compound: Bismuth Subsalicylate
+Compound::DB01295	Bevantolol	Compound	Compound: Bevantolol
+Compound::DB01296	Glucosamine	Compound	Compound: Glucosamine
+Compound::DB01297	Practolol	Compound	Compound: Practolol
+Compound::DB01298	Sulfacytine	Compound	Compound: Sulfacytine
+Compound::DB01299	Sulfadoxine	Compound	Compound: Sulfadoxine
+Compound::DB01301	Rolitetracycline	Compound	Compound: Rolitetracycline
+Compound::DB01303	Oxtriphylline	Compound	Compound: Oxtriphylline
+Compound::DB01319	Fosamprenavir	Compound	Compound: Fosamprenavir
+Compound::DB01320	Fosphenytoin	Compound	Compound: Fosphenytoin
+Compound::DB01321	Josamycin	Compound	Compound: Josamycin
+Compound::DB01324	Polythiazide	Compound	Compound: Polythiazide
+Compound::DB01325	Quinethazone	Compound	Compound: Quinethazone
+Compound::DB01326	Cefamandole	Compound	Compound: Cefamandole
+Compound::DB01327	Cefazolin	Compound	Compound: Cefazolin
+Compound::DB01328	Cefonicid	Compound	Compound: Cefonicid
+Compound::DB01329	Cefoperazone	Compound	Compound: Cefoperazone
+Compound::DB01330	Cefotetan	Compound	Compound: Cefotetan
+Compound::DB01331	Cefoxitin	Compound	Compound: Cefoxitin
+Compound::DB01332	Ceftizoxime	Compound	Compound: Ceftizoxime
+Compound::DB01333	Cefradine	Compound	Compound: Cefradine
+Compound::DB01336	Metocurine	Compound	Compound: Metocurine
+Compound::DB01337	Pancuronium	Compound	Compound: Pancuronium
+Compound::DB01338	Pipecuronium	Compound	Compound: Pipecuronium
+Compound::DB01339	Vecuronium	Compound	Compound: Vecuronium
+Compound::DB01340	Cilazapril	Compound	Compound: Cilazapril
+Compound::DB01342	Forasartan	Compound	Compound: Forasartan
+Compound::DB01346	Quinidine barbiturate	Compound	Compound: Quinidine barbiturate
+Compound::DB01347	Saprisartan	Compound	Compound: Saprisartan
+Compound::DB01348	Spirapril	Compound	Compound: Spirapril
+Compound::DB01349	Tasosartan	Compound	Compound: Tasosartan
+Compound::DB01351	Amobarbital	Compound	Compound: Amobarbital
+Compound::DB01352	Aprobarbital	Compound	Compound: Aprobarbital
+Compound::DB01353	Butethal	Compound	Compound: Butethal
+Compound::DB01354	Heptabarbital	Compound	Compound: Heptabarbital
+Compound::DB01355	Hexobarbital	Compound	Compound: Hexobarbital
+Compound::DB01356	Lithium	Compound	Compound: Lithium
+Compound::DB01357	Mestranol	Compound	Compound: Mestranol
+Compound::DB01359	Penbutolol	Compound	Compound: Penbutolol
+Compound::DB01361	Troleandomycin	Compound	Compound: Troleandomycin
+Compound::DB01362	Iohexol	Compound	Compound: Iohexol
+Compound::DB01364	Ephedrine	Compound	Compound: Ephedrine
+Compound::DB01365	Mephentermine	Compound	Compound: Mephentermine
+Compound::DB01366	Procaterol	Compound	Compound: Procaterol
+Compound::DB01367	Rasagiline	Compound	Compound: Rasagiline
+Compound::DB01369	Quinupristin	Compound	Compound: Quinupristin
+Compound::DB01370	Aluminium	Compound	Compound: Aluminium
+Compound::DB01375	Dihydroxyaluminium	Compound	Compound: Dihydroxyaluminium
+Compound::DB01377	Magnesium oxide	Compound	Compound: Magnesium oxide
+Compound::DB01380	Cortisone acetate	Compound	Compound: Cortisone acetate
+Compound::DB01382	Glycodiazine	Compound	Compound: Glycodiazine
+Compound::DB01384	Paramethasone	Compound	Compound: Paramethasone
+Compound::DB01390	Sodium bicarbonate	Compound	Compound: Sodium bicarbonate
+Compound::DB01392	Yohimbine	Compound	Compound: Yohimbine
+Compound::DB01393	Bezafibrate	Compound	Compound: Bezafibrate
+Compound::DB01394	Colchicine	Compound	Compound: Colchicine
+Compound::DB01395	Drospirenone	Compound	Compound: Drospirenone
+Compound::DB01396	Digitoxin	Compound	Compound: Digitoxin
+Compound::DB01397	Magnesium salicylate	Compound	Compound: Magnesium salicylate
+Compound::DB01398	Salicylate-sodium	Compound	Compound: Salicylate-sodium
+Compound::DB01399	Salsalate	Compound	Compound: Salsalate
+Compound::DB01400	Neostigmine	Compound	Compound: Neostigmine
+Compound::DB01401	Trisalicylate-choline	Compound	Compound: Trisalicylate-choline
+Compound::DB01403	Methotrimeprazine	Compound	Compound: Methotrimeprazine
+Compound::DB01406	Danazol	Compound	Compound: Danazol
+Compound::DB01407	Clenbuterol	Compound	Compound: Clenbuterol
+Compound::DB01408	Bambuterol	Compound	Compound: Bambuterol
+Compound::DB01409	Tiotropium	Compound	Compound: Tiotropium
+Compound::DB01410	Ciclesonide	Compound	Compound: Ciclesonide
+Compound::DB01411	Pranlukast	Compound	Compound: Pranlukast
+Compound::DB01412	Theobromine	Compound	Compound: Theobromine
+Compound::DB01413	Cefepime	Compound	Compound: Cefepime
+Compound::DB01414	Cefacetrile	Compound	Compound: Cefacetrile
+Compound::DB01415	Ceftibuten	Compound	Compound: Ceftibuten
+Compound::DB01416	Cefpodoxime	Compound	Compound: Cefpodoxime
+Compound::DB01418	Acenocoumarol	Compound	Compound: Acenocoumarol
+Compound::DB01419	Antrafenine	Compound	Compound: Antrafenine
+Compound::DB01420	Testosterone Propionate	Compound	Compound: Testosterone Propionate
+Compound::DB01421	Paromomycin	Compound	Compound: Paromomycin
+Compound::DB01422	Nitroxoline	Compound	Compound: Nitroxoline
+Compound::DB01423	Stepronin	Compound	Compound: Stepronin
+Compound::DB01424	Aminophenazone	Compound	Compound: Aminophenazone
+Compound::DB01425	Alizapride	Compound	Compound: Alizapride
+Compound::DB01426	Ajmaline	Compound	Compound: Ajmaline
+Compound::DB01427	Amrinone	Compound	Compound: Amrinone
+Compound::DB01428	Oxybenzone	Compound	Compound: Oxybenzone
+Compound::DB01429	Aprindine	Compound	Compound: Aprindine
+Compound::DB01430	Almitrine	Compound	Compound: Almitrine
+Compound::DB01431	Allylestrenol	Compound	Compound: Allylestrenol
+Compound::DB01433	Methadyl Acetate	Compound	Compound: Methadyl Acetate
+Compound::DB01435	Antipyrine	Compound	Compound: Antipyrine
+Compound::DB01436	Alfacalcidol	Compound	Compound: Alfacalcidol
+Compound::DB01437	Glutethimide	Compound	Compound: Glutethimide
+Compound::DB01438	Phenazopyridine	Compound	Compound: Phenazopyridine
+Compound::DB01440	Gamma Hydroxybutyric Acid	Compound	Compound: Gamma Hydroxybutyric Acid
+Compound::DB01452	Heroin	Compound	Compound: Heroin
+Compound::DB01463	Fencamfamine	Compound	Compound: Fencamfamine
+Compound::DB01466	Ethylmorphine	Compound	Compound: Ethylmorphine
+Compound::DB01482	Fenethylline	Compound	Compound: Fenethylline
+Compound::DB01489	Camazepam	Compound	Compound: Camazepam
+Compound::DB01501	Difenoxin	Compound	Compound: Difenoxin
+Compound::DB01511	Delorazepam	Compound	Compound: Delorazepam
+Compound::DB01544	Flunitrazepam	Compound	Compound: Flunitrazepam
+Compound::DB01545	Ethyl loflazepate	Compound	Compound: Ethyl loflazepate
+Compound::DB01550	Fenproporex	Compound	Compound: Fenproporex
+Compound::DB01551	Dihydrocodeine	Compound	Compound: Dihydrocodeine
+Compound::DB01553	Cloxazolam	Compound	Compound: Cloxazolam
+Compound::DB01558	Bromazepam	Compound	Compound: Bromazepam
+Compound::DB01559	Clotiazepam	Compound	Compound: Clotiazepam
+Compound::DB01567	Fludiazepam	Compound	Compound: Fludiazepam
+Compound::DB01576	Dextroamphetamine	Compound	Compound: Dextroamphetamine
+Compound::DB01577	Methamphetamine	Compound	Compound: Methamphetamine
+Compound::DB01578	Metrizamide	Compound	Compound: Metrizamide
+Compound::DB01579	Phendimetrazine	Compound	Compound: Phendimetrazine
+Compound::DB01580	Oxprenolol	Compound	Compound: Oxprenolol
+Compound::DB01581	Sulfamerazine	Compound	Compound: Sulfamerazine
+Compound::DB01582	Sulfamethazine	Compound	Compound: Sulfamethazine
+Compound::DB01583	Liotrix	Compound	Compound: Liotrix
+Compound::DB01586	Ursodeoxycholic acid	Compound	Compound: Ursodeoxycholic acid
+Compound::DB01587	Ketazolam	Compound	Compound: Ketazolam
+Compound::DB01588	Prazepam	Compound	Compound: Prazepam
+Compound::DB01589	Quazepam	Compound	Compound: Quazepam
+Compound::DB01590	Everolimus	Compound	Compound: Everolimus
+Compound::DB01591	Solifenacin	Compound	Compound: Solifenacin
+Compound::DB01592	Iron	Compound	Compound: Iron
+Compound::DB01593	Zinc	Compound	Compound: Zinc
+Compound::DB01594	Cinolazepam	Compound	Compound: Cinolazepam
+Compound::DB01595	Nitrazepam	Compound	Compound: Nitrazepam
+Compound::DB01597	Cilastatin	Compound	Compound: Cilastatin
+Compound::DB01598	Imipenem	Compound	Compound: Imipenem
+Compound::DB01599	Probucol	Compound	Compound: Probucol
+Compound::DB01600	Tiaprofenic acid	Compound	Compound: Tiaprofenic acid
+Compound::DB01601	Lopinavir	Compound	Compound: Lopinavir
+Compound::DB01602	Bacampicillin	Compound	Compound: Bacampicillin
+Compound::DB01603	Meticillin	Compound	Compound: Meticillin
+Compound::DB01604	Pivampicillin	Compound	Compound: Pivampicillin
+Compound::DB01605	Pivmecillinam	Compound	Compound: Pivmecillinam
+Compound::DB01606	Tazobactam	Compound	Compound: Tazobactam
+Compound::DB01607	Ticarcillin	Compound	Compound: Ticarcillin
+Compound::DB01608	Propericiazine	Compound	Compound: Propericiazine
+Compound::DB01609	Deferasirox	Compound	Compound: Deferasirox
+Compound::DB01610	Valganciclovir	Compound	Compound: Valganciclovir
+Compound::DB01611	Hydroxychloroquine	Compound	Compound: Hydroxychloroquine
+Compound::DB01612	Amyl Nitrite	Compound	Compound: Amyl Nitrite
+Compound::DB01613	Erythrityl Tetranitrate	Compound	Compound: Erythrityl Tetranitrate
+Compound::DB01614	Acepromazine	Compound	Compound: Acepromazine
+Compound::DB01615	Aceprometazine	Compound	Compound: Aceprometazine
+Compound::DB01616	Alverine	Compound	Compound: Alverine
+Compound::DB01618	Molindone	Compound	Compound: Molindone
+Compound::DB01619	Phenindamine	Compound	Compound: Phenindamine
+Compound::DB01620	Pheniramine	Compound	Compound: Pheniramine
+Compound::DB01621	Pipotiazine	Compound	Compound: Pipotiazine
+Compound::DB01622	Thioproperazine	Compound	Compound: Thioproperazine
+Compound::DB01623	Thiothixene	Compound	Compound: Thiothixene
+Compound::DB01624	Zuclopenthixol	Compound	Compound: Zuclopenthixol
+Compound::DB01625	Isopropamide	Compound	Compound: Isopropamide
+Compound::DB01626	Pargyline	Compound	Compound: Pargyline
+Compound::DB01627	Lincomycin	Compound	Compound: Lincomycin
+Compound::DB01628	Etoricoxib	Compound	Compound: Etoricoxib
+Compound::DB01656	Roflumilast	Compound	Compound: Roflumilast
+Compound::DB01764	Dalfopristin	Compound	Compound: Dalfopristin
+Compound::DB02187	Equilin	Compound	Compound: Equilin
+Compound::DB02300	Calcipotriol	Compound	Compound: Calcipotriol
+Compound::DB02546	Vorinostat	Compound	Compound: Vorinostat
+Compound::DB02638	Terlipressin	Compound	Compound: Terlipressin
+Compound::DB02703	Fusidic Acid	Compound	Compound: Fusidic Acid
+Compound::DB02959	Oxitriptan	Compound	Compound: Oxitriptan
+Compound::DB03147	Flavin adenine dinucleotide	Compound	Compound: Flavin adenine dinucleotide
+Compound::DB03166	Acetic acid	Compound	Compound: Acetic acid
+Compound::DB03255	Phenol	Compound	Compound: Phenol
+Compound::DB04552	Niflumic Acid	Compound	Compound: Niflumic Acid
+Compound::DB04570	Latamoxef	Compound	Compound: Latamoxef
+Compound::DB04571	Trioxsalen	Compound	Compound: Trioxsalen
+Compound::DB04572	Thiotepa	Compound	Compound: Thiotepa
+Compound::DB04573	Estriol	Compound	Compound: Estriol
+Compound::DB04574	Estropipate	Compound	Compound: Estropipate
+Compound::DB04575	Quinestrol	Compound	Compound: Quinestrol
+Compound::DB04711	Iodipamide	Compound	Compound: Iodipamide
+Compound::DB04786	Suramin	Compound	Compound: Suramin
+Compound::DB04794	Bifonazole	Compound	Compound: Bifonazole
+Compound::DB04835	Maraviroc	Compound	Compound: Maraviroc
+Compound::DB04837	Clofedanol	Compound	Compound: Clofedanol
+Compound::DB04838	Cyclandelate	Compound	Compound: Cyclandelate
+Compound::DB04839	Cyproterone acetate	Compound	Compound: Cyproterone acetate
+Compound::DB04840	Debrisoquin	Compound	Compound: Debrisoquin
+Compound::DB04841	Flunarizine	Compound	Compound: Flunarizine
+Compound::DB04842	Fluspirilene	Compound	Compound: Fluspirilene
+Compound::DB04843	Mepenzolate	Compound	Compound: Mepenzolate
+Compound::DB04844	Tetrabenazine	Compound	Compound: Tetrabenazine
+Compound::DB04845	Ixabepilone	Compound	Compound: Ixabepilone
+Compound::DB04855	Dronedarone	Compound	Compound: Dronedarone
+Compound::DB04861	Nebivolol	Compound	Compound: Nebivolol
+Compound::DB04865	Homoharringtonine	Compound	Compound: Homoharringtonine
+Compound::DB04868	Nilotinib	Compound	Compound: Nilotinib
+Compound::DB04876	Vildagliptin	Compound	Compound: Vildagliptin
+Compound::DB04877	Voacamine	Compound	Compound: Voacamine
+Compound::DB04878	Voglibose	Compound	Compound: Voglibose
+Compound::DB04880	Enoximone	Compound	Compound: Enoximone
+Compound::DB04890	Bepotastine	Compound	Compound: Bepotastine
+Compound::DB04894	Vapreotide	Compound	Compound: Vapreotide
+Compound::DB04896	Milnacipran	Compound	Compound: Milnacipran
+Compound::DB04898	Ximelagatran	Compound	Compound: Ximelagatran
+Compound::DB04911	Oritavancin	Compound	Compound: Oritavancin
+Compound::DB04920	Clevidipine	Compound	Compound: Clevidipine
+Compound::DB04930	Permethrin	Compound	Compound: Permethrin
+Compound::DB04938	Ospemifene	Compound	Compound: Ospemifene
+Compound::DB04942	Tamibarotene	Compound	Compound: Tamibarotene
+Compound::DB04946	Iloperidone	Compound	Compound: Iloperidone
+Compound::DB04948	Lofexidine	Compound	Compound: Lofexidine
+Compound::DB04953	Ezogabine	Compound	Compound: Ezogabine
+Compound::DB04967	Lucanthone	Compound	Compound: Lucanthone
+Compound::DB05013	Ingenol Mebutate	Compound	Compound: Ingenol Mebutate
+Compound::DB05039	Indacaterol	Compound	Compound: Indacaterol
+Compound::DB05109	Trabectedin	Compound	Compound: Trabectedin
+Compound::DB05245	Silver sulfadiazine	Compound	Compound: Silver sulfadiazine
+Compound::DB05246	Methsuximide	Compound	Compound: Methsuximide
+Compound::DB05260	Gallium nitrate	Compound	Compound: Gallium nitrate
+Compound::DB05265	Ecabet	Compound	Compound: Ecabet
+Compound::DB05266	Ibudilast	Compound	Compound: Ibudilast
+Compound::DB05271	Rotigotine	Compound	Compound: Rotigotine
+Compound::DB05294	Vandetanib	Compound	Compound: Vandetanib
+Compound::DB05389	WF10	Compound	Compound: WF10
+Compound::DB05521	Telaprevir	Compound	Compound: Telaprevir
+Compound::DB05630	Sodium stibogluconate	Compound	Compound: Sodium stibogluconate
+Compound::DB05812	Abiraterone	Compound	Compound: Abiraterone
+Compound::DB06144	Sertindole	Compound	Compound: Sertindole
+Compound::DB06147	Sulfathiazole	Compound	Compound: Sulfathiazole
+Compound::DB06148	Mianserin	Compound	Compound: Mianserin
+Compound::DB06150	Sulfadimethoxine	Compound	Compound: Sulfadimethoxine
+Compound::DB06151	Acetylcysteine	Compound	Compound: Acetylcysteine
+Compound::DB06155	Rimonabant	Compound	Compound: Rimonabant
+Compound::DB06196	Icatibant	Compound	Compound: Icatibant
+Compound::DB06201	Rufinamide	Compound	Compound: Rufinamide
+Compound::DB06203	Alogliptin	Compound	Compound: Alogliptin
+Compound::DB06204	Tapentadol	Compound	Compound: Tapentadol
+Compound::DB06207	Silodosin	Compound	Compound: Silodosin
+Compound::DB06209	Prasugrel	Compound	Compound: Prasugrel
+Compound::DB06210	Eltrombopag	Compound	Compound: Eltrombopag
+Compound::DB06212	Tolvaptan	Compound	Compound: Tolvaptan
+Compound::DB06213	Regadenoson	Compound	Compound: Regadenoson
+Compound::DB06216	Asenapine	Compound	Compound: Asenapine
+Compound::DB06218	Lacosamide	Compound	Compound: Lacosamide
+Compound::DB06228	Rivaroxaban	Compound	Compound: Rivaroxaban
+Compound::DB06237	Avanafil	Compound	Compound: Avanafil
+Compound::DB06255	Incadronate	Compound	Compound: Incadronate
+Compound::DB06262	Droxidopa	Compound	Compound: Droxidopa
+Compound::DB06267	Udenafil	Compound	Compound: Udenafil
+Compound::DB06268	Sitaxentan	Compound	Compound: Sitaxentan
+Compound::DB06274	Alvimopan	Compound	Compound: Alvimopan
+Compound::DB06287	Temsirolimus	Compound	Compound: Temsirolimus
+Compound::DB06288	Amisulpride	Compound	Compound: Amisulpride
+Compound::DB06290	SIMEPREVIR	Compound	Compound: SIMEPREVIR
+Compound::DB06292	Dapagliflozin	Compound	Compound: Dapagliflozin
+Compound::DB06335	Saxagliptin	Compound	Compound: Saxagliptin
+Compound::DB06402	Telavancin	Compound	Compound: Telavancin
+Compound::DB06414	Etravirine	Compound	Compound: Etravirine
+Compound::DB06439	Tyloxapol	Compound	Compound: Tyloxapol
+Compound::DB06589	Pazopanib	Compound	Compound: Pazopanib
+Compound::DB06590	Ceftaroline fosamil	Compound	Compound: Ceftaroline fosamil
+Compound::DB06594	Agomelatine	Compound	Compound: Agomelatine
+Compound::DB06605	Apixaban	Compound	Compound: Apixaban
+Compound::DB06614	Peramivir	Compound	Compound: Peramivir
+Compound::DB06616	Bosutinib	Compound	Compound: Bosutinib
+Compound::DB06623	Flupirtine	Compound	Compound: Flupirtine
+Compound::DB06637	Dalfampridine	Compound	Compound: Dalfampridine
+Compound::DB06663	Pasireotide	Compound	Compound: Pasireotide
+Compound::DB06684	Vilazodone	Compound	Compound: Vilazodone
+Compound::DB06689	Ethanolamine Oleate	Compound	Compound: Ethanolamine Oleate
+Compound::DB06691	Mepyramine	Compound	Compound: Mepyramine
+Compound::DB06694	Xylometazoline	Compound	Compound: Xylometazoline
+Compound::DB06695	Dabigatran etexilate	Compound	Compound: Dabigatran etexilate
+Compound::DB06696	Arbekacin	Compound	Compound: Arbekacin
+Compound::DB06697	Artemether	Compound	Compound: Artemether
+Compound::DB06698	Betahistine	Compound	Compound: Betahistine
+Compound::DB06699	Degarelix	Compound	Compound: Degarelix
+Compound::DB06700	Desvenlafaxine	Compound	Compound: Desvenlafaxine
+Compound::DB06701	Dexmethylphenidate	Compound	Compound: Dexmethylphenidate
+Compound::DB06702	Fesoterodine	Compound	Compound: Fesoterodine
+Compound::DB06703	Gadobutrol	Compound	Compound: Gadobutrol
+Compound::DB06704	Iobenguane	Compound	Compound: Iobenguane
+Compound::DB06705	Gadofosveset trisodium	Compound	Compound: Gadofosveset trisodium
+Compound::DB06706	Isometheptene	Compound	Compound: Isometheptene
+Compound::DB06707	Levonordefrin	Compound	Compound: Levonordefrin
+Compound::DB06708	Lumefantrine	Compound	Compound: Lumefantrine
+Compound::DB06709	Methacholine	Compound	Compound: Methacholine
+Compound::DB06710	Methyltestosterone	Compound	Compound: Methyltestosterone
+Compound::DB06711	Naphazoline	Compound	Compound: Naphazoline
+Compound::DB06712	Nilvadipine	Compound	Compound: Nilvadipine
+Compound::DB06713	Norelgestromin	Compound	Compound: Norelgestromin
+Compound::DB06714	Propylhexedrine	Compound	Compound: Propylhexedrine
+Compound::DB06715	Potassium Iodide	Compound	Compound: Potassium Iodide
+Compound::DB06716	Fospropofol	Compound	Compound: Fospropofol
+Compound::DB06717	Fosaprepitant	Compound	Compound: Fosaprepitant
+Compound::DB06718	Stanozolol	Compound	Compound: Stanozolol
+Compound::DB06723	Aluminum hydroxide	Compound	Compound: Aluminum hydroxide
+Compound::DB06725	Lornoxicam	Compound	Compound: Lornoxicam
+Compound::DB06729	Sulfaphenazole	Compound	Compound: Sulfaphenazole
+Compound::DB06730	Gestodene	Compound	Compound: Gestodene
+Compound::DB06738	Ketobemidone	Compound	Compound: Ketobemidone
+Compound::DB06751	Drotaverine	Compound	Compound: Drotaverine
+Compound::DB06766	Alcaftadine	Compound	Compound: Alcaftadine
+Compound::DB06768	Ammonium lactate	Compound	Compound: Ammonium lactate
+Compound::DB06770	Benzyl alcohol	Compound	Compound: Benzyl alcohol
+Compound::DB06771	Besifloxacin	Compound	Compound: Besifloxacin
+Compound::DB06772	Cabazitaxel	Compound	Compound: Cabazitaxel
+Compound::DB06775	Carglumic Acid	Compound	Compound: Carglumic Acid
+Compound::DB06777	Chenodeoxycholic acid	Compound	Compound: Chenodeoxycholic acid
+Compound::DB06781	Difluprednate	Compound	Compound: Difluprednate
+Compound::DB06782	Dimercaprol	Compound	Compound: Dimercaprol
+Compound::DB06795	Mafenide	Compound	Compound: Mafenide
+Compound::DB06800	Methylnaltrexone	Compound	Compound: Methylnaltrexone
+Compound::DB06802	Nepafenac	Compound	Compound: Nepafenac
+Compound::DB06803	Niclosamide	Compound	Compound: Niclosamide
+Compound::DB06804	Nonoxynol-9	Compound	Compound: Nonoxynol-9
+Compound::DB06809	Plerixafor	Compound	Compound: Plerixafor
+Compound::DB06810	Plicamycin	Compound	Compound: Plicamycin
+Compound::DB06811	Polidocanol	Compound	Compound: Polidocanol
+Compound::DB06813	Pralatrexate	Compound	Compound: Pralatrexate
+Compound::DB06817	Raltegravir	Compound	Compound: Raltegravir
+Compound::DB06827	Viomycin	Compound	Compound: Viomycin
+Compound::DB07402	Azapropazone	Compound	Compound: Azapropazone
+Compound::DB08604	Triclosan	Compound	Compound: Triclosan
+Compound::DB08792	Diloxanide	Compound	Compound: Diloxanide
+Compound::DB08795	Azidocillin	Compound	Compound: Azidocillin
+Compound::DB08796	Pipazethate	Compound	Compound: Pipazethate
+Compound::DB08797	Salicylamide	Compound	Compound: Salicylamide
+Compound::DB08798	Sulfamoxole	Compound	Compound: Sulfamoxole
+Compound::DB08799	Antazoline	Compound	Compound: Antazoline
+Compound::DB08800	Chloropyramine	Compound	Compound: Chloropyramine
+Compound::DB08801	Dimetindene	Compound	Compound: Dimetindene
+Compound::DB08802	Isothipendyl	Compound	Compound: Isothipendyl
+Compound::DB08803	Tymazoline	Compound	Compound: Tymazoline
+Compound::DB08804	Nandrolone decanoate	Compound	Compound: Nandrolone decanoate
+Compound::DB08806	Roxatidine acetate	Compound	Compound: Roxatidine acetate
+Compound::DB08807	Bopindolol	Compound	Compound: Bopindolol
+Compound::DB08808	Bupranolol	Compound	Compound: Bupranolol
+Compound::DB08810	Cinitapride	Compound	Compound: Cinitapride
+Compound::DB08811	Tofisopam	Compound	Compound: Tofisopam
+Compound::DB08815	Lurasidone	Compound	Compound: Lurasidone
+Compound::DB08816	Ticagrelor	Compound	Compound: Ticagrelor
+Compound::DB08819	Tafluprost	Compound	Compound: Tafluprost
+Compound::DB08820	Ivacaftor	Compound	Compound: Ivacaftor
+Compound::DB08822	Azilsartan medoxomil	Compound	Compound: Azilsartan medoxomil
+Compound::DB08823	Spinosad	Compound	Compound: Spinosad
+Compound::DB08824	Ioflupane I 123	Compound	Compound: Ioflupane I 123
+Compound::DB08826	Deferiprone	Compound	Compound: Deferiprone
+Compound::DB08827	Lomitapide	Compound	Compound: Lomitapide
+Compound::DB08828	Vismodegib	Compound	Compound: Vismodegib
+Compound::DB08834	Tauroursodeoxycholic acid	Compound	Compound: Tauroursodeoxycholic acid
+Compound::DB08835	Spaglumic Acid	Compound	Compound: Spaglumic Acid
+Compound::DB08842	Acetylcarnitine	Compound	Compound: Acetylcarnitine
+Compound::DB08847	Hydroxyproline	Compound	Compound: Hydroxyproline
+Compound::DB08860	Pitavastatin	Compound	Compound: Pitavastatin
+Compound::DB08864	Rilpivirine	Compound	Compound: Rilpivirine
+Compound::DB08865	Crizotinib	Compound	Compound: Crizotinib
+Compound::DB08866	Estradiol valerate/Dienogest	Compound	Compound: Estradiol valerate/Dienogest
+Compound::DB08868	Fingolimod	Compound	Compound: Fingolimod
+Compound::DB08871	Eribulin	Compound	Compound: Eribulin
+Compound::DB08873	Boceprevir	Compound	Compound: Boceprevir
+Compound::DB08874	Fidaxomicin	Compound	Compound: Fidaxomicin
+Compound::DB08877	Ruxolitinib	Compound	Compound: Ruxolitinib
+Compound::DB08881	Vemurafenib	Compound	Compound: Vemurafenib
+Compound::DB08882	Linagliptin	Compound	Compound: Linagliptin
+Compound::DB08884	Gadoxetate	Compound	Compound: Gadoxetate
+Compound::DB08887	Icosapent ethyl	Compound	Compound: Icosapent ethyl
+Compound::DB08889	Carfilzomib	Compound	Compound: Carfilzomib
+Compound::DB08890	Linaclotide	Compound	Compound: Linaclotide
+Compound::DB08893	Mirabegron	Compound	Compound: Mirabegron
+Compound::DB08896	Regorafenib	Compound	Compound: Regorafenib
+Compound::DB08897	Aclidinium	Compound	Compound: Aclidinium
+Compound::DB08899	Enzalutamide	Compound	Compound: Enzalutamide
+Compound::DB08901	Ponatinib	Compound	Compound: Ponatinib
+Compound::DB08903	Bedaquiline	Compound	Compound: Bedaquiline
+Compound::DB08905	Formestane	Compound	Compound: Formestane
+Compound::DB08906	Fluticasone furoate	Compound	Compound: Fluticasone furoate
+Compound::DB08907	Canagliflozin	Compound	Compound: Canagliflozin
+Compound::DB08909	Glycerol Phenylbutyrate	Compound	Compound: Glycerol Phenylbutyrate
+Compound::DB08910	Pomalidomide	Compound	Compound: Pomalidomide
+Compound::DB08911	Trametinib	Compound	Compound: Trametinib
+Compound::DB08912	Dabrafenib	Compound	Compound: Dabrafenib
+Compound::DB08913	Radium Ra 223 Dichloride	Compound	Compound: Radium Ra 223 Dichloride
+Compound::DB08916	Afatinib	Compound	Compound: Afatinib
+Compound::DB08918	Levomilnacipran	Compound	Compound: Levomilnacipran
+Compound::DB08924	Amfecloral	Compound	Compound: Amfecloral
+Compound::DB08928	Arsthinol	Compound	Compound: Arsthinol
+Compound::DB08930	Dolutegravir	Compound	Compound: Dolutegravir
+Compound::DB08932	MACITENTAN	Compound	Compound: MACITENTAN
+Compound::DB08933	LULICONAZOLE	Compound	Compound: LULICONAZOLE
+Compound::DB08934	Sofosbuvir	Compound	Compound: Sofosbuvir
+Compound::DB08936	Chlorcyclizine	Compound	Compound: Chlorcyclizine
+Compound::DB08941	Isoxsuprine	Compound	Compound: Isoxsuprine
+Compound::DB08943	Isoconazole	Compound	Compound: Isoconazole
+Compound::DB08944	Isoaminile	Compound	Compound: Isoaminile
+Compound::DB08946	Iopanoic acid	Compound	Compound: Iopanoic acid
+Compound::DB08947	Iopamidol	Compound	Compound: Iopamidol
+Compound::DB08954	Ifenprodil	Compound	Compound: Ifenprodil
+Compound::DB08957	Hexoprenaline	Compound	Compound: Hexoprenaline
+Compound::DB08958	Hexetidine	Compound	Compound: Hexetidine
+Compound::DB08965	Fusafungine	Compound	Compound: Fusafungine
+Compound::DB08966	Fursultiamine	Compound	Compound: Fursultiamine
+Compound::DB08967	Dimetotiazine	Compound	Compound: Dimetotiazine
+Compound::DB08968	Fominoben	Compound	Compound: Fominoben
+Compound::DB08970	Fluprednidene Acetate	Compound	Compound: Fluprednidene Acetate
+Compound::DB08971	Fluocortolone	Compound	Compound: Fluocortolone
+Compound::DB08974	Flubendazole	Compound	Compound: Flubendazole
+Compound::DB08976	Floctafenine	Compound	Compound: Floctafenine
+Compound::DB08979	Fenspiride	Compound	Compound: Fenspiride
+Compound::DB08981	Fenbufen	Compound	Compound: Fenbufen
+Compound::DB08982	Etozoline	Compound	Compound: Etozoline
+Compound::DB08983	Etofibrate	Compound	Compound: Etofibrate
+Compound::DB08984	Etofenamate	Compound	Compound: Etofenamate
+Compound::DB08987	Etidocaine	Compound	Compound: Etidocaine
+Compound::DB08990	Eprazinone	Compound	Compound: Eprazinone
+Compound::DB08991	Epirizole	Compound	Compound: Epirizole
+Compound::DB08992	Eperisone	Compound	Compound: Eperisone
+Compound::DB08993	Enviomycin	Compound	Compound: Enviomycin
+Compound::DB08994	Ditazole	Compound	Compound: Ditazole
+Compound::DB08995	Diosmin	Compound	Compound: Diosmin
+Compound::DB08996	Dimetacrine	Compound	Compound: Dimetacrine
+Compound::DB08998	Demexiptiline	Compound	Compound: Demexiptiline
+Compound::DB09000	Cyamemazine	Compound	Compound: Cyamemazine
+Compound::DB09002	Cloperastine	Compound	Compound: Cloperastine
+Compound::DB09003	Clocapramine	Compound	Compound: Clocapramine
+Compound::DB09006	Clinofibrate	Compound	Compound: Clinofibrate
+Compound::DB09008	Cephaloridine	Compound	Compound: Cephaloridine
+Compound::DB09009	Articaine	Compound	Compound: Articaine
+Compound::DB09014	Captodiame	Compound	Compound: Captodiame
+Compound::DB09015	Potassium Canrenoate	Compound	Compound: Potassium Canrenoate
+Compound::DB09017	Brotizolam	Compound	Compound: Brotizolam
+Compound::DB09018	Bromopride	Compound	Compound: Bromopride
+Compound::DB09019	Bromhexine	Compound	Compound: Bromhexine
+Compound::DB09020	Bisacodyl	Compound	Compound: Bisacodyl
+Compound::DB09028	Cytisine	Compound	Compound: Cytisine
+Disease::DOID:0050156	idiopathic pulmonary fibrosis	Disease	Disease: idiopathic pulmonary fibrosis
+Disease::DOID:0050425	restless legs syndrome	Disease	Disease: restless legs syndrome
+Disease::DOID:0050741	alcohol dependence	Disease	Disease: alcohol dependence
+Disease::DOID:0050742	nicotine dependence	Disease	Disease: nicotine dependence
+Disease::DOID:0060073	lymphatic system cancer	Disease	Disease: lymphatic system cancer
+Disease::DOID:0060119	pharynx cancer	Disease	Disease: pharynx cancer
+Disease::DOID:10021	duodenum cancer	Disease	Disease: duodenum cancer
+Disease::DOID:10153	ileum cancer	Disease	Disease: ileum cancer
+Disease::DOID:1024	leprosy	Disease	Disease: leprosy
+Disease::DOID:10283	prostate cancer	Disease	Disease: prostate cancer
+Disease::DOID:10534	stomach cancer	Disease	Disease: stomach cancer
+Disease::DOID:10608	celiac disease	Disease	Disease: celiac disease
+Disease::DOID:10652	Alzheimer's disease	Disease	Disease: Alzheimer's disease
+Disease::DOID:10763	hypertension	Disease	Disease: hypertension
+Disease::DOID:10811	nasal cavity cancer	Disease	Disease: nasal cavity cancer
+Disease::DOID:10871	age related macular degeneration	Disease	Disease: age related macular degeneration
+Disease::DOID:1094	attention deficit hyperactivity disorder	Disease	Disease: attention deficit hyperactivity disorder
+Disease::DOID:10941	intracranial aneurysm	Disease	Disease: intracranial aneurysm
+Disease::DOID:10976	membranous glomerulonephritis	Disease	Disease: membranous glomerulonephritis
+Disease::DOID:11054	urinary bladder cancer	Disease	Disease: urinary bladder cancer
+Disease::DOID:11119	Gilles de la Tourette syndrome	Disease	Disease: Gilles de la Tourette syndrome
+Disease::DOID:1115	sarcoma	Disease	Disease: sarcoma
+Disease::DOID:11239	appendix cancer	Disease	Disease: appendix cancer
+Disease::DOID:11476	osteoporosis	Disease	Disease: osteoporosis
+Disease::DOID:11555	Fuchs' endothelial dystrophy	Disease	Disease: Fuchs' endothelial dystrophy
+Disease::DOID:11612	polycystic ovary syndrome	Disease	Disease: polycystic ovary syndrome
+Disease::DOID:11615	penile cancer	Disease	Disease: penile cancer
+Disease::DOID:11714	gestational diabetes	Disease	Disease: gestational diabetes
+Disease::DOID:11819	ureter cancer	Disease	Disease: ureter cancer
+Disease::DOID:119	vaginal cancer	Disease	Disease: vaginal cancer
+Disease::DOID:1192	peripheral nervous system neoplasm	Disease	Disease: peripheral nervous system neoplasm
+Disease::DOID:11920	tracheal cancer	Disease	Disease: tracheal cancer
+Disease::DOID:11934	head and neck cancer	Disease	Disease: head and neck cancer
+Disease::DOID:11949	Creutzfeldt-Jakob disease	Disease	Disease: Creutzfeldt-Jakob disease
+Disease::DOID:12185	otosclerosis	Disease	Disease: otosclerosis
+Disease::DOID:12236	primary biliary cirrhosis	Disease	Disease: primary biliary cirrhosis
+Disease::DOID:12306	vitiligo	Disease	Disease: vitiligo
+Disease::DOID:12361	Graves' disease	Disease	Disease: Graves' disease
+Disease::DOID:12365	malaria	Disease	Disease: malaria
+Disease::DOID:1245	vulva cancer	Disease	Disease: vulva cancer
+Disease::DOID:12849	autistic disorder	Disease	Disease: autistic disorder
+Disease::DOID:12930	dilated cardiomyopathy	Disease	Disease: dilated cardiomyopathy
+Disease::DOID:12995	conduct disorder	Disease	Disease: conduct disorder
+Disease::DOID:1312	focal segmental glomerulosclerosis	Disease	Disease: focal segmental glomerulosclerosis
+Disease::DOID:13189	gout	Disease	Disease: gout
+Disease::DOID:1319	brain cancer	Disease	Disease: brain cancer
+Disease::DOID:13223	uterine fibroid	Disease	Disease: uterine fibroid
+Disease::DOID:1324	lung cancer	Disease	Disease: lung cancer
+Disease::DOID:13241	Behcet's disease	Disease	Disease: Behcet's disease
+Disease::DOID:13378	Kawasaki disease	Disease	Disease: Kawasaki disease
+Disease::DOID:13499	jejunal cancer	Disease	Disease: jejunal cancer
+Disease::DOID:14004	thoracic aortic aneurysm	Disease	Disease: thoracic aortic aneurysm
+Disease::DOID:14221	metabolic syndrome X	Disease	Disease: metabolic syndrome X
+Disease::DOID:14227	azoospermia	Disease	Disease: azoospermia
+Disease::DOID:14268	sclerosing cholangitis	Disease	Disease: sclerosing cholangitis
+Disease::DOID:14330	Parkinson's disease	Disease	Disease: Parkinson's disease
+Disease::DOID:1459	hypothyroidism	Disease	Disease: hypothyroidism
+Disease::DOID:1595	endogenous depression	Disease	Disease: endogenous depression
+Disease::DOID:1612	breast cancer	Disease	Disease: breast cancer
+Disease::DOID:1686	glaucoma	Disease	Disease: glaucoma
+Disease::DOID:1725	peritoneum cancer	Disease	Disease: peritoneum cancer
+Disease::DOID:175	vascular cancer	Disease	Disease: vascular cancer
+Disease::DOID:1781	thyroid cancer	Disease	Disease: thyroid cancer
+Disease::DOID:1790	malignant mesothelioma	Disease	Disease: malignant mesothelioma
+Disease::DOID:1793	pancreatic cancer	Disease	Disease: pancreatic cancer
+Disease::DOID:1826	epilepsy syndrome	Disease	Disease: epilepsy syndrome
+Disease::DOID:184	bone cancer	Disease	Disease: bone cancer
+Disease::DOID:1909	melanoma	Disease	Disease: melanoma
+Disease::DOID:1936	atherosclerosis	Disease	Disease: atherosclerosis
+Disease::DOID:1964	fallopian tube cancer	Disease	Disease: fallopian tube cancer
+Disease::DOID:1993	rectum cancer	Disease	Disease: rectum cancer
+Disease::DOID:2043	hepatitis B	Disease	Disease: hepatitis B
+Disease::DOID:216	dental caries	Disease	Disease: dental caries
+Disease::DOID:2174	ocular cancer	Disease	Disease: ocular cancer
+Disease::DOID:219	colon cancer	Disease	Disease: colon cancer
+Disease::DOID:2355	anemia	Disease	Disease: anemia
+Disease::DOID:2377	multiple sclerosis	Disease	Disease: multiple sclerosis
+Disease::DOID:2394	ovarian cancer	Disease	Disease: ovarian cancer
+Disease::DOID:2531	hematologic cancer	Disease	Disease: hematologic cancer
+Disease::DOID:2596	larynx cancer	Disease	Disease: larynx cancer
+Disease::DOID:263	kidney cancer	Disease	Disease: kidney cancer
+Disease::DOID:2841	asthma	Disease	Disease: asthma
+Disease::DOID:2986	IgA glomerulonephritis	Disease	Disease: IgA glomerulonephritis
+Disease::DOID:2994	germ cell cancer	Disease	Disease: germ cell cancer
+Disease::DOID:2998	testicular cancer	Disease	Disease: testicular cancer
+Disease::DOID:3070	malignant glioma	Disease	Disease: malignant glioma
+Disease::DOID:3083	chronic obstructive pulmonary disease	Disease	Disease: chronic obstructive pulmonary disease
+Disease::DOID:3121	gallbladder cancer	Disease	Disease: gallbladder cancer
+Disease::DOID:3277	thymus cancer	Disease	Disease: thymus cancer
+Disease::DOID:3310	atopic dermatitis	Disease	Disease: atopic dermatitis
+Disease::DOID:3312	bipolar disorder	Disease	Disease: bipolar disorder
+Disease::DOID:332	amyotrophic lateral sclerosis	Disease	Disease: amyotrophic lateral sclerosis
+Disease::DOID:3393	coronary artery disease	Disease	Disease: coronary artery disease
+Disease::DOID:3565	meningioma	Disease	Disease: meningioma
+Disease::DOID:3571	liver cancer	Disease	Disease: liver cancer
+Disease::DOID:363	uterine cancer	Disease	Disease: uterine cancer
+Disease::DOID:3953	adrenal gland cancer	Disease	Disease: adrenal gland cancer
+Disease::DOID:4045	muscle cancer	Disease	Disease: muscle cancer
+Disease::DOID:4159	skin cancer	Disease	Disease: skin cancer
+Disease::DOID:418	systemic scleroderma	Disease	Disease: systemic scleroderma
+Disease::DOID:4362	cervical cancer	Disease	Disease: cervical cancer
+Disease::DOID:4481	allergic rhinitis	Disease	Disease: allergic rhinitis
+Disease::DOID:4606	bile duct cancer	Disease	Disease: bile duct cancer
+Disease::DOID:4989	pancreatitis	Disease	Disease: pancreatitis
+Disease::DOID:5041	esophageal cancer	Disease	Disease: esophageal cancer
+Disease::DOID:5099	middle ear cancer	Disease	Disease: middle ear cancer
+Disease::DOID:5408	Paget's disease of bone	Disease	Disease: Paget's disease of bone
+Disease::DOID:5419	schizophrenia	Disease	Disease: schizophrenia
+Disease::DOID:5559	mediastinal cancer	Disease	Disease: mediastinal cancer
+Disease::DOID:5612	spinal cancer	Disease	Disease: spinal cancer
+Disease::DOID:585	nephrolithiasis	Disease	Disease: nephrolithiasis
+Disease::DOID:5875	retroperitoneal cancer	Disease	Disease: retroperitoneal cancer
+Disease::DOID:594	panic disorder	Disease	Disease: panic disorder
+Disease::DOID:635	acquired immunodeficiency syndrome	Disease	Disease: acquired immunodeficiency syndrome
+Disease::DOID:6364	migraine	Disease	Disease: migraine
+Disease::DOID:7147	ankylosing spondylitis	Disease	Disease: ankylosing spondylitis
+Disease::DOID:7148	rheumatoid arthritis	Disease	Disease: rheumatoid arthritis
+Disease::DOID:7693	abdominal aortic aneurysm	Disease	Disease: abdominal aortic aneurysm
+Disease::DOID:784	chronic kidney failure	Disease	Disease: chronic kidney failure
+Disease::DOID:824	periodontitis	Disease	Disease: periodontitis
+Disease::DOID:8398	osteoarthritis	Disease	Disease: osteoarthritis
+Disease::DOID:8577	ulcerative colitis	Disease	Disease: ulcerative colitis
+Disease::DOID:8778	Crohn's disease	Disease	Disease: Crohn's disease
+Disease::DOID:8850	salivary gland cancer	Disease	Disease: salivary gland cancer
+Disease::DOID:8893	psoriasis	Disease	Disease: psoriasis
+Disease::DOID:8986	narcolepsy	Disease	Disease: narcolepsy
+Disease::DOID:90	degenerative disc disease	Disease	Disease: degenerative disc disease
+Disease::DOID:9008	psoriatic arthritis	Disease	Disease: psoriatic arthritis
+Disease::DOID:9074	systemic lupus erythematosus	Disease	Disease: systemic lupus erythematosus
+Disease::DOID:9206	Barrett's esophagus	Disease	Disease: Barrett's esophagus
+Disease::DOID:9296	cleft lip	Disease	Disease: cleft lip
+Disease::DOID:9352	type 2 diabetes mellitus	Disease	Disease: type 2 diabetes mellitus
+Disease::DOID:9744	type 1 diabetes mellitus	Disease	Disease: type 1 diabetes mellitus
+Disease::DOID:9835	refractive error	Disease	Disease: refractive error
+Disease::DOID:986	alopecia areata	Disease	Disease: alopecia areata
+Disease::DOID:9917	pleural cancer	Disease	Disease: pleural cancer
+Disease::DOID:9970	obesity	Disease	Disease: obesity

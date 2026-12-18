@@ -1,0 +1,226 @@
+{
+  "nodes": 47031,
+  "source_counts": {
+    "GpBP": 559504,
+    "AeG": 526407,
+    "Gr>G": 265672,
+    "GiG": 147164,
+    "CcSE": 138944,
+    "AdG": 102240,
+    "AuG": 97848,
+    "GpMF": 97222,
+    "GpPW": 84372,
+    "GpCC": 73566,
+    "GcG": 61690,
+    "CdG": 21102,
+    "CuG": 18756,
+    "DaG": 12623,
+    "CbG": 11571,
+    "DuG": 7731,
+    "DdG": 7623,
+    "CrC": 6486,
+    "DlA": 3602,
+    "DpS": 3357,
+    "PCiC": 1029,
+    "CtD": 755,
+    "DrD": 543,
+    "CpD": 390
+  },
+  "message_passing_counts": {
+    "AdG": 102240,
+    "AeG": 526407,
+    "AuG": 97848,
+    "CbG": 11571,
+    "CcSE": 138944,
+    "CdG": 21102,
+    "CrC": 6486,
+    "CuG": 18756,
+    "DaG": 12623,
+    "DdG": 7623,
+    "DlA": 3602,
+    "DpS": 3357,
+    "DrD": 543,
+    "DuG": 7731,
+    "GcG": 61690,
+    "GiG": 147164,
+    "GpBP": 559504,
+    "GpCC": 73566,
+    "GpMF": 97222,
+    "GpPW": 84372,
+    "Gr>G": 265672,
+    "PCiC": 1029
+  },
+  "excluded_labels": [
+    "CpD",
+    "CtD"
+  ],
+  "proxy_sensitivity_excludes": [
+    "CcSE",
+    "CrC",
+    "DpS",
+    "DrD",
+    "PCiC"
+  ],
+  "channels": [
+    [
+      "AdG",
+      false
+    ],
+    [
+      "AdG",
+      true
+    ],
+    [
+      "AeG",
+      false
+    ],
+    [
+      "AeG",
+      true
+    ],
+    [
+      "AuG",
+      false
+    ],
+    [
+      "AuG",
+      true
+    ],
+    [
+      "CbG",
+      false
+    ],
+    [
+      "CbG",
+      true
+    ],
+    [
+      "CcSE",
+      false
+    ],
+    [
+      "CcSE",
+      true
+    ],
+    [
+      "CdG",
+      false
+    ],
+    [
+      "CdG",
+      true
+    ],
+    [
+      "CrC",
+      false
+    ],
+    [
+      "CuG",
+      false
+    ],
+    [
+      "CuG",
+      true
+    ],
+    [
+      "DaG",
+      false
+    ],
+    [
+      "DaG",
+      true
+    ],
+    [
+      "DdG",
+      false
+    ],
+    [
+      "DdG",
+      true
+    ],
+    [
+      "DlA",
+      false
+    ],
+    [
+      "DlA",
+      true
+    ],
+    [
+      "DpS",
+      false
+    ],
+    [
+      "DpS",
+      true
+    ],
+    [
+      "DrD",
+      false
+    ],
+    [
+      "DuG",
+      false
+    ],
+    [
+      "DuG",
+      true
+    ],
+    [
+      "GcG",
+      false
+    ],
+    [
+      "GiG",
+      false
+    ],
+    [
+      "GpBP",
+      false
+    ],
+    [
+      "GpBP",
+      true
+    ],
+    [
+      "GpCC",
+      false
+    ],
+    [
+      "GpCC",
+      true
+    ],
+    [
+      "GpMF",
+      false
+    ],
+    [
+      "GpMF",
+      true
+    ],
+    [
+      "GpPW",
+      false
+    ],
+    [
+      "GpPW",
+      true
+    ],
+    [
+      "Gr>G",
+      false
+    ],
+    [
+      "Gr>G",
+      true
+    ],
+    [
+      "PCiC",
+      false
+    ],
+    [
+      "PCiC",
+      true
+    ]
+  ]
+}

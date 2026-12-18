@@ -1,0 +1,99 @@
+﻿疾病,药物,疾病ID,药物ID,参考疾病中用药次数,迁移名次,迁移并列起点,迁移并列终点,共同基因数,共同基因,靶点单排名次,靶点名次下界,靶点名次上界,靶点单排入围,保留十五席方案名次,保留十五席入围
+Gilles de la Tourette syndrome,Haloperidol,Disease::DOID:11119,Compound::DB00502,0,845,224,1552,4,DRD2|DRD3|DRD4|HTR2A,13,4,26,1,,0
+bipolar disorder,Loxapine,Disease::DOID:3312,Compound::DB00408,0,1195,361,1552,10,DRD1|DRD2|DRD3|DRD4|DRD5|HTR1A|HTR2A|HTR2C|SLC6A3|SLC6A4,2,1,2,1,17,1
+bipolar disorder,Olanzapine,Disease::DOID:3312,Compound::DB00334,0,436,361,1552,8,DRD1|DRD2|DRD3|DRD4|DRD5|HTR1A|HTR2A|HTR2C,6,6,18,1,,0
+bipolar disorder,Quetiapine,Disease::DOID:3312,Compound::DB01224,0,1149,361,1552,8,DRD1|DRD2|DRD3|DRD4|DRD5|HTR1A|HTR2A|HTR2C,14,6,18,1,,0
+endogenous depression,Amoxapine,Disease::DOID:1595,Compound::DB00543,0,520,373,1552,6,CYP2D6|HTR1A|HTR2A|HTR2C|HTR7|SLC6A4,2,1,9,1,17,1
+endogenous depression,Amitriptyline,Disease::DOID:1595,Compound::DB00321,1,33,33,33,6,CYP2D6|HTR1A|HTR2A|HTR2C|HTR7|SLC6A4,5,1,9,1,20,1
+endogenous depression,Imipramine,Disease::DOID:1595,Compound::DB00458,0,1037,373,1552,6,CYP2D6|HTR1A|HTR2A|HTR2C|HTR7|SLC6A4,6,1,9,1,,0
+endogenous depression,Desipramine,Disease::DOID:1595,Compound::DB01151,0,786,373,1552,5,CYP2D6|HTR1A|HTR2A|HTR2C|SLC6A4,15,10,27,1,,0
+endogenous depression,Nortriptyline,Disease::DOID:1595,Compound::DB00540,0,905,373,1552,5,CYP2D6|HTR1A|HTR2A|HTR2C|SLC6A4,17,10,27,1,,0
+endogenous depression,Trimipramine,Disease::DOID:1595,Compound::DB00726,0,1072,373,1552,5,CYP2D6|HTR1A|HTR2A|HTR2C|SLC6A4,19,10,27,1,,0
+endogenous depression,Doxepin,Disease::DOID:1595,Compound::DB01142,0,1085,373,1552,5,CYP2D6|HTR1A|HTR2A|HTR2C|SLC6A4,20,10,27,1,,0
+schizophrenia,Olanzapine,Disease::DOID:5419,Compound::DB00334,0,745,383,1552,15,CHRM1|CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR3A|HTR6|HTR7|ABCB1,2,1,5,1,17,1
+schizophrenia,Ziprasidone,Disease::DOID:5419,Compound::DB00246,0,1034,383,1552,15,CHRM1|CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR3A|HTR6|HTR7|SLC6A4,4,1,5,1,19,1
+schizophrenia,Aripiprazole,Disease::DOID:5419,Compound::DB01238,0,1055,383,1552,15,CHRM1|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR3A|HTR6|HTR7|ABCB1|SLC6A4,5,1,5,1,20,1
+schizophrenia,Loxapine,Disease::DOID:5419,Compound::DB00408,0,1239,383,1552,14,CHRM1|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR3A|HTR6|HTR7|SLC6A3|SLC6A4,7,6,8,1,,0
+schizophrenia,Quetiapine,Disease::DOID:5419,Compound::DB01224,0,1491,383,1552,14,CHRM1|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR3A|HTR6|HTR7|ABCB1,8,6,8,1,,0
+schizophrenia,Asenapine,Disease::DOID:5419,Compound::DB06216,0,928,383,1552,13,CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR6|HTR7|SLC6A4,9,9,10,1,,0
+schizophrenia,Chlorpromazine,Disease::DOID:5419,Compound::DB00477,0,1487,383,1552,13,CHRM1|CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR2A|HTR2C|HTR6|HTR7|ABCB1,10,9,10,1,,0
+schizophrenia,Risperidone,Disease::DOID:5419,Compound::DB00734,0,1405,383,1552,11,CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR7|ABCB1,16,15,17,1,,0
+schizophrenia,Iloperidone,Disease::DOID:5419,Compound::DB04946,0,1531,383,1552,11,CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR2A|HTR2C|HTR6|HTR7,17,15,17,1,,0
+schizophrenia,Fluphenazine,Disease::DOID:5419,Compound::DB00623,0,603,383,1552,10,CYP1A2|CYP2D6|DRD1|DRD2|DRD3|HTR1A|HTR2A|HTR2C|HTR6|ABCB1,18,18,23,1,,0
+schizophrenia,Haloperidol,Disease::DOID:5419,Compound::DB00502,0,698,383,1552,10,CYP1A2|CYP2D6|DRD1|DRD2|DRD3|DRD4|GRIN2B|HTR1B|HTR2A|ABCB1,19,18,23,1,,0
+schizophrenia,Sertindole,Disease::DOID:5419,Compound::DB06144,0,1057,383,1552,10,CYP2D6|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C|HTR6|SLC6A4,20,18,23,1,,0
+Gilles de la Tourette syndrome,Pimozide,Disease::DOID:11119,Compound::DB01100,0,296,224,1552,3,DRD2|DRD3|HTR2A,27,27,42,0,,0
+Parkinson's disease,Bromocriptine,Disease::DOID:14330,Compound::DB01200,1,200,187,201,7,DRD1|DRD2|DRD3|HTR1A|HTR2A|HTR7|ABCB1,22,13,22,0,,0
+Parkinson's disease,Ropinirole,Disease::DOID:14330,Compound::DB00268,0,1165,377,1552,6,CYP2D6|DRD1|DRD2|DRD3|HTR1A|HTR2A,30,23,32,0,,0
+Parkinson's disease,Selegiline,Disease::DOID:14330,Compound::DB01037,0,501,377,1552,5,CYP2D6|CYP2E1|MAOA|MAOB|ABCB1,36,33,59,0,,0
+Parkinson's disease,Apomorphine,Disease::DOID:14330,Compound::DB00714,0,507,377,1552,5,DRD1|DRD2|DRD3|HTR1A|HTR2A,37,33,59,0,,0
+Parkinson's disease,Amantadine,Disease::DOID:14330,Compound::DB00915,0,744,377,1552,5,DDC|DRD2|GRIN2B|MAOB|ABCB1,41,33,59,0,,0
+Parkinson's disease,Rotigotine,Disease::DOID:14330,Compound::DB05271,0,853,377,1552,5,CYP2D6|DRD1|DRD2|DRD3|HTR1A,43,33,59,0,,0
+Parkinson's disease,Pramipexole,Disease::DOID:14330,Compound::DB00413,0,1273,377,1552,5,DRD1|DRD2|DRD3|HTR1A|HTR2A,53,33,59,0,,0
+Parkinson's disease,L-DOPA,Disease::DOID:14330,Compound::DB01235,0,1401,377,1552,5,CYP2D6|DDC|DRD1|DRD2|DRD3,56,33,59,0,,0
+Parkinson's disease,Benzatropine,Disease::DOID:14330,Compound::DB00245,0,1156,377,1552,2,CYP2D6|SLC6A3,254,146,311,0,,0
+Parkinson's disease,Biperiden,Disease::DOID:14330,Compound::DB00810,0,1535,377,1552,2,CYP2D6|ABCB1,308,146,311,0,,0
+Parkinson's disease,Entacapone,Disease::DOID:14330,Compound::DB00494,0,385,377,1552,1,COMT,314,312,634,0,,0
+Parkinson's disease,Droxidopa,Disease::DOID:14330,Compound::DB06262,0,635,377,1552,1,DDC,389,312,634,0,,0
+Parkinson's disease,Rasagiline,Disease::DOID:14330,Compound::DB01367,0,909,377,1552,1,MAOB,447,312,634,0,,0
+Parkinson's disease,Carbidopa,Disease::DOID:14330,Compound::DB00190,0,1127,377,1552,1,DDC,512,312,634,0,,0
+Parkinson's disease,Tolcapone,Disease::DOID:14330,Compound::DB00323,0,1285,377,1552,1,COMT,559,312,634,0,,0
+Parkinson's disease,Trihexyphenidyl,Disease::DOID:14330,Compound::DB00376,0,636,377,1552,0,,826,635,1552,0,,0
+Parkinson's disease,Procyclidine,Disease::DOID:14330,Compound::DB00387,0,973,377,1552,0,,1098,635,1552,0,,0
+Parkinson's disease,Cycrimine,Disease::DOID:14330,Compound::DB00942,0,1113,377,1552,0,,1220,635,1552,0,,0
+age related macular degeneration,Xanthophyll,Disease::DOID:10871,Compound::DB00137,0,1550,336,1552,0,,1549,20,1552,0,,0
+attention deficit hyperactivity disorder,Atomoxetine,Disease::DOID:1094,Compound::DB00289,0,1083,313,1552,4,HTR1B|HTR2A|SLC6A3|SLC6A4,47,38,54,0,,0
+attention deficit hyperactivity disorder,Amphetamine,Disease::DOID:1094,Compound::DB00182,0,601,313,1552,3,DRD2|SLC6A3|SLC6A4,58,55,77,0,,0
+attention deficit hyperactivity disorder,Methylphenidate,Disease::DOID:1094,Compound::DB00422,0,449,313,1552,2,SLC6A3|SLC6A4,85,78,144,0,,0
+attention deficit hyperactivity disorder,Clonidine,Disease::DOID:1094,Compound::DB00575,2,51,51,52,2,ADRA2A|ADRA2C,111,78,144,0,,0
+attention deficit hyperactivity disorder,Guanfacine,Disease::DOID:1094,Compound::DB01018,1,74,54,101,1,ADRA2A,177,145,253,0,,0
+attention deficit hyperactivity disorder,Lisdexamfetamine,Disease::DOID:1094,Compound::DB01255,0,690,313,1552,1,SLC6A3,182,145,253,0,,0
+attention deficit hyperactivity disorder,Dextroamphetamine,Disease::DOID:1094,Compound::DB01576,0,1038,313,1552,1,SLC6A3,212,145,253,0,,0
+autistic disorder,Aripiprazole,Disease::DOID:12849,Compound::DB01238,0,1057,388,1552,7,DRD1|DRD3|HTR1B|HTR1D|HTR2A|HTR3A|SLC6A4,42,37,44,0,,0
+autistic disorder,Risperidone,Disease::DOID:12849,Compound::DB00734,0,1290,388,1552,5,DRD1|DRD3|HTR1B|HTR1D|HTR2A,67,55,72,0,,0
+bipolar disorder,Doxepin,Disease::DOID:3312,Compound::DB01142,0,972,361,1552,5,DRD2|HTR1A|HTR2A|HTR2C|SLC6A4,38,34,44,0,,0
+bipolar disorder,Lithium,Disease::DOID:3312,Compound::DB01356,0,1136,361,1552,4,GSK3A|GSK3B|IMPA1|IMPA2,58,45,63,0,,0
+bipolar disorder,Fluoxetine,Disease::DOID:3312,Compound::DB00472,0,393,361,1552,3,HTR2A|HTR2C|SLC6A4,66,64,88,0,,0
+bipolar disorder,Lurasidone,Disease::DOID:3312,Compound::DB08815,0,1233,361,1552,3,DRD2|HTR1A|HTR2A,82,64,88,0,,0
+bipolar disorder,Valproic Acid,Disease::DOID:3312,Compound::DB00313,2,33,33,34,0,,627,309,1552,0,,0
+endogenous depression,Fluoxetine,Disease::DOID:1595,Compound::DB00472,0,624,373,1552,4,CYP2D6|HTR2A|HTR2C|SLC6A4,30,28,43,0,,0
+endogenous depression,Maprotiline,Disease::DOID:1595,Compound::DB00934,0,1317,373,1552,4,CYP2D6|HTR2A|HTR2C|HTR7,41,28,43,0,,0
+endogenous depression,Paroxetine,Disease::DOID:1595,Compound::DB00715,0,413,373,1552,3,CYP2D6|HTR2A|SLC6A4,45,44,75,0,,0
+endogenous depression,Citalopram,Disease::DOID:1595,Compound::DB00215,1,3,3,6,3,CYP2D6|HTR2C|SLC6A4,48,44,75,0,3,1
+endogenous depression,Sertraline,Disease::DOID:1595,Compound::DB01104,0,1452,373,1552,3,CYP2D6|MAOA|SLC6A4,72,44,75,0,,0
+endogenous depression,Selegiline,Disease::DOID:1595,Compound::DB01037,0,580,373,1552,2,CYP2D6|MAOA,83,76,138,0,,0
+endogenous depression,Venlafaxine,Disease::DOID:1595,Compound::DB00285,0,928,373,1552,2,CYP2D6|SLC6A4,102,76,138,0,,0
+endogenous depression,Protriptyline,Disease::DOID:1595,Compound::DB00344,0,1264,373,1552,2,CYP2D6|SLC6A4,125,76,138,0,,0
+endogenous depression,Moclobemide,Disease::DOID:1595,Compound::DB01171,0,1332,373,1552,2,CYP2D6|MAOA,128,76,138,0,,0
+endogenous depression,Bupropion,Disease::DOID:1595,Compound::DB01156,1,171,168,176,1,CYP2D6,246,139,410,0,,0
+endogenous depression,Phenelzine,Disease::DOID:1595,Compound::DB00780,0,977,373,1552,1,MAOA,275,139,410,0,,0
+endogenous depression,Demexiptiline,Disease::DOID:1595,Compound::DB08998,0,979,373,1552,0,,980,411,1552,0,,0
+narcolepsy,Amphetamine,Disease::DOID:8986,Compound::DB00182,0,476,360,1552,0,,224,89,1552,0,,0
+narcolepsy,Methylphenidate,Disease::DOID:8986,Compound::DB00422,0,1050,360,1552,0,,948,89,1552,0,,0
+narcolepsy,Dextroamphetamine,Disease::DOID:8986,Compound::DB01576,0,1089,360,1552,0,,986,89,1552,0,,0
+narcolepsy,Modafinil,Disease::DOID:8986,Compound::DB00745,0,1273,360,1552,0,,1215,89,1552,0,,0
+panic disorder,Paroxetine,Disease::DOID:594,Compound::DB00715,0,610,263,1552,2,HTR2A|SLC6A4,62,48,79,0,,0
+panic disorder,Fluoxetine,Disease::DOID:594,Compound::DB00472,0,642,263,1552,2,HTR2A|SLC6A4,64,48,79,0,,0
+panic disorder,Sertraline,Disease::DOID:594,Compound::DB01104,0,697,263,1552,2,MAOA|SLC6A4,65,48,79,0,,0
+panic disorder,Venlafaxine,Disease::DOID:594,Compound::DB00285,0,658,263,1552,1,SLC6A4,108,80,188,0,,0
+panic disorder,Alprazolam,Disease::DOID:594,Compound::DB00404,0,783,263,1552,0,,750,189,1552,0,,0
+panic disorder,Clonazepam,Disease::DOID:594,Compound::DB01068,1,150,140,161,0,,857,189,1552,0,,0
+panic disorder,Lorazepam,Disease::DOID:594,Compound::DB00186,0,1485,263,1552,0,,1489,189,1552,0,,0
+penile cancer,Bleomycin,Disease::DOID:11615,Compound::DB00290,6,5,2,6,0,,939,24,1552,0,5,1
+periodontitis,Minocycline,Disease::DOID:824,Compound::DB01017,0,1282,381,1552,2,IL1B|MMP9,22,5,26,0,,0
+periodontitis,Chlorhexidine,Disease::DOID:824,Compound::DB00878,0,1401,381,1552,0,,1385,171,1552,0,,0
+restless legs syndrome,Pramipexole,Disease::DOID:0050425,Compound::DB00413,0,465,293,1552,0,,225,14,1552,0,,0
+restless legs syndrome,Ropinirole,Disease::DOID:0050425,Compound::DB00268,0,699,293,1552,0,,504,14,1552,0,,0
+restless legs syndrome,Rotigotine,Disease::DOID:0050425,Compound::DB05271,0,1059,293,1552,0,,946,14,1552,0,,0
+restless legs syndrome,Gabapentin,Disease::DOID:0050425,Compound::DB00996,2,284,269,292,0,,996,14,1552,0,,0
+schizophrenia,Paliperidone,Disease::DOID:5419,Compound::DB01267,0,542,383,1552,9,CYP2D6|DRD1|DRD2|DRD3|DRD4|HTR1A|HTR1B|HTR2A|HTR2C,24,24,33,0,,0
+schizophrenia,Perphenazine,Disease::DOID:5419,Compound::DB00850,0,676,383,1552,9,CYP1A2|CYP2D6|DRD1|DRD2|HTR1A|HTR2A|HTR2C|HTR6|HTR7,25,24,33,0,,0
+schizophrenia,Chlorprothixene,Disease::DOID:5419,Compound::DB01239,0,1017,383,1552,8,CHRM1|DRD1|DRD2|DRD3|HTR2A|HTR2C|HTR6|ABCB1,41,34,44,0,,0
+schizophrenia,Thiothixene,Disease::DOID:5419,Compound::DB01623,0,1538,383,1552,8,CYP1A2|CYP2D6|DRD1|DRD2|HTR1A|HTR2A|HTR2C|HTR6,44,34,44,0,,0
+schizophrenia,Trifluoperazine,Disease::DOID:5419,Compound::DB00831,0,471,383,1552,7,CYP1A2|DRD2|HTR1A|HTR2A|HTR2C|HTR6|ABCB1,46,45,55,0,,0
+schizophrenia,Promazine,Disease::DOID:5419,Compound::DB00420,0,1325,383,1552,7,CHRM1|CYP1A2|DRD1|DRD2|DRD4|HTR2A|HTR2C,55,45,55,0,,0
+schizophrenia,Flupentixol,Disease::DOID:5419,Compound::DB00875,0,903,383,1552,5,CHRM1|DRD1|DRD2|HTR2A|ABCB1,91,73,104,0,,0
+schizophrenia,Zuclopenthixol,Disease::DOID:5419,Compound::DB01624,0,1066,383,1552,5,CYP2D6|DRD1|DRD2|HTR2A|HTR6,96,73,104,0,,0
+schizophrenia,Fluspirilene,Disease::DOID:5419,Compound::DB04842,0,463,383,1552,4,DRD2|HTR1A|HTR2A|SLC6A4,109,105,146,0,,0
+schizophrenia,Lurasidone,Disease::DOID:5419,Compound::DB08815,0,499,383,1552,4,DRD2|HTR1A|HTR2A|HTR7,111,105,146,0,,0
+schizophrenia,Sulpiride,Disease::DOID:5419,Compound::DB00391,0,1085,383,1552,2,DRD2|DRD3,324,226,406,0,,0

@@ -1,0 +1,265 @@
+path_id,external_drug_name,external_disease_name,drugbank,disease_identifier,compound_id,status,disease_id,mapping_rule,overlaps_training_pair,cohort
+DB00623_MESH_D012559_1,fluphenazine,Schizophrenia,DB:DB00623,MESH:D012559,Compound::DB00623,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00246_MESH_D012559_1,ziprasidone,Schizophrenia,DB:DB00246,MESH:D012559,Compound::DB00246,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00443_MESH_D003424_1,betamethasone,Crohn's disease,DB:DB00443,MESH:D003424,Compound::DB00443,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00620_MESH_D003424_1,triamcinolone diacetate,Crohn's disease,DB:DB00620,MESH:D003424,Compound::DB00620,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00996_MESH_D012148_1,Gabapentin,Restless Legs Syndrome,DB:DB00996,MESH:D012148,Compound::DB00996,mapped,Disease::DOID:0050425,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01100_MESH_D005879_1,pimozide,Tourette’s Disorder,DB:DB01100,MESH:D005879,Compound::DB01100,mapped,Disease::DOID:11119,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00357_MESH_D001943_1,aminoglutethimide,Secondary malignant neoplasm of female breast,DB:DB00357,MESH:D001943,Compound::DB00357,mapped,Disease::DOID:1612,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00878_MESH_D010518_1,chlorhexidine,periodontitis,DB:DB00878,MESH:D010518,Compound::DB00878,mapped,Disease::DOID:824,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00861_MESH_D001172_1,diflunisal,Rheumatoid arthritis,DB:DB00861,MESH:D001172,Compound::DB00861,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01324_MESH_D006973_1,polythiazide,Hypertensive disorder,DB:DB01324,MESH:D006973,Compound::DB01324,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01200_MESH_D010300_1,bromocriptine,Parkinson's disease,DB:DB01200,MESH:D010300,Compound::DB01200,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00413_MESH_D010300_1,pramipexole,Parkinson's disease,DB:DB00413,MESH:D010300,Compound::DB00413,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00413_MESH_D012148_1,pramipexole,Restless legs,DB:DB00413,MESH:D012148,Compound::DB00413,mapped,Disease::DOID:0050425,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01550_MESH_D009765_1,fenproporex,Obesity,DB:DB01550,MESH:D009765,Compound::DB01550,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06335_MESH_D003924_1,saxagliptin,Diabetes mellitus type 2,DB:DB06335,MESH:D003924,Compound::DB06335,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00216_MESH_D008881_1,eletriptan,Migraine,DB:DB00216,MESH:D008881,Compound::DB00216,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00182_MESH_D009765_1,Amphetamine,Obesity,DB:DB00182,MESH:D009765,Compound::DB00182,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00182_MESH_D009290_1,Amphetamine,Narcolepsy,DB:DB00182,MESH:D009290,Compound::DB00182,mapped,Disease::DOID:8986,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00182_MESH_D001289_1,Amphetamine,Attention Deficit Disorder with Hyperactivity,DB:DB00182,MESH:D001289,Compound::DB00182,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00655_MESH_D010024_1,estrone,Osteoporosis,DB:DB00655,MESH:D010024,Compound::DB00655,mapped,Disease::DOID:11476,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00332_MESH_D029424_1,ipratropium,Chronic obstructive lung disease,DB:DB00332,MESH:D029424,Compound::DB00332,mapped,Disease::DOID:3083,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00408_MESH_D012559_1,loxapine,Schizophrenia,DB:DB00408,MESH:D012559,Compound::DB00408,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00408_MESH_D001714_1,loxapine,Bipolar disorder,DB:DB00408,MESH:D001714,Compound::DB00408,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00991_MESH_D001172_1,oxaprozin,Rheumatoid arthritis,DB:DB00991,MESH:D001172,Compound::DB00991,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00313_MESH_D001714_1,valproic acid,Bipolar disorder,DB:DB00313,MESH:D001714,Compound::DB00313,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00325_MESH_D006973_1,nitroprusside,Hypertensive disorder,DB:DB00325,MESH:D006973,Compound::DB00325,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00285_MESH_D016584_1,venlafaxine,Panic disorder,DB:DB00285,MESH:D016584,Compound::DB00285,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00543_MESH_D003866_1,amoxapine,Depressive disorder,DB:DB00543,MESH:D003866,Compound::DB00543,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00285_MESH_D003866_1,amoxapine,Depressive disorder,DB:DB00285,MESH:D003866,Compound::DB00285,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB07402_MESH_D013167_1,azapropazone,Ankylosing spondylitis,DB:DB07402,MESH:D013167,Compound::DB07402,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB07402_MESH_D001172_1,azapropazone,Rheumatoid arthritis,DB:DB07402,MESH:D001172,Compound::DB07402,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB07402_MESH_D006073_1,azapropazone,Gout,DB:DB07402,MESH:D006073,Compound::DB07402,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00494_MESH_D010300_1,entacapone,Parkinson's disease,DB:DB00494,MESH:D010300,Compound::DB00494,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00850_MESH_D012559_1,perphenazine,Schizophrenia,DB:DB00850,MESH:D012559,Compound::DB00850,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00404_MESH_D016584_1,Alprazolam,Panic Disorder,DB:DB00404,MESH:D016584,Compound::DB00404,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB08998_MESH_D003866_1,demexiptiline,Depressive Disorder,DB:DB08998,MESH:D003866,Compound::DB08998,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00289_MESH_D001289_1,atomoxetine,Attention deficit hyperactivity disorder,DB:DB00289,MESH:D001289,Compound::DB00289,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00515_MESH_D010051_1,cisplatin,Ovarian Cancer,DB:DB00515,MESH:D010051,Compound::DB00515,mapped,Disease::DOID:2394,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01130_MESH_D003876_1,prednicarbate,Atopic dermatitis,DB:DB01130,MESH:D003876,Compound::DB01130,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB05266_MESH_D001249_1,ibudilast,Asthma,DB:DB05266,MESH:D001249,Compound::DB05266,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00547_MESH_D003876_1,desoximetasone,Atopic dermatitis,DB:DB00547,MESH:D003876,Compound::DB00547,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00918_MESH_D008881_1,almotriptan,Migraine,DB:DB00918,MESH:D008881,Compound::DB00918,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00575_MESH_D001289_1,Clonidine,Attention Deficit Disorder with Hyperactivity,DB:DB00575,MESH:D001289,Compound::DB00575,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01037_MESH_D010300_1,selegiline,Parkinson's disease,DB:DB01037,MESH:D010300,Compound::DB01037,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01397_MESH_D001172_1,Magnesium salicylate,Rheumatoid arthritis,DB:DB01397,MESH:D001172,Compound::DB01397,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01222_MESH_D003424_1,Budesonide,Crohn Disease,DB:DB01222,MESH:D003424,Compound::DB01222,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00215_MESH_D003866_1,Citalopram,Depressive Disorder,DB:DB00215,MESH:D003866,Compound::DB00215,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB08842_MESH_D000544_1,Acetylcarnitine,Alzheimer Disease,DB:DB08842,MESH:D000544,Compound::DB08842,mapped,Disease::DOID:10652,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01191_MESH_D009765_1,dexfenfluramine,Obesity,DB:DB01191,MESH:D009765,Compound::DB01191,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01009_MESH_D001172_1,ketoprofen,Rheumatoid arthritis,DB:DB01009,MESH:D001172,Compound::DB01009,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01267_MESH_D012559_1,Paliperidone Palmitate,Schizophrenia,DB:DB01267,MESH:D012559,Compound::DB01267,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00245_MESH_D010300_1,Benzatropine,Parkinson Disease,DB:DB00245,MESH:D010300,Compound::DB00245,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00458_MESH_D003866_1,Imipramine,Depressive disorder,DB:DB00458,MESH:D003866,Compound::DB00458,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00707_MESH_D004938_1,Porfimer sodium,Malignant tumor of esophagus,DB:DB00707,MESH:D004938,Compound::DB00707,mapped,Disease::DOID:5041,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00726_MESH_D003866_1,Trimipramine,Depressive disorder,DB:DB00726,MESH:D003866,Compound::DB00726,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00939_MESH_D001172_1,Meclofenamic acid,Rheumatoid arthritis,DB:DB00939,MESH:D001172,Compound::DB00939,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00953_MESH_D008881_1,Rizatriptan,Migraine,DB:DB00953,MESH:D008881,Compound::DB00953,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01401_MESH_D001172_1,Choline magnesium trisalicylate,Rheumatoid arthritis,DB:DB01401,MESH:D001172,Compound::DB01401,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00309_MESH_D008545_1,Vindesine,Malignant melanoma,DB:DB00309,MESH:D008545,Compound::DB00309,mapped,Disease::DOID:1909,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB08907_MESH_D003924_1,Canagliflozin,Diabetes mellitus type 2,DB:DB08907,MESH:D003924,Compound::DB08907,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00915_MESH_D010300_1,Amantadine,Parkinson's disease,DB:DB00915,MESH:D010300,Compound::DB00915,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01239_MESH_D012559_1,chlorprothixene,Schizophrenia,DB:DB01239,MESH:D012559,Compound::DB01239,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00422_MESH_D001289_1,methylphenidate,Attention deficit hyperactivity disorder,DB:DB00422,MESH:D001289,Compound::DB00422,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00422_MESH_D009290_1,methylphenidate,Narcolepsy,DB:DB00422,MESH:D009290,Compound::DB00422,mapped,Disease::DOID:8986,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01626_MESH_D006973_1,pargyline,Hypertensive disorder,DB:DB01626,MESH:D006973,Compound::DB01626,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00461_MESH_D001172_1,Nabumetone,"Arthritis, Rheumatoid",DB:DB00461,MESH:D001172,Compound::DB00461,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00184_MESH_D014029_1,nicotine,Nicotine dependence,DB:DB00184,MESH:D014029,Compound::DB00184,mapped,Disease::DOID:0050742,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01121_MESH_D004827_1,Phenacemide,Epilepsy,DB:DB01121,MESH:D004827,Compound::DB01121,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB05109_MESH_D010051_1,Trabectedin,Malignant tumor of ovary,DB:DB05109,MESH:D010051,Compound::DB05109,mapped,Disease::DOID:2394,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00321_MESH_D003866_1,Amitriptyline,Depressive disorder,DB:DB00321,MESH:D003866,Compound::DB00321,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00831_MESH_D012559_1,Trifluoperazine,Schizophrenia,DB:DB00831,MESH:D012559,Compound::DB00831,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01382_MESH_D003924_1,Glymidine,Diabetes mellitus type 2,DB:DB01382,MESH:D003924,Compound::DB01382,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00810_MESH_D010300_1,biperiden,Parkinson's disease,DB:DB00810,MESH:D010300,Compound::DB00810,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00477_MESH_D012559_1,chlorpromazine,Schizophrenia,DB:DB00477,MESH:D012559,Compound::DB00477,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB08899_MESH_D011471_1,enzalutamide,Malignant tumor of prostate,DB:DB08899,MESH:D011471,Compound::DB08899,mapped,Disease::DOID:10283,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00945_MESH_D008881_1,Aspirin,Migraine Disorders,DB:DB00945,MESH:D008881,Compound::DB00945,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00945_MESH_D001172_1,Aspirin,"Arthritis, Rheumatoid",DB:DB00945,MESH:D001172,Compound::DB00945,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB04920_MESH_D006973_1,clevidipine,Hypertensive disorder,DB:DB04920,MESH:D006973,Compound::DB04920,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00268_MESH_D012148_1,Ropinirole,Restless legs,DB:DB00268,MESH:D012148,Compound::DB00268,mapped,Disease::DOID:0050425,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00268_MESH_D010300_1,Ropinirole,Parkinson's disease,DB:DB00268,MESH:D010300,Compound::DB00268,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00714_MESH_D010300_1,Apomorphine,Parkinson's disease,DB:DB00714,MESH:D010300,Compound::DB00714,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00745_MESH_D009290_1,Modafinil,Narcolepsy,DB:DB00745,MESH:D009290,Compound::DB00745,mapped,Disease::DOID:8986,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01022_MESH_D010024_1,Phytomenadione,Osteoporosis,DB:DB01022,MESH:D010024,Compound::DB01022,mapped,Disease::DOID:11476,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06216_MESH_D012559_1,Asenapine,Schizophrenia,DB:DB06216,MESH:D012559,Compound::DB06216,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB08808_MESH_D006973_1,bupranolol,Hypertensive disorder,DB:DB08808,MESH:D006973,Compound::DB08808,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB08808_MESH_D005901_1,bupranolol,Glaucoma,DB:DB08808,MESH:D005901,Compound::DB08808,mapped,Disease::DOID:1686,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01224_MESH_D012559_1,quetiapine,Schizophrenia,DB:DB01224,MESH:D012559,Compound::DB01224,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01224_MESH_D001714_1,quetiapine,Bipolar Disorder,DB:DB01224,MESH:D001714,Compound::DB01224,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB05271_MESH_D010300_1,rotigotine,Parkinson Disease,DB:DB05271,MESH:D010300,Compound::DB05271,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB05271_MESH_D012148_1,rotigotine,Restless Legs Syndrome,DB:DB05271,MESH:D012148,Compound::DB05271,mapped,Disease::DOID:0050425,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01037_MESH_D003866_1,Selegiline,Depressive disorder,DB:DB01037,MESH:D003866,Compound::DB01037,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00942_MESH_D010300_1,cycrimine,Parkinson's disease,DB:DB00942,MESH:D010300,Compound::DB00942,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00288_MESH_D003876_1,Amcinonide,Atopic dermatitis,DB:DB00288,MESH:D003876,Compound::DB00288,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00704_MESH_D009765_1,Naltrexone,Obesity,DB:DB00704,MESH:D009765,Compound::DB00704,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00875_MESH_D012559_1,flupentixol,Schizophrenia,DB:DB00875,MESH:D012559,Compound::DB00875,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01018_MESH_D001289_1,guanfacine,Attention deficit hyperactivity disorder,DB:DB01018,MESH:D001289,Compound::DB01018,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00952_MESH_D008881_1,Naratriptan,Migraine,DB:DB00952,MESH:D008881,Compound::DB00952,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00612_MESH_D006973_1,bisoprolol,Hypertensive disorder,DB:DB00612,MESH:D006973,Compound::DB00612,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00322_MESH_D008113_1,floxuridine,Liver Neoplasms,DB:DB00322,MESH:D008113,Compound::DB00322,mapped,Disease::DOID:3571,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00557_MESH_D003876_1,hydroxyzine,Atopic dermatitis,DB:DB00557,MESH:D003876,Compound::DB00557,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00334_MESH_D012559_1,Olanzapine,Schizophrenia,DB:DB00334,MESH:D012559,Compound::DB00334,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00334_MESH_D001714_1,Olanzapine,Bipolar Disorder,DB:DB00334,MESH:D001714,Compound::DB00334,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB06637_MESH_D009103_1,fampridine,Multiple sclerosis,DB:DB06637,MESH:D009103,Compound::DB06637,mapped,Disease::DOID:2377,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06810_MESH_D013736_1,plicamycin,Testicular Neoplasms,DB:DB06810,MESH:D013736,Compound::DB06810,mapped,Disease::DOID:2998,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00749_MESH_D001172_1,etodolac,Rheumatoid arthritis,DB:DB00749,MESH:D001172,Compound::DB00749,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00540_MESH_D003866_1,nortriptyline,Depressive disorder,DB:DB00540,MESH:D003866,Compound::DB00540,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00368_MESH_D001249_1,norepinephrine,Asthma,DB:DB00368,MESH:D001249,Compound::DB00368,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00986_MESH_D029424_1,Glycopyrronium bromide,Chronic obstructive lung disease,DB:DB00986,MESH:D029424,Compound::DB00986,mapped,Disease::DOID:3083,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00223_MESH_D003876_1,diflorasone diacetate,Atopic dermatitis,DB:DB00223,MESH:D003876,Compound::DB00223,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01238_MESH_D012559_1,aripiprazole,Schizophrenia,DB:DB01238,MESH:D012559,Compound::DB01238,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01238_MESH_D001321_1,aripiprazole,Infantile autism,DB:DB01238,MESH:D001321,Compound::DB01238,mapped,Disease::DOID:12849,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00589_MESH_D008881_1,Lisuride,Migraine,DB:DB00589,MESH:D008881,Compound::DB00589,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00858_MESH_D001943_1,Drostanolone,Breast Neoplasms,DB:DB00858,MESH:D001943,Compound::DB00858,mapped,Disease::DOID:1612,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB05246_MESH_D004827_1,methsuximide,Epilepsy,DB:DB05246,MESH:D004827,Compound::DB05246,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00663_MESH_D003876_1,flumetasone,Atopic dermatitis,DB:DB00663,MESH:D003876,Compound::DB00663,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00391_MESH_D012559_1,sulpiride,Schizophrenia,DB:DB00391,MESH:D012559,Compound::DB00391,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00528_MESH_D006973_1,lercanidipine,Hypertensive disorder,DB:DB00528,MESH:D006973,Compound::DB00528,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01104_MESH_D003866_1,sertraline,Depressive disorder,DB:DB01104,MESH:D003866,Compound::DB01104,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01104_MESH_D016584_1,sertraline,Panic disorder,DB:DB01104,MESH:D016584,Compound::DB01104,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00712_MESH_D001172_1,flurbiprofen,Rheumatoid arthritis,DB:DB00712,MESH:D001172,Compound::DB00712,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06262_MESH_D010300_1,droxidopa,Parkinson's disease,DB:DB06262,MESH:D010300,Compound::DB06262,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00232_MESH_D006973_1,methylclothiazide,Hypertensive disorder,DB:DB00232,MESH:D006973,Compound::DB00232,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00500_MESH_D001172_1,tolmetin,Rheumatoid arthritis,DB:DB00500,MESH:D001172,Compound::DB00500,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00240_MESH_D003876_1,alclometasone dipropionate,Atopic dermatitis,DB:DB00240,MESH:D003876,Compound::DB00240,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00240_MESH_D001172_1,rituximab,Rheumatoid arthritis,DB:DB00240,MESH:D001172,Compound::DB00240,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00432_MESH_D003110_1,trifluridine,Malignant tumor of colon,DB:DB00432,MESH:D003110,Compound::DB00432,mapped,Disease::DOID:219,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00617_MESH_D004827_1,paramethadione,Epilepsy,DB:DB00617,MESH:D004827,Compound::DB00617,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00814_MESH_D001172_1,Meloxicam,Rheumatoid arthritis,DB:DB00814,MESH:D001172,Compound::DB00814,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01611_MESH_D008180_1,hydroxychloroquine,Systemic lupus erythematosus,DB:DB01611,MESH:D008180,Compound::DB01611,mapped,Disease::DOID:9074,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01611_MESH_D001172_1,hydroxychloroquine,Rheumatoid arthritis,DB:DB01611,MESH:D001172,Compound::DB01611,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00830_MESH_D009765_1,phenmetrazine,Obesity,DB:DB00830,MESH:D009765,Compound::DB00830,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00290_MESH_D006258_1,bleomycin,Malignant tumor of head and/or neck,DB:DB00290,MESH:D006258,Compound::DB00290,mapped,Disease::DOID:11934,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00290_MESH_D010412_1,bleomycin,Malignant tumor of penis,DB:DB00290,MESH:D010412,Compound::DB00290,mapped,Disease::DOID:11615,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00323_MESH_D010300_1,tolcapone,Parkinson's disease,DB:DB00323,MESH:D010300,Compound::DB00323,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00596_MESH_D003876_1,ulobetasol propionate,Atopic dermatitis,DB:DB00596,MESH:D003876,Compound::DB00596,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00605_MESH_D015210_1,sulindac,Articular gout,DB:DB00605,MESH:D015210,Compound::DB00605,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00605_MESH_D001172_1,sulindac,Rheumatoid arthritis,DB:DB00605,MESH:D001172,Compound::DB00605,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00137_MESH_D008268_2,lutein,Age related macular degeneration,DB:DB00137,MESH:D008268,Compound::DB00137,mapped,Disease::DOID:10871,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00190_MESH_D010300_1,carbidopa,Parkinson's disease,DB:DB00190,MESH:D010300,Compound::DB00190,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00387_MESH_D010300_1,procyclidine,Parkinson's disease,DB:DB00387,MESH:D010300,Compound::DB00387,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01623_MESH_D012559_1,thiothixene,Schizophrenia,DB:DB01623,MESH:D012559,Compound::DB01623,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01021_MESH_D006973_4,Trichlormethiazide,Hypertension,DB:DB01021,MESH:D006973,Compound::DB01021,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01171_MESH_D003866_1,moclobemide,Depressive disorder,DB:DB01171,MESH:D003866,Compound::DB01171,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00521_MESH_D006973_1,carteolol,Hypertensive disorder,DB:DB00521,MESH:D006973,Compound::DB00521,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00482_MESH_D013167_1,celecoxib,Ankylosing spondylitis,DB:DB00482,MESH:D013167,Compound::DB00482,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00482_MESH_D001172_1,celecoxib,Rheumatoid arthritis,DB:DB00482,MESH:D001172,Compound::DB00482,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01367_MESH_D010300_1,rasagiline,Parkinson's disease,DB:DB01367,MESH:D010300,Compound::DB01367,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00376_MESH_D010300_1,trihexyphenidyl,Parkinson's disease,DB:DB00376,MESH:D010300,Compound::DB00376,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00563_MESH_D006258_1,methotrexate,Malignant tumor of head and/or neck,DB:DB00563,MESH:D006258,Compound::DB00563,mapped,Disease::DOID:11934,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00934_MESH_D003866_1,Maprotiline,Depressive Disorder,DB:DB00934,MESH:D003866,Compound::DB00934,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01576_MESH_D009290_1,dexamfetamine,Narcolepsy,DB:DB01576,MESH:D009290,Compound::DB01576,mapped,Disease::DOID:8986,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01576_MESH_D001289_1,dexamfetamine,Attention deficit hyperactivity disorder,DB:DB01576,MESH:D001289,Compound::DB01576,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00696_MESH_D008881_1,ergotamine,Migraine,DB:DB00696,MESH:D008881,Compound::DB00696,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00335_MESH_D006973_1,atenolol,Hypertensive disorder,DB:DB00335,MESH:D006973,Compound::DB00335,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00982_MESH_D006973_1,isotretinoin,Hypertensive disorder,DB:DB00982,MESH:D006973,Compound::DB00982,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01580_MESH_D006973_1,oxprenolol,Hypertensive disorder,DB:DB01580,MESH:D006973,Compound::DB01580,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00579_MESH_D009765_1,Mazindol,Obesity,DB:DB00579,MESH:D009765,Compound::DB00579,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB04571_MESH_D014820_1,trioxsalen,Vitiligo,DB:DB04571,MESH:D014820,Compound::DB04571,mapped,Disease::DOID:12306,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00531_MESH_D001943_1,cyclophosphamide,Carcinoma of breast,DB:DB00531,MESH:D001943,Compound::DB00531,mapped,Disease::DOID:1612,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01252_MESH_D003924_1,mitiglinide,Diabetes mellitus type 2,DB:DB01252,MESH:D003924,Compound::DB01252,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01348_MESH_D006973_1,Spirapril,Hypertensive disorder,DB:DB01348,MESH:D006973,Compound::DB01348,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00418_MESH_D004827_1,secobarbital,Epilepsy,DB:DB00418,MESH:D004827,Compound::DB00418,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01377_MESH_D010024_1,magnesium oxide,Osteoporosis,DB:DB01377,MESH:D010024,Compound::DB01377,mapped,Disease::DOID:11476,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01289_MESH_D003924_1,glisoxepide,Diabetes mellitus type 2,DB:DB01289,MESH:D003924,Compound::DB01289,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB04876_MESH_D003924_1,vildagliptin,Diabetes mellitus type 2,DB:DB04876,MESH:D003924,Compound::DB04876,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB08897_MESH_D029424_1,Aclidinium bromide,Chronic obstructive lung disease,DB:DB08897,MESH:D029424,Compound::DB08897,mapped,Disease::DOID:3083,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06155_MESH_D009765_1,rimonabant,Obesity,DB:DB06155,MESH:D009765,Compound::DB06155,mapped,Disease::DOID:9970,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00328_MESH_D001172_1,indomethacin,Rheumatoid arthritis,DB:DB00328,MESH:D001172,Compound::DB00328,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00328_MESH_D013167_1,indomethacin,Ankylosing spondylitis,DB:DB00328,MESH:D013167,Compound::DB00328,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01356_MESH_D001714_1,lithium carbonate,Bipolar disorder,DB:DB01356,MESH:D001714,Compound::DB01356,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01356_MESH_D001172_1,lithium carbonate,Rheumatoid arthritis,DB:DB01356,MESH:D001172,Compound::DB01356,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00315_MESH_D008881_1,zolmitriptan,Migraine,DB:DB00315,MESH:D008881,Compound::DB00315,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00186_MESH_D016584_1,lorazepam,Panic disorder,DB:DB00186,MESH:D016584,Compound::DB00186,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00320_MESH_D008881_1,dihydroergotamine,Migraine,DB:DB00320,MESH:D008881,Compound::DB00320,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00885_MESH_D001249_1,pemirolast,Asthma,DB:DB00885,MESH:D001249,Compound::DB00885,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00849_MESH_D004827_1,methylphenobarbital,Epilepsy,DB:DB00849,MESH:D004827,Compound::DB00849,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01411_MESH_D001249_1,pranlukast,Asthma,DB:DB01411,MESH:D001249,Compound::DB01411,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00846_MESH_D003876_1,fludroxycortide,Atopic dermatitis,DB:DB00846,MESH:D003876,Compound::DB00846,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB04946_MESH_D012559_1,iloperidone,Schizophrenia,DB:DB04946,MESH:D012559,Compound::DB04946,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01156_MESH_D014029_1,bupropion,Nicotine dependence,DB:DB01156,MESH:D014029,Compound::DB01156,mapped,Disease::DOID:0050742,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01156_MESH_D003866_1,bupropion,Depressive disorder,DB:DB01156,MESH:D003866,Compound::DB01156,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01600_MESH_D001172_1,tiaprofenic acid,Rheumatoid arthritis,DB:DB01600,MESH:D001172,Compound::DB01600,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00599_MESH_D004827_1,Thiopental,Epilepsy,DB:DB00599,MESH:D004827,Compound::DB00599,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00832_MESH_D004827_1,phensuximide,Epilepsy,DB:DB00832,MESH:D004827,Compound::DB00832,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00780_MESH_D003866_1,phenelzine,Depressive disorder,DB:DB00780,MESH:D003866,Compound::DB00780,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01624_MESH_D012559_1,zuclopenthixol,Schizophrenia,DB:DB01624,MESH:D012559,Compound::DB01624,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00838_MESH_D003876_1,clocortolone pivalate,Atopic dermatitis,DB:DB00838,MESH:D003876,Compound::DB00838,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01097_MESH_D015535_1,leflunomide,Psoriasis with arthropathy,DB:DB01097,MESH:D015535,Compound::DB01097,mapped,Disease::DOID:9008,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00554_MESH_D001172_1,piroxicam,Rheumatoid arthritis,DB:DB00554,MESH:D001172,Compound::DB00554,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06144_MESH_D012559_1,sertindole,Schizophrenia,DB:DB06144,MESH:D012559,Compound::DB06144,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00936_MESH_D001172_1,salicylic acid,Rheumatoid arthritis,DB:DB00936,MESH:D001172,Compound::DB00936,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00845_MESH_D007918_1,clofazimine,Leprosy,DB:DB00845,MESH:D007918,Compound::DB00845,mapped,Disease::DOID:1024,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB08815_MESH_D001714_1,lurasidone,"Bipolar affective disorder, current episode depression",DB:DB08815,MESH:D001714,Compound::DB08815,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB08815_MESH_D012559_1,lurasidone,Schizophrenia,DB:DB08815,MESH:D012559,Compound::DB08815,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB04572_MESH_D010051_1,thiotepa,Malignant tumor of ovary,DB:DB04572,MESH:D010051,Compound::DB04572,mapped,Disease::DOID:2394,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00359_MESH_D003093_1,sulfadiazine,Ulcerative colitis,DB:DB00359,MESH:D003093,Compound::DB00359,mapped,Disease::DOID:8577,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00312_MESH_D004827_1,pentobarbital,Epilepsy,DB:DB00312,MESH:D004827,Compound::DB00312,mapped,Disease::DOID:1826,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00998_MESH_D008881_1,frovatriptan,Migraine,DB:DB00998,MESH:D008881,Compound::DB00998,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01151_MESH_D003866_1,desipramine,Depressive disorder,DB:DB01151,MESH:D003866,Compound::DB01151,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB04842_MESH_D012559_1,fluspirilene,Schizophrenia,DB:DB04842,MESH:D012559,Compound::DB04842,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00573_MESH_D001172_1,fenoprofen,Rheumatoid arthritis,DB:DB00573,MESH:D001172,Compound::DB00573,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00669_MESH_D008881_1,sumatriptan,Migraine,DB:DB00669,MESH:D008881,Compound::DB00669,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00502_MESH_D005879_1,haloperidol,Gilles de la Tourette's syndrome,DB:DB00502,MESH:D005879,Compound::DB00502,mapped,Disease::DOID:11119,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00502_MESH_D012559_1,haloperidol,Schizophrenia,DB:DB00502,MESH:D012559,Compound::DB00502,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01251_MESH_D003924_1,gliquidone,Diabetes mellitus type 2,DB:DB01251,MESH:D003924,Compound::DB01251,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00344_MESH_D003866_1,protriptyline,Depressive disorder,DB:DB00344,MESH:D003866,Compound::DB00344,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01142_MESH_D003876_1,doxepin,Atopic dermatitis,DB:DB01142,MESH:D003876,Compound::DB01142,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01142_MESH_D003866_1,doxepin,Depressive disorder,DB:DB01142,MESH:D003866,Compound::DB01142,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01142_MESH_D001714_1,doxepin,"Bipolar affective disorder, current episode depression",DB:DB01142,MESH:D001714,Compound::DB01142,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01349_MESH_D006973_1,tasosartan,Hypertensive disorder,DB:DB01349,MESH:D006973,Compound::DB01349,mapped,Disease::DOID:10763,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB08913_MESH_D011471_1,radium Ra 223 dichloride,Malignant tumor of prostate,DB:DB08913,MESH:D011471,Compound::DB08913,mapped,Disease::DOID:10283,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB04878_MESH_D003924_1,voglibose,Diabetes mellitus type 2,DB:DB04878,MESH:D003924,Compound::DB04878,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00715_MESH_D016584_1,paroxetine,Panic disorder,DB:DB00715,MESH:D016584,Compound::DB00715,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00715_MESH_D003866_1,paroxetine,Depressive disorder,DB:DB00715,MESH:D003866,Compound::DB00715,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01174_MESH_D008881_1,phenobarbital,Migraine,DB:DB01174,MESH:D008881,Compound::DB01174,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00608_MESH_D008180_1,chloroquine,Systemic lupus erythematosus,DB:DB00608,MESH:D008180,Compound::DB00608,mapped,Disease::DOID:9074,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00608_MESH_D001172_1,chloroquine,Rheumatoid arthritis,DB:DB00608,MESH:D001172,Compound::DB00608,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06203_MESH_D003924_1,alogliptin,Diabetes mellitus type 2,DB:DB06203,MESH:D003924,Compound::DB06203,mapped,Disease::DOID:9352,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01235_MESH_D010300_1,levodopa,Parkinson's disease,DB:DB01235,MESH:D010300,Compound::DB01235,mapped,Disease::DOID:14330,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00316_MESH_D008881_1,Acetaminophen,Migraine Disorders,DB:DB00316,MESH:D008881,Compound::DB00316,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00472_MESH_D001714_1,fluoxetine,"Bipolar affective disorder, current episode depression",DB:DB00472,MESH:D001714,Compound::DB00472,mapped,Disease::DOID:3312,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00472_MESH_D016584_1,fluoxetine,Panic disorder,DB:DB00472,MESH:D016584,Compound::DB00472,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00472_MESH_D003866_1,fluoxetine,Depressive disorder,DB:DB00472,MESH:D003866,Compound::DB00472,mapped,Disease::DOID:1595,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01068_MESH_D016584_1,clonazepam,Panic Disorder,DB:DB01068,MESH:D016584,Compound::DB01068,mapped,Disease::DOID:594,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00734_MESH_D001321_1,risperidone,Autistic Disorder,DB:DB00734,MESH:D001321,Compound::DB00734,mapped,Disease::DOID:12849,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00734_MESH_D012559_1,risperidone,Schizophrenia,DB:DB00734,MESH:D012559,Compound::DB00734,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01399_MESH_D001172_1,salicylsalicylic acid,"Arthritis, Rheumatoid",DB:DB01399,MESH:D001172,Compound::DB01399,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00588_MESH_D003876_1,fluticasone propionate,"Dermatitis, Atopic",DB:DB00588,MESH:D003876,Compound::DB00588,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00389_MESH_D006111_1,carbimazole,Graves' disease,DB:DB00389,MESH:D006111,Compound::DB00389,mapped,Disease::DOID:12361,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB06255_MESH_D010024_1,incadronic acid,Osteoporosis,DB:DB06255,MESH:D010024,Compound::DB06255,mapped,Disease::DOID:11476,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01255_MESH_D001289_1,lisdexamfetamine,Attention deficit hyperactivity disorder,DB:DB01255,MESH:D001289,Compound::DB01255,mapped,Disease::DOID:1094,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00201_MESH_D008881_1,caffeine,Migraine Disorders,DB:DB00201,MESH:D008881,Compound::DB00201,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01260_MESH_D001249_1,desonide,Asthma,DB:DB01260,MESH:D001249,Compound::DB01260,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01260_MESH_D003424_1,desonide,Crohn Disease,DB:DB01260,MESH:D003424,Compound::DB01260,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00741_MESH_D013167_1,hydrocortisone,Ankylosing spondylitis,DB:DB00741,MESH:D013167,Compound::DB00741,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00741_MESH_D015535_1,hydrocortisone,"Arthritis, Psoriatic",DB:DB00741,MESH:D015535,Compound::DB00741,mapped,Disease::DOID:9008,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00741_MESH_D003424_1,hydrocortisone,Crohn Disease,DB:DB00741,MESH:D003424,Compound::DB00741,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00741_MESH_D009103_1,hydrocortisone,Multiple Sclerosis,DB:DB00741,MESH:D009103,Compound::DB00741,mapped,Disease::DOID:2377,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00788_MESH_D001172_1,naproxen,"Arthritis, Rheumatoid",DB:DB00788,MESH:D001172,Compound::DB00788,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00788_MESH_D008881_1,naproxen,Migraine Disorders,DB:DB00788,MESH:D008881,Compound::DB00788,mapped,Disease::DOID:6364,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00788_MESH_D013167_1,naproxen,"Spondylitis, Ankylosing",DB:DB00788,MESH:D013167,Compound::DB00788,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00420_MESH_D012559_1,promazine,Schizophrenia,DB:DB00420,MESH:D012559,Compound::DB00420,mapped,Disease::DOID:5419,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB00959_MESH_D003424_1,methylprednisolone,Crohn Disease,DB:DB00959,MESH:D003424,Compound::DB00959,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00959_MESH_D011565_1,methylprednisolone,Psoriasis,DB:DB00959,MESH:D011565,Compound::DB00959,mapped,Disease::DOID:8893,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00620_MESH_D015210_1,triamcinolone,"Arthritis, Gouty",DB:DB00620,MESH:D015210,Compound::DB00620,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01017_MESH_D010518_1,minocycline,Periodontitis,DB:DB01017,MESH:D010518,Compound::DB01017,mapped,Disease::DOID:824,unique_MeSH_DOID_xref,0,primary_unlabelled_disease
+DB01380_MESH_D015210_1,cortisone acetate,"Arthritis, Gouty",DB:DB01380,MESH:D015210,Compound::DB01380,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D015535_1,cortisone acetate,"Arthritis, Psoriatic",DB:DB01380,MESH:D015535,Compound::DB01380,mapped,Disease::DOID:9008,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D001172_1,cortisone acetate,"Arthritis, Rheumatoid",DB:DB01380,MESH:D001172,Compound::DB01380,mapped,Disease::DOID:7148,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D001249_1,cortisone acetate,Asthma,DB:DB01380,MESH:D001249,Compound::DB01380,mapped,Disease::DOID:2841,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D003093_1,cortisone acetate,"Colitis, Ulcerative",DB:DB01380,MESH:D003093,Compound::DB01380,mapped,Disease::DOID:8577,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D003424_1,cortisone acetate,Crohn Disease,DB:DB01380,MESH:D003424,Compound::DB01380,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D003876_1,cortisone acetate,"Dermatitis, Atopic",DB:DB01380,MESH:D003876,Compound::DB01380,mapped,Disease::DOID:3310,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D008180_1,cortisone acetate,"Lupus Erythematosus, Systemic",DB:DB01380,MESH:D008180,Compound::DB01380,mapped,Disease::DOID:9074,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D009103_1,cortisone acetate,Multiple Sclerosis,DB:DB01380,MESH:D009103,Compound::DB01380,mapped,Disease::DOID:2377,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D011565_1,cortisone acetate,Psoriasis,DB:DB01380,MESH:D011565,Compound::DB01380,mapped,Disease::DOID:8893,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01380_MESH_D013167_1,cortisone acetate,Ankylosing spondylitis,DB:DB01380,MESH:D013167,Compound::DB01380,mapped,Disease::DOID:7147,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00860_MESH_D003424_1,prednisolone,Crohn Disease,DB:DB00860,MESH:D003424,Compound::DB00860,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB00443_MESH_D015210_1,betamethasone acetate,"Arthritis, Gouty",DB:DB00443,MESH:D015210,Compound::DB00443,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01005_MESH_D010051_1,hydroxycarbamide,Malignant tumor of ovary,DB:DB01005,MESH:D010051,Compound::DB01005,mapped,Disease::DOID:2394,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01005_MESH_D008545_1,hydroxycarbamide,Malignant melanoma,DB:DB01005,MESH:D008545,Compound::DB01005,mapped,Disease::DOID:1909,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01590_MESH_D001943_1,everolimus,Breast Neoplasms,DB:DB01590,MESH:D001943,Compound::DB01590,mapped,Disease::DOID:1612,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01234_MESH_D003424_1,dexamethasone,Crohn's disease,DB:DB01234,MESH:D003424,Compound::DB01234,mapped,Disease::DOID:8778,unique_MeSH_DOID_xref,0,secondary_seen_disease
+DB01234_MESH_D015210_1,dexamethasone,Articular gout,DB:DB01234,MESH:D015210,Compound::DB01234,mapped,Disease::DOID:13189,unique_MeSH_DOID_xref,0,secondary_seen_disease

@@ -1,0 +1,121 @@
+{
+  "degree_preserved": true,
+  "rewires": {
+    "4100": {
+      "swaps": 79708,
+      "edges": 12623,
+      "retained_fraction": 0.10758139903351026
+    },
+    "4101": {
+      "swaps": 79804,
+      "edges": 12623,
+      "retained_fraction": 0.11273072962053395
+    },
+    "4102": {
+      "swaps": 79912,
+      "edges": 12623,
+      "retained_fraction": 0.11399825714964747
+    },
+    "4103": {
+      "swaps": 79514,
+      "edges": 12623,
+      "retained_fraction": 0.11201774538540758
+    },
+    "4104": {
+      "swaps": 79755,
+      "edges": 12623,
+      "retained_fraction": 0.11027489503287649
+    },
+    "4105": {
+      "swaps": 79487,
+      "edges": 12623,
+      "retained_fraction": 0.11130476115028123
+    },
+    "4106": {
+      "swaps": 79639,
+      "edges": 12623,
+      "retained_fraction": 0.11376059573793869
+    },
+    "4107": {
+      "swaps": 79877,
+      "edges": 12623,
+      "retained_fraction": 0.11067099738572447
+    },
+    "4108": {
+      "swaps": 79961,
+      "edges": 12623,
+      "retained_fraction": 0.11138398162085082
+    },
+    "4109": {
+      "swaps": 79704,
+      "edges": 12623,
+      "retained_fraction": 0.11320605244395152
+    },
+    "4110": {
+      "swaps": 79891,
+      "edges": 12623,
+      "retained_fraction": 0.11035411550344609
+    },
+    "4111": {
+      "swaps": 79761,
+      "edges": 12623,
+      "retained_fraction": 0.11114632020914204
+    },
+    "4112": {
+      "swaps": 79829,
+      "edges": 12623,
+      "retained_fraction": 0.1133644933850907
+    },
+    "4113": {
+      "swaps": 79689,
+      "edges": 12623,
+      "retained_fraction": 0.11201774538540758
+    },
+    "4114": {
+      "swaps": 79786,
+      "edges": 12623,
+      "retained_fraction": 0.11090865879743325
+    },
+    "4115": {
+      "swaps": 79619,
+      "edges": 12623,
+      "retained_fraction": 0.10979957220945892
+    },
+    "4116": {
+      "swaps": 79729,
+      "edges": 12623,
+      "retained_fraction": 0.10924502891547176
+    },
+    "4117": {
+      "swaps": 79677,
+      "edges": 12623,
+      "retained_fraction": 0.11003723362116771
+    },
+    "4118": {
+      "swaps": 80012,
+      "edges": 12623,
+      "retained_fraction": 0.10956191079775014
+    },
+    "4119": {
+      "swaps": 79480,
+      "edges": 12623,
+      "retained_fraction": 0.11280995009110355
+    }
+  },
+  "inputs": {
+    "experiments\\phase1\\runs\\hetionet_20261031_v1\\splits.json": "9d89d532320fe7e502e2580e5ede5be0b2f4ea502c828f1a25443680483639f7",
+    "experiments\\phase3\\runs\\hetionet_20261118_v1\\repeat_20261118\\splits.json": "6778733df6eb18486dd3dc7278641514123cdc3e025e0608cc59ebb06ae59a33",
+    "experiments\\phase3\\runs\\hetionet_20261118_v1\\repeat_20261119\\splits.json": "06b9f49ddc69f4279107e7c6756f30aec4afdc066393cc7f77cbdc7a7b763d0a",
+    "experiments\\phase3\\runs\\hetionet_20261118_v1\\repeat_20261120\\splits.json": "4bab0e2229a52324c275bc6800879f981aaee9a0162d229a42060ecb73aa77b4",
+    "experiments\\phase3\\runs\\hetionet_20261118_v1\\repeat_20261121\\splits.json": "015757bdca1cec79ff32ad777b81dd9262fa533adba6fe75bd2e28cd5ccf4c5b",
+    "experiments\\phase3\\runs\\hetionet_20261118_v1\\repeat_20261122\\splits.json": "8b08adffe98e4d7b91958b65a429febe934a73b5cda633e92199801bbddeda93",
+    "experiments\\phase4\\runs\\hetionet_20261118_v1\\summaries\\external_nonoverlap_pairs.csv": "5ed6763f54c9c51e6d16bdb555603937bd8fc49755c0498527764c1e995ec55f",
+    "experiments\\gene_identity\\PROTOCOL.md": "aa9b604c80100ef495b6d073e08672a1d3d4ec817b0796e45437c9ec368c1f18",
+    "experiments\\gene_identity\\transfer.py": "320bec1958d4eddf39cf65bd9f972ae7967783a1637d04f44d3dea9c8ae096af",
+    "hetionet_resources\\raw\\hetionet-v1.0-edges.sif.gz": "611f0411ac666be4e0270e54bbca67407e14720bfc3099311f0f5eec25c5a947",
+    "hetionet_resources\\derived\\ctd_positive_pairs.tsv": "6268eb89f8241e5d7fd8d3b04d96b09ffd89fa83632c875f9064acbb07e0355a",
+    "experiments\\evidence_study\\graph.py": "c60dde004afad35414abc480c2e2e0faa663316ac159e416b6600a928d1d1c50"
+  },
+  "external_diseases_without_gene_links": [],
+  "rows": 11682
+}

@@ -1,0 +1,756 @@
+source	metaedge	target	source_name	target_name	label
+Compound::DB00997	CtD	Disease::DOID:363	Doxorubicin	uterine cancer	1
+Compound::DB00206	CtD	Disease::DOID:10763	Reserpine	hypertension	1
+Compound::DB00960	CtD	Disease::DOID:10763	Pindolol	hypertension	1
+Compound::DB00665	CtD	Disease::DOID:10283	Nilutamide	prostate cancer	1
+Compound::DB00290	CtD	Disease::DOID:2998	Bleomycin	testicular cancer	1
+Compound::DB01232	CtD	Disease::DOID:635	Saquinavir	acquired immunodeficiency syndrome	1
+Compound::DB00555	CtD	Disease::DOID:1826	Lamotrigine	epilepsy syndrome	1
+Compound::DB00444	CtD	Disease::DOID:2531	Teniposide	hematologic cancer	1
+Compound::DB00860	CtD	Disease::DOID:4481	Prednisolone	allergic rhinitis	1
+Compound::DB00635	CtD	Disease::DOID:2531	Prednisone	hematologic cancer	1
+Compound::DB00985	CtD	Disease::DOID:4481	Dimenhydrinate	allergic rhinitis	1
+Compound::DB00808	CtD	Disease::DOID:10763	Indapamide	hypertension	1
+Compound::DB01244	CtD	Disease::DOID:10763	Bepridil	hypertension	1
+Compound::DB00888	CtD	Disease::DOID:2531	Mechlorethamine	hematologic cancer	1
+Compound::DB00591	CtD	Disease::DOID:3310	Fluocinolone Acetonide	atopic dermatitis	1
+Compound::DB00530	CtD	Disease::DOID:1324	Erlotinib	lung cancer	1
+Compound::DB00191	CtD	Disease::DOID:9970	Phentermine	obesity	1
+Compound::DB00620	CtD	Disease::DOID:8577	Triamcinolone	ulcerative colitis	1
+Compound::DB00853	CtD	Disease::DOID:3070	Temozolomide	malignant glioma	1
+Compound::DB00654	CtD	Disease::DOID:1686	Latanoprost	glaucoma	1
+Compound::DB00783	CtD	Disease::DOID:10283	Estradiol	prostate cancer	1
+Compound::DB08881	CtD	Disease::DOID:4159	Vemurafenib	skin cancer	1
+Compound::DB00563	CtD	Disease::DOID:9074	Methotrexate	systemic lupus erythematosus	1
+Compound::DB00741	CtD	Disease::DOID:4481	Hydrocortisone	allergic rhinitis	1
+Compound::DB00773	CtD	Disease::DOID:1192	Etoposide	peripheral nervous system neoplasm	1
+Compound::DB00993	CtD	Disease::DOID:418	Azathioprine	systemic scleroderma	1
+Compound::DB01275	CtD	Disease::DOID:10763	Hydralazine	hypertension	1
+Compound::DB01101	CtD	Disease::DOID:10534	Capecitabine	stomach cancer	1
+Compound::DB00401	CtD	Disease::DOID:10763	Nisoldipine	hypertension	1
+Compound::DB00563	CtD	Disease::DOID:1324	Methotrexate	lung cancer	1
+Compound::DB00222	CtD	Disease::DOID:9352	Glimepiride	type 2 diabetes mellitus	1
+Compound::DB00290	CtD	Disease::DOID:1909	Bleomycin	melanoma	1
+Compound::DB01280	CtD	Disease::DOID:2531	Nelarabine	hematologic cancer	1
+Compound::DB00455	CtD	Disease::DOID:3310	Loratadine	atopic dermatitis	1
+Compound::DB00860	CtD	Disease::DOID:3083	Prednisolone	chronic obstructive pulmonary disease	1
+Compound::DB00244	CtD	Disease::DOID:8577	Mesalazine	ulcerative colitis	1
+Compound::DB00250	CtD	Disease::DOID:12365	Dapsone	malaria	1
+Compound::DB01023	CtD	Disease::DOID:10763	Felodipine	hypertension	1
+Compound::DB01047	CtD	Disease::DOID:3310	Fluocinonide	atopic dermatitis	1
+Compound::DB00635	CtD	Disease::DOID:2841	Prednisone	asthma	1
+Compound::DB00541	CtD	Disease::DOID:2531	Vincristine	hematologic cancer	1
+Compound::DB00443	CtD	Disease::DOID:2531	Betamethasone	hematologic cancer	1
+Compound::DB01234	CtD	Disease::DOID:9008	Dexamethasone	psoriatic arthritis	1
+Compound::DB00688	CtD	Disease::DOID:418	Mycophenolate mofetil	systemic scleroderma	1
+Compound::DB00491	CtD	Disease::DOID:9352	Miglitol	type 2 diabetes mellitus	1
+Compound::DB00570	CtD	Disease::DOID:2998	Vinblastine	testicular cancer	1
+Compound::DB00441	CtD	Disease::DOID:1793	Gemcitabine	pancreatic cancer	1
+Compound::DB00661	CtD	Disease::DOID:6364	Verapamil	migraine	1
+Compound::DB00205	CtD	Disease::DOID:12365	Pyrimethamine	malaria	1
+Compound::DB00959	CtD	Disease::DOID:7147	Methylprednisolone	ankylosing spondylitis	1
+Compound::DB00544	CtD	Disease::DOID:10534	Fluorouracil	stomach cancer	1
+Compound::DB01068	CtD	Disease::DOID:1826	Clonazepam	epilepsy syndrome	1
+Compound::DB01101	CtD	Disease::DOID:263	Capecitabine	kidney cancer	1
+Compound::DB00488	CtD	Disease::DOID:2394	Altretamine	ovarian cancer	1
+Compound::DB00970	CtD	Disease::DOID:263	Dactinomycin	kidney cancer	1
+Compound::DB00177	CtD	Disease::DOID:3393	Valsartan	coronary artery disease	1
+Compound::DB00997	CtD	Disease::DOID:184	Doxorubicin	bone cancer	1
+Compound::DB00215	CtD	Disease::DOID:0050741	Citalopram	alcohol dependence	1
+Compound::DB01394	CtD	Disease::DOID:13189	Colchicine	gout	1
+Compound::DB01320	CtD	Disease::DOID:1826	Fosphenytoin	epilepsy syndrome	1
+Compound::DB01181	CtD	Disease::DOID:2531	Ifosfamide	hematologic cancer	1
+Compound::DB01057	CtD	Disease::DOID:1686	Echothiophate	glaucoma	1
+Compound::DB00338	CtD	Disease::DOID:9206	Omeprazole	Barrett's esophagus	1
+Compound::DB00993	CtD	Disease::DOID:8577	Azathioprine	ulcerative colitis	1
+Compound::DB00501	CtD	Disease::DOID:9970	Cimetidine	obesity	1
+Compound::DB00563	CtD	Disease::DOID:2377	Methotrexate	multiple sclerosis	1
+Compound::DB00860	CtD	Disease::DOID:2531	Prednisolone	hematologic cancer	1
+Compound::DB00795	CtD	Disease::DOID:8577	Sulfasalazine	ulcerative colitis	1
+Compound::DB01075	CtD	Disease::DOID:4481	Diphenhydramine	allergic rhinitis	1
+Compound::DB00261	CtD	Disease::DOID:2531	Anagrelide	hematologic cancer	1
+Compound::DB00091	CtD	Disease::DOID:9074	Cyclosporine	systemic lupus erythematosus	1
+Compound::DB00763	CtD	Disease::DOID:12361	Methimazole	Graves' disease	1
+Compound::DB01098	CtD	Disease::DOID:3393	Rosuvastatin	coronary artery disease	1
+Compound::DB01197	CtD	Disease::DOID:418	Captopril	systemic scleroderma	1
+Compound::DB00970	CtD	Disease::DOID:4045	Dactinomycin	muscle cancer	1
+Compound::DB00399	CtD	Disease::DOID:11476	Zoledronate	osteoporosis	1
+Compound::DB01029	CtD	Disease::DOID:10763	Irbesartan	hypertension	1
+Compound::DB00631	CtD	Disease::DOID:2531	Clofarabine	hematologic cancer	1
+Compound::DB00521	CtD	Disease::DOID:1686	Carteolol	glaucoma	1
+Compound::DB01170	CtD	Disease::DOID:10763	Guanethidine	hypertension	1
+Compound::DB00291	CtD	Disease::DOID:1612	Chlorambucil	breast cancer	1
+Compound::DB00642	CtD	Disease::DOID:1324	Pemetrexed	lung cancer	1
+Compound::DB00641	CtD	Disease::DOID:3393	Simvastatin	coronary artery disease	1
+Compound::DB00178	CtD	Disease::DOID:9744	Ramipril	type 1 diabetes mellitus	1
+Compound::DB00169	CtD	Disease::DOID:11476	Cholecalciferol	osteoporosis	1
+Compound::DB01204	CtD	Disease::DOID:1612	Mitoxantrone	breast cancer	1
+Compound::DB01045	CtD	Disease::DOID:1024	Rifampicin	leprosy	1
+Compound::DB01101	CtD	Disease::DOID:1612	Capecitabine	breast cancer	1
+Compound::DB00544	CtD	Disease::DOID:219	Fluorouracil	colon cancer	1
+Compound::DB00635	CtD	Disease::DOID:10283	Prednisone	prostate cancer	1
+Compound::DB00563	CtD	Disease::DOID:1612	Methotrexate	breast cancer	1
+Compound::DB01204	CtD	Disease::DOID:2377	Mitoxantrone	multiple sclerosis	1
+Compound::DB01202	CtD	Disease::DOID:1826	Levetiracetam	epilepsy syndrome	1
+Compound::DB08877	CtD	Disease::DOID:2531	Ruxolitinib	hematologic cancer	1
+Compound::DB01120	CtD	Disease::DOID:9352	Gliclazide	type 2 diabetes mellitus	1
+Compound::DB00523	CtD	Disease::DOID:1192	Alitretinoin	peripheral nervous system neoplasm	1
+Compound::DB00851	CtD	Disease::DOID:1909	Dacarbazine	melanoma	1
+Compound::DB00270	CtD	Disease::DOID:10763	Isradipine	hypertension	1
+Compound::DB00226	CtD	Disease::DOID:10763	Guanadrel	hypertension	1
+Compound::DB08828	CtD	Disease::DOID:4159	Vismodegib	skin cancer	1
+Compound::DB00982	CtD	Disease::DOID:1192	Isotretinoin	peripheral nervous system neoplasm	1
+Compound::DB00937	CtD	Disease::DOID:9970	Diethylpropion	obesity	1
+Compound::DB01177	CtD	Disease::DOID:1612	Idarubicin	breast cancer	1
+Compound::DB00492	CtD	Disease::DOID:10763	Fosinopril	hypertension	1
+Compound::DB00635	CtD	Disease::DOID:3310	Prednisone	atopic dermatitis	1
+Compound::DB00688	CtD	Disease::DOID:8893	Mycophenolate mofetil	psoriasis	1
+Compound::DB00651	CtD	Disease::DOID:2841	Dyphylline	asthma	1
+Compound::DB00305	CtD	Disease::DOID:11054	Mitomycin	urinary bladder cancer	1
+Compound::DB00762	CtD	Disease::DOID:1793	Irinotecan	pancreatic cancer	1
+Compound::DB00515	CtD	Disease::DOID:2994	Cisplatin	germ cell cancer	1
+Compound::DB01177	CtD	Disease::DOID:2531	Idarubicin	hematologic cancer	1
+Compound::DB00973	CtD	Disease::DOID:1936	Ezetimibe	atherosclerosis	1
+Compound::DB01410	CtD	Disease::DOID:2841	Ciclesonide	asthma	1
+Compound::DB00224	CtD	Disease::DOID:635	Indinavir	acquired immunodeficiency syndrome	1
+Compound::DB00864	CtD	Disease::DOID:3310	Tacrolimus	atopic dermatitis	1
+Compound::DB00860	CtD	Disease::DOID:2841	Prednisolone	asthma	1
+Compound::DB00775	CtD	Disease::DOID:3393	Tirofiban	coronary artery disease	1
+Compound::DB00352	CtD	Disease::DOID:2531	Tioguanine	hematologic cancer	1
+Compound::DB08881	CtD	Disease::DOID:1909	Vemurafenib	melanoma	1
+Compound::DB00445	CtD	Disease::DOID:10534	Epirubicin	stomach cancer	1
+Compound::DB00563	CtD	Disease::DOID:10534	Methotrexate	stomach cancer	1
+Compound::DB00762	CtD	Disease::DOID:1324	Irinotecan	lung cancer	1
+Compound::DB00570	CtD	Disease::DOID:2531	Vinblastine	hematologic cancer	1
+Compound::DB08868	CtD	Disease::DOID:2377	Fingolimod	multiple sclerosis	1
+Compound::DB00997	CtD	Disease::DOID:1324	Doxorubicin	lung cancer	1
+Compound::DB00876	CtD	Disease::DOID:10763	Eprosartan	hypertension	1
+Compound::DB00445	CtD	Disease::DOID:1793	Epirubicin	pancreatic cancer	1
+Compound::DB01583	CtD	Disease::DOID:1459	Liotrix	hypothyroidism	1
+Compound::DB00441	CtD	Disease::DOID:2531	Gemcitabine	hematologic cancer	1
+Compound::DB00250	CtD	Disease::DOID:9074	Dapsone	systemic lupus erythematosus	1
+Compound::DB01204	CtD	Disease::DOID:1115	Mitoxantrone	sarcoma	1
+Compound::DB08816	CtD	Disease::DOID:3393	Ticagrelor	coronary artery disease	1
+Compound::DB00398	CtD	Disease::DOID:1781	Sorafenib	thyroid cancer	1
+Compound::DB00741	CtD	Disease::DOID:7148	Hydrocortisone	rheumatoid arthritis	1
+Compound::DB00764	CtD	Disease::DOID:3310	Mometasone	atopic dermatitis	1
+Compound::DB00178	CtD	Disease::DOID:10763	Ramipril	hypertension	1
+Compound::DB00441	CtD	Disease::DOID:1612	Gemcitabine	breast cancer	1
+Compound::DB01248	CtD	Disease::DOID:1909	Docetaxel	melanoma	1
+Compound::DB00964	CtD	Disease::DOID:1686	Apraclonidine	glaucoma	1
+Compound::DB00553	CtD	Disease::DOID:8893	Methoxsalen	psoriasis	1
+Compound::DB01260	CtD	Disease::DOID:3310	Desonide	atopic dermatitis	1
+Compound::DB00997	CtD	Disease::DOID:2531	Doxorubicin	hematologic cancer	1
+Compound::DB00541	CtD	Disease::DOID:1115	Vincristine	sarcoma	1
+Compound::DB00279	CtD	Disease::DOID:1459	Liothyronine	hypothyroidism	1
+Compound::DB00649	CtD	Disease::DOID:635	Stavudine	acquired immunodeficiency syndrome	1
+Compound::DB00630	CtD	Disease::DOID:5408	Alendronate	Paget's disease of bone	1
+Compound::DB00290	CtD	Disease::DOID:2994	Bleomycin	germ cell cancer	1
+Compound::DB00958	CtD	Disease::DOID:1612	Carboplatin	breast cancer	1
+Compound::DB01273	CtD	Disease::DOID:0050742	Varenicline	nicotine dependence	1
+Compound::DB01005	CtD	Disease::DOID:11934	Hydroxyurea	head and neck cancer	1
+Compound::DB00328	CtD	Disease::DOID:13189	Indomethacin	gout	1
+Compound::DB08871	CtD	Disease::DOID:1612	Eribulin	breast cancer	1
+Compound::DB00331	CtD	Disease::DOID:9352	Metformin	type 2 diabetes mellitus	1
+Compound::DB00691	CtD	Disease::DOID:10763	Moexipril	hypertension	1
+Compound::DB00286	CtD	Disease::DOID:11476	Conjugated Estrogens	osteoporosis	1
+Compound::DB00242	CtD	Disease::DOID:2531	Cladribine	hematologic cancer	1
+Compound::DB00884	CtD	Disease::DOID:11476	Risedronate	osteoporosis	1
+Compound::DB00169	CtD	Disease::DOID:8577	Cholecalciferol	ulcerative colitis	1
+Compound::DB00773	CtD	Disease::DOID:1319	Etoposide	brain cancer	1
+Compound::DB04572	CtD	Disease::DOID:1612	Thiotepa	breast cancer	1
+Compound::DB00620	CtD	Disease::DOID:7147	Triamcinolone	ankylosing spondylitis	1
+Compound::DB00755	CtD	Disease::DOID:1192	Tretinoin	peripheral nervous system neoplasm	1
+Compound::DB00331	CtD	Disease::DOID:11612	Metformin	polycystic ovary syndrome	1
+Compound::DB00997	CtD	Disease::DOID:263	Doxorubicin	kidney cancer	1
+Compound::DB01077	CtD	Disease::DOID:5408	Etidronic acid	Paget's disease of bone	1
+Compound::DB01274	CtD	Disease::DOID:2841	Arformoterol	asthma	1
+Compound::DB01008	CtD	Disease::DOID:2531	Busulfan	hematologic cancer	1
+Compound::DB00385	CtD	Disease::DOID:11054	Valrubicin	urinary bladder cancer	1
+Compound::DB00741	CtD	Disease::DOID:2841	Hydrocortisone	asthma	1
+Compound::DB00620	CtD	Disease::DOID:3310	Triamcinolone	atopic dermatitis	1
+Compound::DB00773	CtD	Disease::DOID:2998	Etoposide	testicular cancer	1
+Compound::DB00869	CtD	Disease::DOID:1686	Dorzolamide	glaucoma	1
+Compound::DB00195	CtD	Disease::DOID:1686	Betaxolol	glaucoma	1
+Compound::DB00441	CtD	Disease::DOID:1324	Gemcitabine	lung cancer	1
+Compound::DB00091	CtD	Disease::DOID:8893	Cyclosporine	psoriasis	1
+Compound::DB00445	CtD	Disease::DOID:3571	Epirubicin	liver cancer	1
+Compound::DB00819	CtD	Disease::DOID:1686	Acetazolamide	glaucoma	1
+Compound::DB00970	CtD	Disease::DOID:2174	Dactinomycin	ocular cancer	1
+Compound::DB00905	CtD	Disease::DOID:1686	Bimatoprost	glaucoma	1
+Compound::DB00880	CtD	Disease::DOID:10763	Chlorothiazide	hypertension	1
+Compound::DB00695	CtD	Disease::DOID:12930	Furosemide	dilated cardiomyopathy	1
+Compound::DB08860	CtD	Disease::DOID:3393	Pitavastatin	coronary artery disease	1
+Compound::DB00515	CtD	Disease::DOID:1324	Cisplatin	lung cancer	1
+Compound::DB00900	CtD	Disease::DOID:635	Didanosine	acquired immunodeficiency syndrome	1
+Compound::DB00563	CtD	Disease::DOID:8893	Methotrexate	psoriasis	1
+Compound::DB00773	CtD	Disease::DOID:4045	Etoposide	muscle cancer	1
+Compound::DB00635	CtD	Disease::DOID:418	Prednisone	systemic scleroderma	1
+Compound::DB00678	CtD	Disease::DOID:10763	Losartan	hypertension	1
+Compound::DB00851	CtD	Disease::DOID:1793	Dacarbazine	pancreatic cancer	1
+Compound::DB00445	CtD	Disease::DOID:10283	Epirubicin	prostate cancer	1
+Compound::DB00678	CtD	Disease::DOID:3393	Losartan	coronary artery disease	1
+Compound::DB00394	CtD	Disease::DOID:8893	Beclomethasone	psoriasis	1
+Compound::DB00989	CtD	Disease::DOID:10652	Rivastigmine	Alzheimer's disease	1
+Compound::DB00290	CtD	Disease::DOID:4159	Bleomycin	skin cancer	1
+Compound::DB00550	CtD	Disease::DOID:12361	Propylthiouracil	Graves' disease	1
+Compound::DB00762	CtD	Disease::DOID:2531	Irinotecan	hematologic cancer	1
+Compound::DB00655	CtD	Disease::DOID:10283	Estrone	prostate cancer	1
+Compound::DB00541	CtD	Disease::DOID:263	Vincristine	kidney cancer	1
+Compound::DB00736	CtD	Disease::DOID:9206	Esomeprazole	Barrett's esophagus	1
+Compound::DB00970	CtD	Disease::DOID:1115	Dactinomycin	sarcoma	1
+Compound::DB00341	CtD	Disease::DOID:4481	Cetirizine	allergic rhinitis	1
+Compound::DB01197	CtD	Disease::DOID:10763	Captopril	hypertension	1
+Compound::DB01042	CtD	Disease::DOID:2531	Melphalan	hematologic cancer	1
+Compound::DB01261	CtD	Disease::DOID:9352	Sitagliptin	type 2 diabetes mellitus	1
+Compound::DB00195	CtD	Disease::DOID:10763	Betaxolol	hypertension	1
+Compound::DB00959	CtD	Disease::DOID:7148	Methylprednisolone	rheumatoid arthritis	1
+Compound::DB01014	CtD	Disease::DOID:8778	Balsalazide	Crohn's disease	1
+Compound::DB00262	CtD	Disease::DOID:3070	Carmustine	malignant glioma	1
+Compound::DB00396	CtD	Disease::DOID:363	Progesterone	uterine cancer	1
+Compound::DB00773	CtD	Disease::DOID:1324	Etoposide	lung cancer	1
+Compound::DB00361	CtD	Disease::DOID:2531	Vinorelbine	hematologic cancer	1
+Compound::DB00762	CtD	Disease::DOID:10534	Irinotecan	stomach cancer	1
+Compound::DB00741	CtD	Disease::DOID:3310	Hydrocortisone	atopic dermatitis	1
+Compound::DB01005	CtD	Disease::DOID:2531	Hydroxyurea	hematologic cancer	1
+Compound::DB00710	CtD	Disease::DOID:11476	Ibandronate	osteoporosis	1
+Compound::DB00331	CtD	Disease::DOID:14221	Metformin	metabolic syndrome X	1
+Compound::DB00421	CtD	Disease::DOID:10763	Spironolactone	hypertension	1
+Compound::DB00851	CtD	Disease::DOID:2531	Dacarbazine	hematologic cancer	1
+Compound::DB00718	CtD	Disease::DOID:2043	Adefovir Dipivoxil	hepatitis B	1
+Compound::DB00966	CtD	Disease::DOID:3393	Telmisartan	coronary artery disease	1
+Compound::DB01131	CtD	Disease::DOID:12365	Proguanil	malaria	1
+Compound::DB00227	CtD	Disease::DOID:1936	Lovastatin	atherosclerosis	1
+Compound::DB00273	CtD	Disease::DOID:1826	Topiramate	epilepsy syndrome	1
+Compound::DB00322	CtD	Disease::DOID:10534	Floxuridine	stomach cancer	1
+Compound::DB00851	CtD	Disease::DOID:4045	Dacarbazine	muscle cancer	1
+Compound::DB00177	CtD	Disease::DOID:10763	Valsartan	hypertension	1
+Compound::DB00958	CtD	Disease::DOID:363	Carboplatin	uterine cancer	1
+Compound::DB00959	CtD	Disease::DOID:9008	Methylprednisolone	psoriatic arthritis	1
+Compound::DB00773	CtD	Disease::DOID:2531	Etoposide	hematologic cancer	1
+Compound::DB00262	CtD	Disease::DOID:1319	Carmustine	brain cancer	1
+Compound::DB00839	CtD	Disease::DOID:9352	Tolazamide	type 2 diabetes mellitus	1
+Compound::DB04572	CtD	Disease::DOID:1115	Thiotepa	sarcoma	1
+Compound::DB00394	CtD	Disease::DOID:2841	Beclomethasone	asthma	1
+Compound::DB01274	CtD	Disease::DOID:3083	Arformoterol	chronic obstructive pulmonary disease	1
+Compound::DB00958	CtD	Disease::DOID:2174	Carboplatin	ocular cancer	1
+Compound::DB01124	CtD	Disease::DOID:9352	Tolbutamide	type 2 diabetes mellitus	1
+Compound::DB00262	CtD	Disease::DOID:0060073	Carmustine	lymphatic system cancer	1
+Compound::DB00949	CtD	Disease::DOID:1826	Felbamate	epilepsy syndrome	1
+Compound::DB00515	CtD	Disease::DOID:2998	Cisplatin	testicular cancer	1
+Compound::DB00591	CtD	Disease::DOID:8893	Fluocinolone Acetonide	psoriasis	1
+Compound::DB00997	CtD	Disease::DOID:10534	Doxorubicin	stomach cancer	1
+Compound::DB00313	CtD	Disease::DOID:1826	Valproic Acid	epilepsy syndrome	1
+Compound::DB00672	CtD	Disease::DOID:9352	Chlorpropamide	type 2 diabetes mellitus	1
+Compound::DB01234	CtD	Disease::DOID:9074	Dexamethasone	systemic lupus erythematosus	1
+Compound::DB00178	CtD	Disease::DOID:9352	Ramipril	type 2 diabetes mellitus	1
+Compound::DB01248	CtD	Disease::DOID:4159	Docetaxel	skin cancer	1
+Compound::DB00445	CtD	Disease::DOID:1781	Epirubicin	thyroid cancer	1
+Compound::DB00373	CtD	Disease::DOID:6364	Timolol	migraine	1
+Compound::DB01234	CtD	Disease::DOID:7147	Dexamethasone	ankylosing spondylitis	1
+Compound::DB01590	CtD	Disease::DOID:263	Everolimus	kidney cancer	1
+Compound::DB00620	CtD	Disease::DOID:9074	Triamcinolone	systemic lupus erythematosus	1
+Compound::DB00471	CtD	Disease::DOID:2841	Montelukast	asthma	1
+Compound::DB00773	CtD	Disease::DOID:10283	Etoposide	prostate cancer	1
+Compound::DB01013	CtD	Disease::DOID:8893	Clobetasol propionate	psoriasis	1
+Compound::DB01064	CtD	Disease::DOID:2841	Isoprenaline	asthma	1
+Compound::DB01162	CtD	Disease::DOID:10763	Terazosin	hypertension	1
+Compound::DB00977	CtD	Disease::DOID:10283	Ethinyl Estradiol	prostate cancer	1
+Compound::DB00688	CtD	Disease::DOID:9074	Mycophenolate mofetil	systemic lupus erythematosus	1
+Compound::DB00882	CtD	Disease::DOID:14227	Clomifene	azoospermia	1
+Compound::DB01229	CtD	Disease::DOID:1324	Paclitaxel	lung cancer	1
+Compound::DB00716	CtD	Disease::DOID:2841	Nedocromil	asthma	1
+Compound::DB00773	CtD	Disease::DOID:1115	Etoposide	sarcoma	1
+Compound::DB01041	CtD	Disease::DOID:2531	Thalidomide	hematologic cancer	1
+Compound::DB00675	CtD	Disease::DOID:1793	Tamoxifen	pancreatic cancer	1
+Compound::DB01200	CtD	Disease::DOID:9352	Bromocriptine	type 2 diabetes mellitus	1
+Compound::DB00484	CtD	Disease::DOID:1686	Brimonidine	glaucoma	1
+Compound::DB01132	CtD	Disease::DOID:9352	Pioglitazone	type 2 diabetes mellitus	1
+Compound::DB08865	CtD	Disease::DOID:1324	Crizotinib	lung cancer	1
+Compound::DB00659	CtD	Disease::DOID:0050741	Acamprosate	alcohol dependence	1
+Compound::DB00277	CtD	Disease::DOID:2841	Theophylline	asthma	1
+Compound::DB00620	CtD	Disease::DOID:7148	Triamcinolone	rheumatoid arthritis	1
+Compound::DB01005	CtD	Disease::DOID:1319	Hydroxyurea	brain cancer	1
+Compound::DB01168	CtD	Disease::DOID:2531	Procarbazine	hematologic cancer	1
+Compound::DB00553	CtD	Disease::DOID:2531	Methoxsalen	hematologic cancer	1
+Compound::DB00958	CtD	Disease::DOID:5041	Carboplatin	esophageal cancer	1
+Compound::DB00441	CtD	Disease::DOID:11054	Gemcitabine	urinary bladder cancer	1
+Compound::DB00443	CtD	Disease::DOID:7147	Betamethasone	ankylosing spondylitis	1
+Compound::DB01075	CtD	Disease::DOID:3310	Diphenhydramine	atopic dermatitis	1
+Compound::DB01586	CtD	Disease::DOID:12236	Ursodeoxycholic acid	primary biliary cirrhosis	1
+Compound::DB00995	CtD	Disease::DOID:9008	Auranofin	psoriatic arthritis	1
+Compound::DB01115	CtD	Disease::DOID:10763	Nifedipine	hypertension	1
+Compound::DB00620	CtD	Disease::DOID:2531	Triamcinolone	hematologic cancer	1
+Compound::DB00286	CtD	Disease::DOID:10283	Conjugated Estrogens	prostate cancer	1
+Compound::DB01203	CtD	Disease::DOID:10763	Nadolol	hypertension	1
+Compound::DB00959	CtD	Disease::DOID:3310	Methylprednisolone	atopic dermatitis	1
+Compound::DB00762	CtD	Disease::DOID:219	Irinotecan	colon cancer	1
+Compound::DB01259	CtD	Disease::DOID:1612	Lapatinib	breast cancer	1
+Compound::DB01409	CtD	Disease::DOID:2841	Tiotropium	asthma	1
+Compound::DB01222	CtD	Disease::DOID:2841	Budesonide	asthma	1
+Compound::DB05812	CtD	Disease::DOID:10283	Abiraterone	prostate cancer	1
+Compound::DB00701	CtD	Disease::DOID:635	Amprenavir	acquired immunodeficiency syndrome	1
+Compound::DB00709	CtD	Disease::DOID:2043	Lamivudine	hepatitis B	1
+Compound::DB00570	CtD	Disease::DOID:11934	Vinblastine	head and neck cancer	1
+Compound::DB01656	CtD	Disease::DOID:3083	Roflumilast	chronic obstructive pulmonary disease	1
+Compound::DB00985	CtD	Disease::DOID:3310	Dimenhydrinate	atopic dermatitis	1
+Compound::DB01409	CtD	Disease::DOID:3083	Tiotropium	chronic obstructive pulmonary disease	1
+Compound::DB00177	CtD	Disease::DOID:9352	Valsartan	type 2 diabetes mellitus	1
+Compound::DB00563	CtD	Disease::DOID:4045	Methotrexate	muscle cancer	1
+Compound::DB06777	CtD	Disease::DOID:12236	Chenodeoxycholic acid	primary biliary cirrhosis	1
+Compound::DB00622	CtD	Disease::DOID:10763	Nicardipine	hypertension	1
+Compound::DB01136	CtD	Disease::DOID:10763	Carvedilol	hypertension	1
+Compound::DB00997	CtD	Disease::DOID:1192	Doxorubicin	peripheral nervous system neoplasm	1
+Compound::DB00997	CtD	Disease::DOID:1793	Doxorubicin	pancreatic cancer	1
+Compound::DB00244	CtD	Disease::DOID:8778	Mesalazine	Crohn's disease	1
+Compound::DB00970	CtD	Disease::DOID:1909	Dactinomycin	melanoma	1
+Compound::DB00563	CtD	Disease::DOID:2531	Methotrexate	hematologic cancer	1
+Compound::DB00764	CtD	Disease::DOID:2841	Mometasone	asthma	1
+Compound::DB01029	CtD	Disease::DOID:9352	Irbesartan	type 2 diabetes mellitus	1
+Compound::DB01003	CtD	Disease::DOID:2841	Cromoglicic acid	asthma	1
+Compound::DB00398	CtD	Disease::DOID:263	Sorafenib	kidney cancer	1
+Compound::DB00800	CtD	Disease::DOID:10763	Fenoldopam	hypertension	1
+Compound::DB00620	CtD	Disease::DOID:4481	Triamcinolone	allergic rhinitis	1
+Compound::DB00563	CtD	Disease::DOID:2998	Methotrexate	testicular cancer	1
+Compound::DB00629	CtD	Disease::DOID:10763	Guanabenz	hypertension	1
+Compound::DB00441	CtD	Disease::DOID:263	Gemcitabine	kidney cancer	1
+Compound::DB00774	CtD	Disease::DOID:10763	Hydroflumethiazide	hypertension	1
+Compound::DB00782	CtD	Disease::DOID:4989	Propantheline	pancreatitis	1
+Compound::DB00571	CtD	Disease::DOID:6364	Propranolol	migraine	1
+Compound::DB00630	CtD	Disease::DOID:11476	Alendronate	osteoporosis	1
+Compound::DB01024	CtD	Disease::DOID:418	Mycophenolic acid	systemic scleroderma	1
+Compound::DB01248	CtD	Disease::DOID:1612	Docetaxel	breast cancer	1
+Compound::DB00987	CtD	Disease::DOID:2531	Cytarabine	hematologic cancer	1
+Compound::DB00938	CtD	Disease::DOID:2841	Salmeterol	asthma	1
+Compound::DB01204	CtD	Disease::DOID:2531	Mitoxantrone	hematologic cancer	1
+Compound::DB00999	CtD	Disease::DOID:10763	Hydrochlorothiazide	hypertension	1
+Compound::DB00620	CtD	Disease::DOID:8893	Triamcinolone	psoriasis	1
+Compound::DB00958	CtD	Disease::DOID:2394	Carboplatin	ovarian cancer	1
+Compound::DB00480	CtD	Disease::DOID:2531	Lenalidomide	hematologic cancer	1
+Compound::DB01204	CtD	Disease::DOID:10283	Mitoxantrone	prostate cancer	1
+Compound::DB00443	CtD	Disease::DOID:9008	Betamethasone	psoriatic arthritis	1
+Compound::DB00627	CtD	Disease::DOID:3393	Niacin	coronary artery disease	1
+Compound::DB00563	CtD	Disease::DOID:9008	Methotrexate	psoriatic arthritis	1
+Compound::DB00359	CtD	Disease::DOID:12365	Sulfadiazine	malaria	1
+Compound::DB00700	CtD	Disease::DOID:3393	Eplerenone	coronary artery disease	1
+Compound::DB01248	CtD	Disease::DOID:1324	Docetaxel	lung cancer	1
+Compound::DB00305	CtD	Disease::DOID:10534	Mitomycin	stomach cancer	1
+Compound::DB01006	CtD	Disease::DOID:1612	Letrozole	breast cancer	1
+Compound::DB00958	CtD	Disease::DOID:2998	Carboplatin	testicular cancer	1
+Compound::DB00997	CtD	Disease::DOID:1115	Doxorubicin	sarcoma	1
+Compound::DB00947	CtD	Disease::DOID:1612	Fulvestrant	breast cancer	1
+Compound::DB01181	CtD	Disease::DOID:2994	Ifosfamide	germ cell cancer	1
+Compound::DB00563	CtD	Disease::DOID:418	Methotrexate	systemic scleroderma	1
+Compound::DB00635	CtD	Disease::DOID:3083	Prednisone	chronic obstructive pulmonary disease	1
+Compound::DB00544	CtD	Disease::DOID:1793	Fluorouracil	pancreatic cancer	1
+Compound::DB00997	CtD	Disease::DOID:1781	Doxorubicin	thyroid cancer	1
+Compound::DB00983	CtD	Disease::DOID:2841	Formoterol	asthma	1
+Compound::DB00187	CtD	Disease::DOID:10763	Esmolol	hypertension	1
+Compound::DB00421	CtD	Disease::DOID:12930	Spironolactone	dilated cardiomyopathy	1
+Compound::DB00958	CtD	Disease::DOID:11054	Carboplatin	urinary bladder cancer	1
+Compound::DB00443	CtD	Disease::DOID:4481	Betamethasone	allergic rhinitis	1
+Compound::DB00977	CtD	Disease::DOID:11476	Ethinyl Estradiol	osteoporosis	1
+Compound::DB00851	CtD	Disease::DOID:1192	Dacarbazine	peripheral nervous system neoplasm	1
+Compound::DB00169	CtD	Disease::DOID:8893	Cholecalciferol	psoriasis	1
+Compound::DB00959	CtD	Disease::DOID:2841	Methylprednisolone	asthma	1
+Compound::DB00776	CtD	Disease::DOID:1826	Oxcarbazepine	epilepsy syndrome	1
+Compound::DB00126	CtD	Disease::DOID:10283	Vitamin C	prostate cancer	1
+Compound::DB00795	CtD	Disease::DOID:8778	Sulfasalazine	Crohn's disease	1
+Compound::DB00544	CtD	Disease::DOID:11054	Fluorouracil	urinary bladder cancer	1
+Compound::DB00443	CtD	Disease::DOID:8893	Betamethasone	psoriasis	1
+Compound::DB00180	CtD	Disease::DOID:2841	Flunisolide	asthma	1
+Compound::DB00291	CtD	Disease::DOID:2394	Chlorambucil	ovarian cancer	1
+Compound::DB00563	CtD	Disease::DOID:7147	Methotrexate	ankylosing spondylitis	1
+Compound::DB00258	CtD	Disease::DOID:11476	Calcium Acetate	osteoporosis	1
+Compound::DB01196	CtD	Disease::DOID:10283	Estramustine	prostate cancer	1
+Compound::DB00313	CtD	Disease::DOID:6364	Valproic Acid	migraine	1
+Compound::DB00153	CtD	Disease::DOID:7148	Ergocalciferol	rheumatoid arthritis	1
+Compound::DB00444	CtD	Disease::DOID:0060073	Teniposide	lymphatic system cancer	1
+Compound::DB02300	CtD	Disease::DOID:8893	Calcipotriol	psoriasis	1
+Compound::DB00970	CtD	Disease::DOID:363	Dactinomycin	uterine cancer	1
+Compound::DB00264	CtD	Disease::DOID:10763	Metoprolol	hypertension	1
+Compound::DB06287	CtD	Disease::DOID:263	Temsirolimus	kidney cancer	1
+Compound::DB01181	CtD	Disease::DOID:2998	Ifosfamide	testicular cancer	1
+Compound::DB00552	CtD	Disease::DOID:2531	Pentostatin	hematologic cancer	1
+Compound::DB01185	CtD	Disease::DOID:1612	Fluoxymesterone	breast cancer	1
+Compound::DB00973	CtD	Disease::DOID:3393	Ezetimibe	coronary artery disease	1
+Compound::DB00290	CtD	Disease::DOID:0060073	Bleomycin	lymphatic system cancer	1
+Compound::DB00799	CtD	Disease::DOID:8893	Tazarotene	psoriasis	1
+Compound::DB00563	CtD	Disease::DOID:0060073	Methotrexate	lymphatic system cancer	1
+Compound::DB00722	CtD	Disease::DOID:12930	Lisinopril	dilated cardiomyopathy	1
+Compound::DB01001	CtD	Disease::DOID:2841	Salbutamol	asthma	1
+Compound::DB00515	CtD	Disease::DOID:1192	Cisplatin	peripheral nervous system neoplasm	1
+Compound::DB00014	CtD	Disease::DOID:10283	Goserelin	prostate cancer	1
+Compound::DB00539	CtD	Disease::DOID:1612	Toremifene	breast cancer	1
+Compound::DB00773	CtD	Disease::DOID:2994	Etoposide	germ cell cancer	1
+Compound::DB01268	CtD	Disease::DOID:1793	Sunitinib	pancreatic cancer	1
+Compound::DB00436	CtD	Disease::DOID:10763	Bendroflumethiazide	hypertension	1
+Compound::DB01156	CtD	Disease::DOID:9970	Bupropion	obesity	1
+Compound::DB00909	CtD	Disease::DOID:1826	Zonisamide	epilepsy syndrome	1
+Compound::DB00958	CtD	Disease::DOID:1319	Carboplatin	brain cancer	1
+Compound::DB00275	CtD	Disease::DOID:3393	Olmesartan	coronary artery disease	1
+Compound::DB01234	CtD	Disease::DOID:2841	Dexamethasone	asthma	1
+Compound::DB00445	CtD	Disease::DOID:1115	Epirubicin	sarcoma	1
+Compound::DB00091	CtD	Disease::DOID:1312	Cyclosporine	focal segmental glomerulosclerosis	1
+Compound::DB01229	CtD	Disease::DOID:263	Paclitaxel	kidney cancer	1
+Compound::DB00575	CtD	Disease::DOID:10763	Clonidine	hypertension	1
+Compound::DB02546	CtD	Disease::DOID:2531	Vorinostat	hematologic cancer	1
+Compound::DB00449	CtD	Disease::DOID:1686	Dipivefrin	glaucoma	1
+Compound::DB00291	CtD	Disease::DOID:2531	Chlorambucil	hematologic cancer	1
+Compound::DB00544	CtD	Disease::DOID:1612	Fluorouracil	breast cancer	1
+Compound::DB00445	CtD	Disease::DOID:2531	Epirubicin	hematologic cancer	1
+Compound::DB00594	CtD	Disease::DOID:10763	Amiloride	hypertension	1
+Compound::DB00443	CtD	Disease::DOID:7148	Betamethasone	rheumatoid arthritis	1
+Compound::DB00361	CtD	Disease::DOID:1612	Vinorelbine	breast cancer	1
+Compound::DB00881	CtD	Disease::DOID:10763	Quinapril	hypertension	1
+Compound::DB00635	CtD	Disease::DOID:8577	Prednisone	ulcerative colitis	1
+Compound::DB00503	CtD	Disease::DOID:635	Ritonavir	acquired immunodeficiency syndrome	1
+Compound::DB01190	CtD	Disease::DOID:12365	Clindamycin	malaria	1
+Compound::DB00519	CtD	Disease::DOID:3393	Trandolapril	coronary artery disease	1
+Compound::DB00968	CtD	Disease::DOID:10763	Methyldopa	hypertension	1
+Compound::DB00310	CtD	Disease::DOID:10763	Chlorthalidone	hypertension	1
+Compound::DB00515	CtD	Disease::DOID:11054	Cisplatin	urinary bladder cancer	1
+Compound::DB01206	CtD	Disease::DOID:1319	Lomustine	brain cancer	1
+Compound::DB00675	CtD	Disease::DOID:1612	Tamoxifen	breast cancer	1
+Compound::DB01101	CtD	Disease::DOID:10283	Capecitabine	prostate cancer	1
+Compound::DB00764	CtD	Disease::DOID:418	Mometasone	systemic scleroderma	1
+Compound::DB00635	CtD	Disease::DOID:9074	Prednisone	systemic lupus erythematosus	1
+Compound::DB01042	CtD	Disease::DOID:1612	Melphalan	breast cancer	1
+Compound::DB00851	CtD	Disease::DOID:4159	Dacarbazine	skin cancer	1
+Compound::DB01217	CtD	Disease::DOID:1612	Anastrozole	breast cancer	1
+Compound::DB00795	CtD	Disease::DOID:7147	Sulfasalazine	ankylosing spondylitis	1
+Compound::DB01076	CtD	Disease::DOID:10763	Atorvastatin	hypertension	1
+Compound::DB01346	CtD	Disease::DOID:12365	Quinidine barbiturate	malaria	1
+Compound::DB01001	CtD	Disease::DOID:3083	Salbutamol	chronic obstructive pulmonary disease	1
+Compound::DB01097	CtD	Disease::DOID:7148	Leflunomide	rheumatoid arthritis	1
+Compound::DB00350	CtD	Disease::DOID:10763	Minoxidil	hypertension	1
+Compound::DB00290	CtD	Disease::DOID:2531	Bleomycin	hematologic cancer	1
+Compound::DB05294	CtD	Disease::DOID:1781	Vandetanib	thyroid cancer	1
+Compound::DB00549	CtD	Disease::DOID:2841	Zafirlukast	asthma	1
+Compound::DB01254	CtD	Disease::DOID:2531	Dasatinib	hematologic cancer	1
+Compound::DB00563	CtD	Disease::DOID:11054	Methotrexate	urinary bladder cancer	1
+Compound::DB01105	CtD	Disease::DOID:9970	Sibutramine	obesity	1
+Compound::DB00853	CtD	Disease::DOID:4159	Temozolomide	skin cancer	1
+Compound::DB00347	CtD	Disease::DOID:1826	Trimethadione	epilepsy syndrome	1
+Compound::DB00678	CtD	Disease::DOID:9352	Losartan	type 2 diabetes mellitus	1
+Compound::DB00920	CtD	Disease::DOID:2841	Ketotifen	asthma	1
+Compound::DB00188	CtD	Disease::DOID:2531	Bortezomib	hematologic cancer	1
+Compound::DB00661	CtD	Disease::DOID:10763	Verapamil	hypertension	1
+Compound::DB00703	CtD	Disease::DOID:1686	Methazolamide	glaucoma	1
+Compound::DB01222	CtD	Disease::DOID:8577	Budesonide	ulcerative colitis	1
+Compound::DB00575	CtD	Disease::DOID:1686	Clonidine	glaucoma	1
+Compound::DB00884	CtD	Disease::DOID:5408	Risedronate	Paget's disease of bone	1
+Compound::DB00584	CtD	Disease::DOID:10763	Enalapril	hypertension	1
+Compound::DB04574	CtD	Disease::DOID:11476	Estropipate	osteoporosis	1
+Compound::DB00959	CtD	Disease::DOID:4481	Methylprednisolone	allergic rhinitis	1
+Compound::DB01016	CtD	Disease::DOID:11714	Glyburide	gestational diabetes	1
+Compound::DB00620	CtD	Disease::DOID:9008	Triamcinolone	psoriatic arthritis	1
+Compound::DB01250	CtD	Disease::DOID:8577	Olsalazine	ulcerative colitis	1
+Compound::DB00220	CtD	Disease::DOID:635	Nelfinavir	acquired immunodeficiency syndrome	1
+Compound::DB00444	CtD	Disease::DOID:1324	Teniposide	lung cancer	1
+Compound::DB00468	CtD	Disease::DOID:12365	Quinine	malaria	1
+Compound::DB00851	CtD	Disease::DOID:1115	Dacarbazine	sarcoma	1
+Compound::DB00695	CtD	Disease::DOID:3393	Furosemide	coronary artery disease	1
+Compound::DB00674	CtD	Disease::DOID:10652	Galantamine	Alzheimer's disease	1
+Compound::DB00544	CtD	Disease::DOID:11934	Fluorouracil	head and neck cancer	1
+Compound::DB01234	CtD	Disease::DOID:8893	Dexamethasone	psoriasis	1
+Compound::DB00337	CtD	Disease::DOID:3310	Pimecrolimus	atopic dermatitis	1
+Compound::DB00860	CtD	Disease::DOID:3310	Prednisolone	atopic dermatitis	1
+Compound::DB05039	CtD	Disease::DOID:2841	Indacaterol	asthma	1
+Compound::DB00442	CtD	Disease::DOID:2043	Entecavir	hepatitis B	1
+Compound::DB00291	CtD	Disease::DOID:2998	Chlorambucil	testicular cancer	1
+Compound::DB00865	CtD	Disease::DOID:9970	Benzphetamine	obesity	1
+Compound::DB00563	CtD	Disease::DOID:7148	Methotrexate	rheumatoid arthritis	1
+Compound::DB00104	CtD	Disease::DOID:3277	Octreotide	thymus cancer	1
+Compound::DB04845	CtD	Disease::DOID:1612	Ixabepilone	breast cancer	1
+Compound::DB01039	CtD	Disease::DOID:3393	Fenofibrate	coronary artery disease	1
+Compound::DB00908	CtD	Disease::DOID:12365	Quinidine	malaria	1
+Compound::DB00443	CtD	Disease::DOID:2377	Betamethasone	multiple sclerosis	1
+Compound::DB00570	CtD	Disease::DOID:1324	Vinblastine	lung cancer	1
+Compound::DB06699	CtD	Disease::DOID:10283	Degarelix	prostate cancer	1
+Compound::DB01016	CtD	Disease::DOID:9352	Glyburide	type 2 diabetes mellitus	1
+Compound::DB01076	CtD	Disease::DOID:3393	Atorvastatin	coronary artery disease	1
+Compound::DB01073	CtD	Disease::DOID:0060073	Fludarabine	lymphatic system cancer	1
+Compound::DB00983	CtD	Disease::DOID:3083	Formoterol	chronic obstructive pulmonary disease	1
+Compound::DB00530	CtD	Disease::DOID:1793	Erlotinib	pancreatic cancer	1
+Compound::DB00287	CtD	Disease::DOID:1686	Travoprost	glaucoma	1
+Compound::DB00519	CtD	Disease::DOID:10763	Trandolapril	hypertension	1
+Compound::DB01083	CtD	Disease::DOID:9970	Orlistat	obesity	1
+Compound::DB06218	CtD	Disease::DOID:1826	Lacosamide	epilepsy syndrome	1
+Compound::DB00722	CtD	Disease::DOID:3393	Lisinopril	coronary artery disease	1
+Compound::DB00434	CtD	Disease::DOID:4481	Cyproheptadine	allergic rhinitis	1
+Compound::DB00541	CtD	Disease::DOID:0060073	Vincristine	lymphatic system cancer	1
+Compound::DB01047	CtD	Disease::DOID:8893	Fluocinonide	psoriasis	1
+Compound::DB01024	CtD	Disease::DOID:8893	Mycophenolic acid	psoriasis	1
+Compound::DB00262	CtD	Disease::DOID:1909	Carmustine	melanoma	1
+Compound::DB00997	CtD	Disease::DOID:1612	Doxorubicin	breast cancer	1
+Compound::DB01098	CtD	Disease::DOID:1936	Rosuvastatin	atherosclerosis	1
+Compound::DB00437	CtD	Disease::DOID:13189	Allopurinol	gout	1
+Compound::DB00227	CtD	Disease::DOID:3393	Lovastatin	coronary artery disease	1
+Compound::DB04861	CtD	Disease::DOID:10763	Nebivolol	hypertension	1
+Compound::DB00307	CtD	Disease::DOID:2531	Bexarotene	hematologic cancer	1
+Compound::DB06589	CtD	Disease::DOID:263	Pazopanib	kidney cancer	1
+Compound::DB00762	CtD	Disease::DOID:1612	Irinotecan	breast cancer	1
+Compound::DB00284	CtD	Disease::DOID:9352	Acarbose	type 2 diabetes mellitus	1
+Compound::DB00481	CtD	Disease::DOID:11476	Raloxifene	osteoporosis	1
+Compound::DB00958	CtD	Disease::DOID:184	Carboplatin	bone cancer	1
+Compound::DB00451	CtD	Disease::DOID:1459	Levothyroxine	hypothyroidism	1
+Compound::DB01097	CtD	Disease::DOID:418	Leflunomide	systemic scleroderma	1
+Compound::DB00993	CtD	Disease::DOID:9074	Azathioprine	systemic lupus erythematosus	1
+Compound::DB01601	CtD	Disease::DOID:635	Lopinavir	acquired immunodeficiency syndrome	1
+Compound::DB00860	CtD	Disease::DOID:7147	Prednisolone	ankylosing spondylitis	1
+Compound::DB01197	CtD	Disease::DOID:3393	Captopril	coronary artery disease	1
+Compound::DB00250	CtD	Disease::DOID:1024	Dapsone	leprosy	1
+Compound::DB01080	CtD	Disease::DOID:1826	Vigabatrin	epilepsy syndrome	1
+Compound::DB01359	CtD	Disease::DOID:3393	Penbutolol	coronary artery disease	1
+Compound::DB00349	CtD	Disease::DOID:1826	Clobazam	epilepsy syndrome	1
+Compound::DB00641	CtD	Disease::DOID:1936	Simvastatin	atherosclerosis	1
+Compound::DB00445	CtD	Disease::DOID:2998	Epirubicin	testicular cancer	1
+Compound::DB00970	CtD	Disease::DOID:2994	Dactinomycin	germ cell cancer	1
+Compound::DB00773	CtD	Disease::DOID:363	Etoposide	uterine cancer	1
+Compound::DB00741	CtD	Disease::DOID:8893	Hydrocortisone	psoriasis	1
+Compound::DB00853	CtD	Disease::DOID:1909	Temozolomide	melanoma	1
+Compound::DB00563	CtD	Disease::DOID:184	Methotrexate	bone cancer	1
+Compound::DB00705	CtD	Disease::DOID:635	Delavirdine	acquired immunodeficiency syndrome	1
+Compound::DB00997	CtD	Disease::DOID:2394	Doxorubicin	ovarian cancer	1
+Compound::DB01144	CtD	Disease::DOID:1686	Diclofenamide	glaucoma	1
+Compound::DB01210	CtD	Disease::DOID:1686	Levobunolol	glaucoma	1
+Compound::DB00741	CtD	Disease::DOID:9074	Hydrocortisone	systemic lupus erythematosus	1
+Compound::DB00970	CtD	Disease::DOID:4159	Dactinomycin	skin cancer	1
+Compound::DB00254	CtD	Disease::DOID:12365	Doxycycline	malaria	1
+Compound::DB01043	CtD	Disease::DOID:10652	Memantine	Alzheimer's disease	1
+Compound::DB01234	CtD	Disease::DOID:3310	Dexamethasone	atopic dermatitis	1
+Compound::DB01241	CtD	Disease::DOID:3393	Gemfibrozil	coronary artery disease	1
+Compound::DB01014	CtD	Disease::DOID:8577	Balsalazide	ulcerative colitis	1
+Compound::DB00570	CtD	Disease::DOID:263	Vinblastine	kidney cancer	1
+Compound::DB01048	CtD	Disease::DOID:635	Abacavir	acquired immunodeficiency syndrome	1
+Compound::DB00495	CtD	Disease::DOID:635	Zidovudine	acquired immunodeficiency syndrome	1
+Compound::DB01223	CtD	Disease::DOID:3083	Aminophylline	chronic obstructive pulmonary disease	1
+Compound::DB01067	CtD	Disease::DOID:9352	Glipizide	type 2 diabetes mellitus	1
+Compound::DB01223	CtD	Disease::DOID:2841	Aminophylline	asthma	1
+Compound::DB00412	CtD	Disease::DOID:9352	Rosiglitazone	type 2 diabetes mellitus	1
+Compound::DB00860	CtD	Disease::DOID:9008	Prednisolone	psoriatic arthritis	1
+Compound::DB01174	CtD	Disease::DOID:1826	Phenobarbital	epilepsy syndrome	1
+Compound::DB00455	CtD	Disease::DOID:2841	Loratadine	asthma	1
+Compound::DB01097	CtD	Disease::DOID:9074	Leflunomide	systemic lupus erythematosus	1
+Compound::DB05389	CtD	Disease::DOID:2841	WF10	asthma	1
+Compound::DB00091	CtD	Disease::DOID:7148	Cyclosporine	rheumatoid arthritis	1
+Compound::DB01234	CtD	Disease::DOID:2531	Dexamethasone	hematologic cancer	1
+Compound::DB01291	CtD	Disease::DOID:2841	Pirbuterol	asthma	1
+Compound::DB01073	CtD	Disease::DOID:2531	Fludarabine	hematologic cancer	1
+Compound::DB00888	CtD	Disease::DOID:0060073	Mechlorethamine	lymphatic system cancer	1
+Compound::DB01206	CtD	Disease::DOID:2531	Lomustine	hematologic cancer	1
+Compound::DB00731	CtD	Disease::DOID:9352	Nateglinide	type 2 diabetes mellitus	1
+Compound::DB00635	CtD	Disease::DOID:13189	Prednisone	gout	1
+Compound::DB01032	CtD	Disease::DOID:13189	Probenecid	gout	1
+Compound::DB00384	CtD	Disease::DOID:10763	Triamterene	hypertension	1
+Compound::DB00471	CtD	Disease::DOID:3083	Montelukast	chronic obstructive pulmonary disease	1
+Compound::DB00843	CtD	Disease::DOID:10652	Donepezil	Alzheimer's disease	1
+Compound::DB01394	CtD	Disease::DOID:12236	Colchicine	primary biliary cirrhosis	1
+Compound::DB06201	CtD	Disease::DOID:1826	Rufinamide	epilepsy syndrome	1
+Compound::DB00457	CtD	Disease::DOID:10763	Prazosin	hypertension	1
+Compound::DB01577	CtD	Disease::DOID:9970	Methamphetamine	obesity	1
+Compound::DB00317	CtD	Disease::DOID:1324	Gefitinib	lung cancer	1
+Compound::DB00945	CtD	Disease::DOID:3393	Acetylsalicylic acid	coronary artery disease	1
+Compound::DB00773	CtD	Disease::DOID:11054	Etoposide	urinary bladder cancer	1
+Compound::DB00321	CtD	Disease::DOID:6364	Amitriptyline	migraine	1
+Compound::DB00619	CtD	Disease::DOID:2531	Imatinib	hematologic cancer	1
+Compound::DB00588	CtD	Disease::DOID:2841	Fluticasone Propionate	asthma	1
+Compound::DB00136	CtD	Disease::DOID:8893	Calcitriol	psoriasis	1
+Compound::DB00722	CtD	Disease::DOID:418	Lisinopril	systemic scleroderma	1
+Compound::DB00584	CtD	Disease::DOID:3393	Enalapril	coronary artery disease	1
+Compound::DB00635	CtD	Disease::DOID:8893	Prednisone	psoriasis	1
+Compound::DB04572	CtD	Disease::DOID:11054	Thiotepa	urinary bladder cancer	1
+Compound::DB00990	CtD	Disease::DOID:1612	Exemestane	breast cancer	1
+Compound::DB00397	CtD	Disease::DOID:9970	Phenylpropanolamine	obesity	1
+Compound::DB00541	CtD	Disease::DOID:4045	Vincristine	muscle cancer	1
+Compound::DB00788	CtD	Disease::DOID:13189	Naproxen	gout	1
+Compound::DB00860	CtD	Disease::DOID:8577	Prednisolone	ulcerative colitis	1
+Compound::DB00136	CtD	Disease::DOID:11476	Calcitriol	osteoporosis	1
+Compound::DB01033	CtD	Disease::DOID:8577	Mercaptopurine	ulcerative colitis	1
+Compound::DB00343	CtD	Disease::DOID:10763	Diltiazem	hypertension	1
+Compound::DB00997	CtD	Disease::DOID:10283	Doxorubicin	prostate cancer	1
+Compound::DB01085	CtD	Disease::DOID:1686	Pilocarpine	glaucoma	1
+Compound::DB00790	CtD	Disease::DOID:3393	Perindopril	coronary artery disease	1
+Compound::DB00722	CtD	Disease::DOID:10763	Lisinopril	hypertension	1
+Compound::DB01041	CtD	Disease::DOID:1024	Thalidomide	leprosy	1
+Compound::DB00993	CtD	Disease::DOID:2377	Azathioprine	multiple sclerosis	1
+Compound::DB00178	CtD	Disease::DOID:3393	Ramipril	coronary artery disease	1
+Compound::DB01234	CtD	Disease::DOID:7148	Dexamethasone	rheumatoid arthritis	1
+Compound::DB00445	CtD	Disease::DOID:1192	Epirubicin	peripheral nervous system neoplasm	1
+Compound::DB00563	CtD	Disease::DOID:2994	Methotrexate	germ cell cancer	1
+Compound::DB00571	CtD	Disease::DOID:10763	Propranolol	hypertension	1
+Compound::DB01248	CtD	Disease::DOID:1793	Docetaxel	pancreatic cancer	1
+Compound::DB01248	CtD	Disease::DOID:2394	Docetaxel	ovarian cancer	1
+Compound::DB01248	CtD	Disease::DOID:10283	Docetaxel	prostate cancer	1
+Compound::DB00445	CtD	Disease::DOID:363	Epirubicin	uterine cancer	1
+Compound::DB00443	CtD	Disease::DOID:9074	Betamethasone	systemic lupus erythematosus	1
+Compound::DB00987	CtD	Disease::DOID:0060073	Cytarabine	lymphatic system cancer	1
+Compound::DB00542	CtD	Disease::DOID:10763	Benazepril	hypertension	1
+Compound::DB00014	CtD	Disease::DOID:1612	Goserelin	breast cancer	1
+Compound::DB01128	CtD	Disease::DOID:10283	Bicalutamide	prostate cancer	1
+Compound::DB00373	CtD	Disease::DOID:1686	Timolol	glaucoma	1
+Compound::DB01033	CtD	Disease::DOID:2531	Mercaptopurine	hematologic cancer	1
+Compound::DB01101	CtD	Disease::DOID:219	Capecitabine	colon cancer	1
+Compound::DB01077	CtD	Disease::DOID:11476	Etidronic acid	osteoporosis	1
+Compound::DB01248	CtD	Disease::DOID:11934	Docetaxel	head and neck cancer	1
+Compound::DB00523	CtD	Disease::DOID:2531	Alitretinoin	hematologic cancer	1
+Compound::DB00995	CtD	Disease::DOID:7148	Auranofin	rheumatoid arthritis	1
+Compound::DB00635	CtD	Disease::DOID:7147	Prednisone	ankylosing spondylitis	1
+Compound::DB00796	CtD	Disease::DOID:10763	Candesartan	hypertension	1
+Compound::DB00398	CtD	Disease::DOID:3571	Sorafenib	liver cancer	1
+Compound::DB00635	CtD	Disease::DOID:2377	Prednisone	multiple sclerosis	1
+Compound::DB08882	CtD	Disease::DOID:9352	Linagliptin	type 2 diabetes mellitus	1
+Compound::DB00997	CtD	Disease::DOID:11054	Doxorubicin	urinary bladder cancer	1
+Compound::DB06697	CtD	Disease::DOID:12365	Artemether	malaria	1
+Compound::DB01030	CtD	Disease::DOID:4362	Topotecan	cervical cancer	1
+Compound::DB00806	CtD	Disease::DOID:12365	Pentoxifylline	malaria	1
+Compound::DB00819	CtD	Disease::DOID:1826	Acetazolamide	epilepsy syndrome	1
+Compound::DB00740	CtD	Disease::DOID:332	Riluzole	amyotrophic lateral sclerosis	1
+Compound::DB00683	CtD	Disease::DOID:1826	Midazolam	epilepsy syndrome	1
+Compound::DB00553	CtD	Disease::DOID:12306	Methoxsalen	vitiligo	1
+Compound::DB01030	CtD	Disease::DOID:2394	Topotecan	ovarian cancer	1
+Compound::DB06772	CtD	Disease::DOID:10283	Cabazitaxel	prostate cancer	1
+Compound::DB01083	CtD	Disease::DOID:9352	Orlistat	type 2 diabetes mellitus	1
+Compound::DB00790	CtD	Disease::DOID:10763	Perindopril	hypertension	1
+Compound::DB00153	CtD	Disease::DOID:11476	Ergocalciferol	osteoporosis	1
+Compound::DB00515	CtD	Disease::DOID:184	Cisplatin	bone cancer	1
+Compound::DB00966	CtD	Disease::DOID:10763	Telmisartan	hypertension	1
+Compound::DB00903	CtD	Disease::DOID:10763	Ethacrynic acid	hypertension	1
+Compound::DB00709	CtD	Disease::DOID:635	Lamivudine	acquired immunodeficiency syndrome	1
+Compound::DB00818	CtD	Disease::DOID:1826	Propofol	epilepsy syndrome	1
+Compound::DB00361	CtD	Disease::DOID:1324	Vinorelbine	lung cancer	1
+Compound::DB00459	CtD	Disease::DOID:8893	Acitretin	psoriasis	1
+Compound::DB01234	CtD	Disease::DOID:4481	Dexamethasone	allergic rhinitis	1
+Compound::DB00411	CtD	Disease::DOID:1686	Carbachol	glaucoma	1
+Compound::DB00221	CtD	Disease::DOID:2841	Isoetarine	asthma	1
+Compound::DB00806	CtD	Disease::DOID:418	Pentoxifylline	systemic scleroderma	1
+Compound::DB00262	CtD	Disease::DOID:2531	Carmustine	hematologic cancer	1
+Compound::DB00959	CtD	Disease::DOID:9074	Methylprednisolone	systemic lupus erythematosus	1
+Compound::DB00590	CtD	Disease::DOID:10763	Doxazosin	hypertension	1
+Compound::DB01229	CtD	Disease::DOID:1612	Paclitaxel	breast cancer	1
+Compound::DB00509	CtD	Disease::DOID:1459	Dextrothyroxine	hypothyroidism	1
+Compound::DB00563	CtD	Disease::DOID:219	Methotrexate	colon cancer	1
+Compound::DB00530	CtD	Disease::DOID:263	Erlotinib	kidney cancer	1
+Compound::DB00993	CtD	Disease::DOID:8778	Azathioprine	Crohn's disease	1
+Compound::DB01018	CtD	Disease::DOID:10763	Guanfacine	hypertension	1
+Compound::DB01042	CtD	Disease::DOID:2394	Melphalan	ovarian cancer	1
+Compound::DB00996	CtD	Disease::DOID:1826	Gabapentin	epilepsy syndrome	1
+Compound::DB00620	CtD	Disease::DOID:2841	Triamcinolone	asthma	1
+Compound::DB00999	CtD	Disease::DOID:585	Hydrochlorothiazide	nephrolithiasis	1
+Compound::DB00744	CtD	Disease::DOID:2841	Zileuton	asthma	1
+Compound::DB00524	CtD	Disease::DOID:10763	Metolazone	hypertension	1
+Compound::DB00741	CtD	Disease::DOID:13189	Hydrocortisone	gout	1
+Compound::DB01268	CtD	Disease::DOID:263	Sunitinib	kidney cancer	1
+Compound::DB00238	CtD	Disease::DOID:635	Nevirapine	acquired immunodeficiency syndrome	1
+Compound::DB00795	CtD	Disease::DOID:7148	Sulfasalazine	rheumatoid arthritis	1
+Compound::DB01229	CtD	Disease::DOID:2394	Paclitaxel	ovarian cancer	1
+Compound::DB00700	CtD	Disease::DOID:10763	Eplerenone	hypertension	1
+Compound::DB00373	CtD	Disease::DOID:10763	Timolol	hypertension	1
+Compound::DB00859	CtD	Disease::DOID:7148	Penicillamine	rheumatoid arthritis	1
+Compound::DB00860	CtD	Disease::DOID:13189	Prednisolone	gout	1
+Compound::DB00273	CtD	Disease::DOID:6364	Topiramate	migraine	1
+Compound::DB00724	CtD	Disease::DOID:4159	Imiquimod	skin cancer	1
+Compound::DB00515	CtD	Disease::DOID:5041	Cisplatin	esophageal cancer	1
+Compound::DB04868	CtD	Disease::DOID:2531	Nilotinib	hematologic cancer	1
+Compound::DB00970	CtD	Disease::DOID:1192	Dactinomycin	peripheral nervous system neoplasm	1
+Compound::DB01194	CtD	Disease::DOID:1686	Brinzolamide	glaucoma	1
+Compound::DB00443	CtD	Disease::DOID:8577	Betamethasone	ulcerative colitis	1
+Compound::DB00175	CtD	Disease::DOID:1936	Pravastatin	atherosclerosis	1
+Compound::DB00570	CtD	Disease::DOID:1612	Vinblastine	breast cancer	1
+Compound::DB00997	CtD	Disease::DOID:2998	Doxorubicin	testicular cancer	1
+Compound::DB00625	CtD	Disease::DOID:635	Efavirenz	acquired immunodeficiency syndrome	1
+Compound::DB00635	CtD	Disease::DOID:8778	Prednisone	Crohn's disease	1
+Compound::DB00184	CtD	Disease::DOID:8577	Nicotine	ulcerative colitis	1
+Compound::DB00704	CtD	Disease::DOID:0050741	Naltrexone	alcohol dependence	1
+Compound::DB00959	CtD	Disease::DOID:13189	Methylprednisolone	gout	1
+Compound::DB00871	CtD	Disease::DOID:2841	Terbutaline	asthma	1
+Compound::DB00373	CtD	Disease::DOID:3393	Timolol	coronary artery disease	1
+Compound::DB00563	CtD	Disease::DOID:5041	Methotrexate	esophageal cancer	1
+Compound::DB00214	CtD	Disease::DOID:10763	Torasemide	hypertension	1
+Compound::DB00275	CtD	Disease::DOID:10763	Olmesartan	hypertension	1
+Compound::DB00768	CtD	Disease::DOID:4481	Olopatadine	allergic rhinitis	1
+Compound::DB00627	CtD	Disease::DOID:1936	Niacin	atherosclerosis	1
+Compound::DB00860	CtD	Disease::DOID:7148	Prednisolone	rheumatoid arthritis	1
+Compound::DB00981	CtD	Disease::DOID:1686	Physostigmine	glaucoma	1
+Compound::DB00860	CtD	Disease::DOID:9074	Prednisolone	systemic lupus erythematosus	1
+Compound::DB01579	CtD	Disease::DOID:9970	Phendimetrazine	obesity	1
+Compound::DB00230	CtD	Disease::DOID:1826	Pregabalin	epilepsy syndrome	1
+Compound::DB00912	CtD	Disease::DOID:9352	Repaglinide	type 2 diabetes mellitus	1
+Compound::DB00443	CtD	Disease::DOID:3310	Betamethasone	atopic dermatitis	1
+Compound::DB01214	CtD	Disease::DOID:1686	Metipranolol	glaucoma	1
+Compound::DB00481	CtD	Disease::DOID:1612	Raloxifene	breast cancer	1
+Compound::DB00758	CtD	Disease::DOID:3393	Clopidogrel	coronary artery disease	1
+Compound::DB01030	CtD	Disease::DOID:1192	Topotecan	peripheral nervous system neoplasm	1
+Compound::DB01005	CtD	Disease::DOID:8893	Hydroxyurea	psoriasis	1
+Compound::DB00945	CtD	Disease::DOID:13378	Acetylsalicylic acid	Kawasaki disease	1
+Compound::DB00242	CtD	Disease::DOID:2377	Cladribine	multiple sclerosis	1
+Compound::DB00997	CtD	Disease::DOID:4045	Doxorubicin	muscle cancer	1
+Compound::DB00993	CtD	Disease::DOID:7148	Azathioprine	rheumatoid arthritis	1
+Compound::DB00620	CtD	Disease::DOID:2377	Triamcinolone	multiple sclerosis	1
+Compound::DB01133	CtD	Disease::DOID:5408	Tiludronate	Paget's disease of bone	1
+Compound::DB01234	CtD	Disease::DOID:8577	Dexamethasone	ulcerative colitis	1
+Compound::DB01204	CtD	Disease::DOID:0060073	Mitoxantrone	lymphatic system cancer	1
+Compound::DB00175	CtD	Disease::DOID:3393	Pravastatin	coronary artery disease	1
+Compound::DB00515	CtD	Disease::DOID:2531	Cisplatin	hematologic cancer	1
+Compound::DB00598	CtD	Disease::DOID:10763	Labetalol	hypertension	1
+Compound::DB00959	CtD	Disease::DOID:8577	Methylprednisolone	ulcerative colitis	1
+Compound::DB00445	CtD	Disease::DOID:2394	Epirubicin	ovarian cancer	1
+Compound::DB00794	CtD	Disease::DOID:1826	Primidone	epilepsy syndrome	1
+Compound::DB00273	CtD	Disease::DOID:9970	Topiramate	obesity	1
+Compound::DB00499	CtD	Disease::DOID:10283	Flutamide	prostate cancer	1
+Compound::DB04572	CtD	Disease::DOID:2531	Thiotepa	hematologic cancer	1
+Compound::DB00282	CtD	Disease::DOID:11476	Pamidronate	osteoporosis	1
+Compound::DB08866	CtD	Disease::DOID:10283	Estradiol valerate/Dienogest	prostate cancer	1
+Compound::DB00541	CtD	Disease::DOID:1192	Vincristine	peripheral nervous system neoplasm	1
+Compound::DB00887	CtD	Disease::DOID:10763	Bumetanide	hypertension	1
+Compound::DB00970	CtD	Disease::DOID:2998	Dactinomycin	testicular cancer	1
+Compound::DB00635	CtD	Disease::DOID:9008	Prednisone	psoriatic arthritis	1
+Compound::DB00361	CtD	Disease::DOID:2394	Vinorelbine	ovarian cancer	1
+Compound::DB00564	CtD	Disease::DOID:1826	Carbamazepine	epilepsy syndrome	1
+Compound::DB00967	CtD	Disease::DOID:4481	Desloratadine	allergic rhinitis	1
+Compound::DB00695	CtD	Disease::DOID:10763	Furosemide	hypertension	1
+Compound::DB00399	CtD	Disease::DOID:5408	Zoledronate	Paget's disease of bone	1
+Compound::DB00741	CtD	Disease::DOID:8577	Hydrocortisone	ulcerative colitis	1
+Compound::DB00620	CtD	Disease::DOID:986	Triamcinolone	alopecia areata	1
+Compound::DB00996	CtD	Disease::DOID:6364	Gabapentin	migraine	1
+Compound::DB00853	CtD	Disease::DOID:1319	Temozolomide	brain cancer	1
+Compound::DB00332	CtD	Disease::DOID:2841	Ipratropium bromide	asthma	1
+Compound::DB00424	CtD	Disease::DOID:4989	Hyoscyamine	pancreatitis	1
+Compound::DB00455	CtD	Disease::DOID:4481	Loratadine	allergic rhinitis	1
+Compound::DB00829	CtD	Disease::DOID:1826	Diazepam	epilepsy syndrome	1
+Compound::DB00445	CtD	Disease::DOID:1612	Epirubicin	breast cancer	1
+Compound::DB00822	CtD	Disease::DOID:0050741	Disulfiram	alcohol dependence	1
+Compound::DB01033	CtD	Disease::DOID:8778	Mercaptopurine	Crohn's disease	1
+Compound::DB01248	CtD	Disease::DOID:10534	Docetaxel	stomach cancer	1
+Compound::DB00180	CtD	Disease::DOID:4481	Flunisolide	allergic rhinitis	1
+Compound::DB00252	CtD	Disease::DOID:1826	Phenytoin	epilepsy syndrome	1
+Compound::DB00997	CtD	Disease::DOID:3571	Doxorubicin	liver cancer	1
+Compound::DB01042	CtD	Disease::DOID:1192	Melphalan	peripheral nervous system neoplasm	1
+Compound::DB00959	CtD	Disease::DOID:2377	Methylprednisolone	multiple sclerosis	1
+Compound::DB01351	CtD	Disease::DOID:1826	Amobarbital	epilepsy syndrome	1
+Compound::DB01193	CtD	Disease::DOID:10763	Acebutolol	hypertension	1
+Compound::DB00443	CtD	Disease::DOID:2841	Betamethasone	asthma	1
+Compound::DB00381	CtD	Disease::DOID:10763	Amlodipine	hypertension	1
+Compound::DB00657	CtD	Disease::DOID:10763	Mecamylamine	hypertension	1
+Compound::DB00570	CtD	Disease::DOID:2994	Vinblastine	germ cell cancer	1
+Compound::DB01359	CtD	Disease::DOID:10763	Penbutolol	hypertension	1
+Compound::DB00445	CtD	Disease::DOID:184	Epirubicin	bone cancer	1
+Compound::DB08906	CtD	Disease::DOID:2841	Fluticasone furoate	asthma	1
+Compound::DB00541	CtD	Disease::DOID:219	Vincristine	colon cancer	1
+Compound::DB00694	CtD	Disease::DOID:2531	Daunorubicin	hematologic cancer	1
+Compound::DB00471	CtD	Disease::DOID:4481	Montelukast	allergic rhinitis	1
+Compound::DB00635	CtD	Disease::DOID:7148	Prednisone	rheumatoid arthritis	1
+Compound::DB00544	CtD	Disease::DOID:4159	Fluorouracil	skin cancer	1
+Compound::DB00860	CtD	Disease::DOID:2377	Prednisolone	multiple sclerosis	1
+Compound::DB00445	CtD	Disease::DOID:11054	Epirubicin	urinary bladder cancer	1
+Compound::DB01234	CtD	Disease::DOID:2377	Dexamethasone	multiple sclerosis	1
+Compound::DB01168	CtD	Disease::DOID:1319	Procarbazine	brain cancer	1
+Compound::DB00282	CtD	Disease::DOID:5408	Pamidronate	Paget's disease of bone	1
+Compound::DB00783	CtD	Disease::DOID:11476	Estradiol	osteoporosis	1
+Compound::DB00816	CtD	Disease::DOID:2841	Orciprenaline	asthma	1
+Compound::DB00860	CtD	Disease::DOID:8893	Prednisolone	psoriasis	1
+Compound::DB01265	CtD	Disease::DOID:2043	Telbivudine	hepatitis B	1
+Compound::DB01030	CtD	Disease::DOID:1324	Topotecan	lung cancer	1
+Compound::DB01101	CtD	Disease::DOID:5041	Capecitabine	esophageal cancer	1
+Compound::DB00603	CtD	Disease::DOID:363	Medroxyprogesterone Acetate	uterine cancer	1

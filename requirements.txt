@@ -1,0 +1,8 @@
+# Install the PyTorch build for your hardware before installing these packages.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+threadpoolctl>=3.5,<4
+pytest>=8,<9

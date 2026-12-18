@@ -1,0 +1,21 @@
+{
+  "model_name": "michiyasunaga/BioLinkBERT-base",
+  "hidden_size": 768,
+  "num_entities": 1689,
+  "num_compounds": 1552,
+  "num_diseases": 137,
+  "batch_size": 32,
+  "max_length": 64,
+  "pooling_method": "attention_mask_mean",
+  "embedding_shape": [
+    1689,
+    768
+  ],
+  "device_used": "cuda",
+  "model_config": {
+    "vocab_size": 28895,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 12,
+    "intermediate_size": 3072
+  }
+}
